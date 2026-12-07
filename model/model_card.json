@@ -4,7 +4,7 @@
     "version": "1.0.0",
     "algorithm": "Random Forest",
     "file": "model/paddy_rf_v1.joblib",
-    "sha256": "74b50c91a8c065e69f25c3138ea0dfb31c36d97e73cc12b6057d5273cb97d91b",
+    "sha256": "95928ec702b48c84f41f75f6c5059302590f76563cf373f97ba1c60f14f45abf",
     "source_phase4_file": "models/fase4/Random_Forest.joblib",
     "source_phase4_sha256": "546824534d590cf86077b968288bf12af0b2c3f71e4f98f658d4c4e0ad72c100",
     "hyperparameters": {
@@ -47,7 +47,7 @@
         6
       ]
     },
-    "created_utc": "2026-12-07T04:48:48+00:00",
+    "created_utc": "2026-12-07T05:32:33+00:00",
     "environment": {
       "python": "3.13.18",
       "scikit-learn": "1.9.1",

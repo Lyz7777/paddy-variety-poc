@@ -1,0 +1,2790 @@
+row_id,hectares,agriblock,soil_type,nursery,variety,trash_per_ha,yield_per_ha_kg,quarantined
+0,6,Cuddalore,alluvial,dry,CO_43,90.0,5838.0,False
+1,6,Kurinjipadi,clay,wet,ponmani,100.0,5902.0,False
+2,6,Panruti,alluvial,dry,delux ponni,100.0,6050.0,True
+3,6,Kallakurichi,clay,wet,CO_43,90.0,5836.0,False
+4,6,Sankarapuram,alluvial,dry,ponmani,100.0,5674.0,False
+5,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6122.0,False
+6,6,Cuddalore,clay,wet,CO_43,90.0,5527.0,False
+7,6,Kurinjipadi,alluvial,dry,delux ponni,80.0,6115.0,False
+8,6,Panruti,clay,dry,ponmani,100.0,5885.0,False
+9,6,Kallakurichi,alluvial,dry,CO_43,90.0,5410.0,False
+10,6,Sankarapuram,clay,wet,ponmani,100.0,5692.0,False
+11,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6015.0,False
+12,6,Cuddalore,clay,wet,CO_43,90.0,5766.0,False
+13,6,Kurinjipadi,clay,wet,ponmani,100.0,5743.0,False
+14,6,Panruti,clay,wet,delux ponni,80.0,6321.0,False
+15,6,Kallakurichi,clay,wet,CO_43,90.0,5463.0,False
+16,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6213.0,False
+17,6,Chinnasalem,clay,dry,ponmani,100.0,5611.0,False
+18,6,Cuddalore,clay,dry,CO_43,90.0,5731.0,False
+19,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5943.0,False
+20,6,Panruti,clay,dry,delux ponni,80.0,6227.0,False
+21,6,Kallakurichi,clay,dry,CO_43,90.0,5786.0,False
+22,6,Sankarapuram,alluvial,dry,ponmani,100.0,5941.0,False
+23,6,Chinnasalem,clay,dry,delux ponni,80.0,6416.0,False
+24,6,Cuddalore,clay,dry,CO_43,90.0,5916.0,False
+25,6,Kurinjipadi,clay,dry,delux ponni,80.0,6227.0,False
+26,6,Panruti,alluvial,dry,ponmani,100.0,5577.0,False
+27,6,Kallakurichi,clay,dry,ponmani,100.0,5634.0,False
+28,6,Sankarapuram,clay,dry,ponmani,100.0,5923.0,False
+29,6,Chinnasalem,alluvial,dry,ponmani,100.0,5754.0,False
+30,6,Cuddalore,alluvial,dry,CO_43,90.0,5855.0,False
+31,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5753.0,False
+32,6,Panruti,alluvial,dry,ponmani,100.0,5840.0,False
+33,6,Kallakurichi,alluvial,dry,ponmani,100.0,5627.0,False
+34,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6362.0,False
+35,6,Chinnasalem,alluvial,dry,delux ponni,80.0,6177.0,False
+36,6,Cuddalore,clay,dry,delux ponni,80.0,6286.0,False
+37,6,Kurinjipadi,clay,dry,ponmani,100.0,6000.0,False
+38,6,Panruti,clay,dry,delux ponni,80.0,6151.0,False
+39,6,Kallakurichi,clay,dry,CO_43,90.0,5926.0,False
+40,6,Sankarapuram,clay,dry,delux ponni,80.0,6189.0,False
+41,6,Chinnasalem,clay,dry,delux ponni,80.0,6363.0,False
+42,6,Cuddalore,clay,dry,CO_43,90.0,5883.0,False
+43,6,Kurinjipadi,clay,wet,ponmani,100.0,5703.0,False
+44,6,Panruti,alluvial,wet,delux ponni,80.0,6092.0,False
+45,6,Kallakurichi,alluvial,wet,CO_43,90.0,5932.0,False
+46,6,Sankarapuram,alluvial,wet,ponmani,100.0,5527.0,False
+47,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6192.0,False
+48,6,Cuddalore,alluvial,wet,CO_43,90.0,5723.0,False
+49,6,Kurinjipadi,alluvial,wet,delux ponni,80.0,6404.0,False
+50,6,Panruti,alluvial,wet,ponmani,100.0,5628.0,False
+51,6,Kallakurichi,alluvial,wet,CO_43,90.0,5780.0,False
+52,6,Sankarapuram,clay,wet,ponmani,100.0,5644.0,False
+53,6,Chinnasalem,clay,wet,delux ponni,80.0,6418.0,False
+54,6,Cuddalore,clay,wet,CO_43,90.0,5873.0,False
+55,6,Kurinjipadi,clay,dry,ponmani,100.0,5883.0,False
+56,6,Panruti,clay,dry,delux ponni,80.0,6356.0,False
+57,6,Kallakurichi,clay,dry,CO_43,90.0,5836.0,False
+58,6,Sankarapuram,clay,dry,delux ponni,80.0,6159.0,False
+59,6,Chinnasalem,alluvial,dry,ponmani,100.0,5410.0,False
+60,6,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+61,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5755.0,False
+62,6,Panruti,clay,dry,delux ponni,80.0,6209.0,False
+63,6,Kallakurichi,alluvial,wet,CO_43,90.0,5492.0,False
+64,6,Sankarapuram,alluvial,wet,ponmani,100.0,5863.0,False
+65,6,Chinnasalem,clay,wet,delux ponni,80.0,6115.0,False
+66,6,Cuddalore,alluvial,wet,CO_43,90.0,5873.0,False
+67,6,Kurinjipadi,clay,wet,delux ponni,80.0,6431.0,False
+68,6,Panruti,alluvial,wet,ponmani,100.0,5964.0,False
+69,6,Kallakurichi,clay,wet,ponmani,100.0,5505.0,False
+70,6,Sankarapuram,alluvial,dry,ponmani,100.0,5527.0,False
+71,6,Chinnasalem,clay,dry,ponmani,100.0,5410.0,False
+72,6,Cuddalore,clay,dry,CO_43,90.0,5880.0,False
+73,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5463.0,False
+74,6,Panruti,clay,dry,ponmani,100.0,5843.0,False
+75,6,Kallakurichi,clay,dry,ponmani,100.0,5916.0,False
+76,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6071.0,False
+77,6,Chinnasalem,clay,dry,delux ponni,80.0,6325.0,False
+78,6,Cuddalore,clay,wet,delux ponni,80.0,6469.0,False
+79,6,Kurinjipadi,clay,wet,ponmani,100.0,5883.0,False
+80,6,Panruti,clay,wet,delux ponni,80.0,6280.0,False
+81,6,Kallakurichi,alluvial,wet,CO_43,90.0,5836.0,False
+82,6,Sankarapuram,clay,wet,delux ponni,80.0,6108.0,False
+83,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6181.0,False
+84,6,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+85,6,Kurinjipadi,clay,wet,ponmani,100.0,5463.0,False
+86,6,Panruti,alluvial,wet,delux ponni,80.0,6161.0,False
+87,6,Kallakurichi,clay,wet,CO_43,90.0,5530.0,False
+88,6,Sankarapuram,alluvial,wet,ponmani,100.0,5453.0,False
+89,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6307.0,False
+90,6,Cuddalore,clay,dry,CO_43,90.0,5873.0,False
+91,6,Kurinjipadi,alluvial,dry,delux ponni,80.0,6311.0,False
+92,6,Panruti,alluvial,dry,ponmani,100.0,5908.0,False
+93,6,Kallakurichi,alluvial,dry,CO_43,90.0,5836.0,False
+94,6,Sankarapuram,alluvial,dry,ponmani,100.0,5527.0,False
+95,6,Chinnasalem,clay,dry,delux ponni,80.0,6109.0,False
+96,6,Cuddalore,alluvial,dry,CO_43,90.0,5723.0,False
+97,6,Kurinjipadi,clay,wet,ponmani,100.0,5563.0,False
+98,6,Panruti,clay,wet,delux ponni,80.0,6384.0,False
+99,6,Kallakurichi,alluvial,wet,CO_43,90.0,5855.0,False
+100,6,Sankarapuram,clay,wet,delux ponni,80.0,6207.0,False
+101,6,Chinnasalem,clay,wet,ponmani,100.0,5612.0,False
+102,6,Cuddalore,clay,wet,CO_43,90.0,5873.0,False
+103,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5770.0,False
+104,6,Panruti,alluvial,dry,delux ponni,80.0,6161.0,False
+105,6,Kallakurichi,alluvial,dry,CO_43,90.0,5723.0,False
+106,6,Sankarapuram,clay,dry,ponmani,100.0,5715.0,False
+107,6,Chinnasalem,alluvial,dry,delux ponni,80.0,6057.0,False
+108,6,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+109,6,Kurinjipadi,alluvial,wet,delux ponni,80.0,6410.0,False
+110,6,Panruti,alluvial,wet,ponmani,100.0,5723.0,False
+111,6,Kallakurichi,clay,wet,ponmani,100.0,5961.0,False
+112,6,Sankarapuram,clay,wet,ponmani,100.0,5873.0,False
+113,6,Chinnasalem,alluvial,dry,ponmani,100.0,5804.0,False
+114,6,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+115,6,Kurinjipadi,alluvial,dry,ponmani,100.0,5855.0,False
+116,6,Panruti,clay,dry,ponmani,100.0,5778.0,False
+117,6,Kallakurichi,clay,dry,ponmani,100.0,5908.0,False
+118,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6171.0,False
+119,6,Chinnasalem,clay,dry,delux ponni,80.0,6050.0,False
+120,6,Cuddalore,alluvial,dry,delux ponni,80.0,6122.0,False
+121,6,Kurinjipadi,clay,dry,ponmani,100.0,6115.0,False
+122,6,Panruti,alluvial,wet,delux ponni,80.0,6015.0,False
+123,6,Kallakurichi,alluvial,wet,CO_43,90.0,6321.0,False
+124,6,Sankarapuram,clay,wet,delux ponni,80.0,6213.0,False
+125,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6227.0,False
+126,6,Cuddalore,clay,wet,CO_43,90.0,6416.0,False
+127,6,Kurinjipadi,alluvial,wet,ponmani,100.0,6227.0,False
+128,6,Panruti,clay,dry,delux ponni,80.0,6362.0,False
+129,6,Kallakurichi,alluvial,dry,CO_43,90.0,6177.0,False
+130,6,Sankarapuram,clay,dry,ponmani,100.0,6286.0,False
+131,6,Chinnasalem,clay,dry,delux ponni,80.0,6151.0,False
+132,6,Cuddalore,clay,dry,CO_43,90.0,6189.0,False
+133,6,Kurinjipadi,clay,dry,delux ponni,80.0,6363.0,False
+134,6,Panruti,alluvial,dry,ponmani,100.0,6092.0,False
+135,6,Kallakurichi,clay,dry,CO_43,90.0,6192.0,False
+136,6,Sankarapuram,clay,dry,ponmani,100.0,6404.0,False
+137,6,Chinnasalem,alluvial,dry,delux ponni,80.0,6418.0,False
+138,6,Cuddalore,clay,dry,CO_43,90.0,6356.0,False
+139,6,Kurinjipadi,clay,dry,ponmani,100.0,6159.0,False
+140,6,Panruti,alluvial,wet,delux ponni,80.0,6209.0,False
+141,6,Kallakurichi,clay,wet,CO_43,90.0,6115.0,False
+142,6,Sankarapuram,clay,wet,delux ponni,80.0,6431.0,False
+143,6,Chinnasalem,clay,wet,ponmani,100.0,6071.0,False
+144,6,Cuddalore,alluvial,wet,CO_43,90.0,6325.0,False
+145,6,Kurinjipadi,clay,wet,ponmani,100.0,6469.0,False
+146,6,Panruti,clay,wet,delux ponni,80.0,6280.0,False
+147,6,Kallakurichi,alluvial,wet,CO_43,90.0,6108.0,False
+148,6,Sankarapuram,alluvial,wet,ponmani,100.0,6181.0,False
+149,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6161.0,False
+150,6,Chinnasalem,alluvial,wet,CO_43,90.0,6307.0,False
+151,6,Chinnasalem,alluvial,wet,delux ponni,80.0,6311.0,False
+152,6,Chinnasalem,alluvial,wet,ponmani,100.0,6109.0,False
+153,6,Chinnasalem,alluvial,dry,ponmani,100.0,6384.0,False
+154,6,Kallakurichi,clay,dry,ponmani,100.0,6207.0,False
+155,6,Kallakurichi,clay,dry,ponmani,100.0,6161.0,False
+156,6,Kallakurichi,clay,dry,CO_43,90.0,6057.0,False
+157,6,Kallakurichi,clay,dry,ponmani,100.0,6410.0,False
+158,6,Panruti,clay,dry,ponmani,100.0,6171.0,False
+159,6,Panruti,clay,dry,ponmani,100.0,5836.0,False
+160,6,Panruti,clay,dry,delux ponni,80.0,6050.0,False
+161,6,Panruti,clay,wet,delux ponni,80.0,6122.0,False
+162,6,Panruti,alluvial,wet,delux ponni,80.0,6115.0,False
+163,6,Cuddalore,alluvial,wet,ponmani,100.0,6015.0,False
+164,6,Cuddalore,alluvial,wet,delux ponni,80.0,6321.0,False
+165,6,Cuddalore,alluvial,wet,CO_43,90.0,6213.0,False
+166,6,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+167,6,Cuddalore,alluvial,wet,delux ponni,80.0,6416.0,False
+168,6,Cuddalore,alluvial,wet,CO_43,90.0,6227.0,False
+169,6,Cuddalore,alluvial,wet,ponmani,100.0,6362.0,False
+170,6,Kurinjipadi,clay,wet,delux ponni,80.0,6177.0,False
+171,6,Kurinjipadi,clay,wet,CO_43,90.0,6286.0,False
+172,6,Kurinjipadi,clay,wet,ponmani,100.0,6151.0,False
+173,6,Kurinjipadi,clay,dry,delux ponni,80.0,6189.0,False
+174,6,Kurinjipadi,clay,dry,CO_43,90.0,6363.0,False
+175,6,Kurinjipadi,clay,dry,delux ponni,80.0,6092.0,False
+176,6,Kurinjipadi,clay,dry,ponmani,100.0,6192.0,False
+177,6,Kurinjipadi,alluvial,dry,CO_43,90.0,6404.0,False
+178,6,Kurinjipadi,clay,dry,ponmani,100.0,6418.0,False
+179,6,Kurinjipadi,alluvial,dry,delux ponni,80.0,6356.0,False
+180,6,Sankarapuram,clay,dry,CO_43,90.0,6159.0,False
+181,6,Sankarapuram,alluvial,dry,ponmani,100.0,6209.0,False
+182,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6115.0,False
+183,6,Sankarapuram,clay,dry,CO_43,90.0,6431.0,False
+184,6,Sankarapuram,alluvial,dry,delux ponni,80.0,6071.0,False
+185,6,Sankarapuram,clay,dry,ponmani,100.0,6325.0,False
+186,6,Sankarapuram,alluvial,dry,CO_43,90.0,6469.0,False
+187,6,Sankarapuram,clay,dry,ponmani,100.0,6280.0,False
+188,6,Sankarapuram,alluvial,wet,delux ponni,80.0,6108.0,False
+189,6,Sankarapuram,clay,wet,CO_43,90.0,6181.0,False
+190,6,Sankarapuram,clay,wet,ponmani,100.0,6161.0,False
+191,6,Sankarapuram,alluvial,wet,delux ponni,80.0,6307.0,False
+192,6,Sankarapuram,clay,wet,CO_43,90.0,6311.0,False
+193,6,Sankarapuram,clay,wet,delux ponni,80.0,6109.0,False
+194,6,Sankarapuram,alluvial,wet,ponmani,100.0,6384.0,False
+195,6,Sankarapuram,clay,wet,ponmani,100.0,6207.0,False
+196,6,Sankarapuram,clay,wet,ponmani,100.0,6161.0,False
+197,6,Sankarapuram,clay,wet,ponmani,100.0,6057.0,False
+198,6,Sankarapuram,clay,wet,CO_43,90.0,6410.0,False
+199,6,Sankarapuram,alluvial,wet,ponmani,100.0,6171.0,False
+200,5,Cuddalore,clay,wet,ponmani,100.0,5883.0,False
+201,5,Kurinjipadi,alluvial,wet,ponmani,100.0,5836.0,False
+202,5,Panruti,clay,wet,delux ponni,80.0,6325.0,False
+203,5,Kallakurichi,clay,wet,delux ponni,80.0,6469.0,False
+204,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6280.0,False
+205,5,Chinnasalem,clay,wet,ponmani,100.0,6108.0,False
+206,5,Cuddalore,alluvial,wet,delux ponni,80.0,6181.0,False
+207,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6161.0,False
+208,5,Panruti,clay,wet,delux ponni,80.0,6307.0,False
+209,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6311.0,False
+210,5,Sankarapuram,alluvial,dry,CO_43,90.0,6109.0,False
+211,5,Chinnasalem,alluvial,dry,ponmani,100.0,6384.0,False
+212,5,Cuddalore,alluvial,dry,delux ponni,80.0,6207.0,False
+213,5,Kurinjipadi,clay,dry,CO_43,90.0,6161.0,False
+214,5,Panruti,alluvial,dry,ponmani,100.0,6057.0,False
+215,5,Kallakurichi,clay,dry,delux ponni,80.0,6410.0,False
+216,5,Sankarapuram,clay,dry,CO_43,90.0,6171.0,False
+217,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6050.0,False
+218,5,Cuddalore,clay,dry,ponmani,100.0,6122.0,False
+219,5,Kurinjipadi,clay,dry,CO_43,90.0,6015.0,False
+220,5,Panruti,clay,dry,ponmani,100.0,6213.0,False
+221,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6227.0,False
+222,5,Sankarapuram,alluvial,dry,CO_43,90.0,6362.0,False
+223,5,Chinnasalem,alluvial,dry,ponmani,100.0,6151.0,False
+224,5,Cuddalore,clay,dry,delux ponni,80.0,6363.0,False
+225,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6418.0,False
+226,5,Panruti,clay,dry,delux ponni,80.0,6209.0,False
+227,5,Kallakurichi,alluvial,dry,ponmani,100.0,6431.0,False
+228,5,Sankarapuram,alluvial,dry,CO_43,90.0,6280.0,False
+229,5,Chinnasalem,clay,dry,ponmani,100.0,6161.0,False
+230,5,Cuddalore,clay,dry,delux ponni,80.0,6311.0,False
+231,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6050.0,False
+232,5,Panruti,clay,dry,ponmani,100.0,6122.0,False
+233,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6115.0,False
+234,5,Sankarapuram,clay,dry,CO_43,90.0,6321.0,False
+235,5,Chinnasalem,clay,dry,delux ponni,80.0,6227.0,False
+236,5,Cuddalore,alluvial,dry,ponmani,100.0,5787.0,False
+237,5,Kurinjipadi,clay,dry,ponmani,100.0,5907.0,False
+238,5,Panruti,alluvial,dry,ponmani,100.0,5757.0,False
+239,5,Kallakurichi,clay,dry,ponmani,100.0,5867.0,False
+240,5,Sankarapuram,alluvial,dry,CO_43,90.0,5970.0,False
+241,5,Chinnasalem,alluvial,dry,ponmani,100.0,5997.0,False
+242,5,Cuddalore,clay,dry,ponmani,100.0,5722.0,False
+243,5,Kurinjipadi,alluvial,dry,ponmani,100.0,5492.0,False
+244,5,Panruti,clay,dry,delux ponni,80.0,6325.0,False
+245,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6469.0,False
+246,5,Sankarapuram,clay,dry,delux ponni,80.0,6280.0,False
+247,5,Chinnasalem,alluvial,dry,ponmani,100.0,6108.0,False
+248,5,Cuddalore,clay,dry,delux ponni,80.0,6181.0,False
+249,5,Kurinjipadi,clay,dry,CO_43,90.0,6161.0,False
+250,5,Panruti,clay,dry,delux ponni,80.0,6307.0,False
+251,5,Kallakurichi,clay,dry,delux ponni,80.0,6311.0,False
+252,5,Sankarapuram,alluvial,dry,CO_43,90.0,6109.0,False
+253,5,Chinnasalem,clay,dry,ponmani,100.0,6384.0,False
+254,5,Cuddalore,clay,dry,delux ponni,80.0,6207.0,False
+255,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6161.0,False
+256,5,Panruti,clay,dry,ponmani,100.0,6057.0,False
+257,5,Kallakurichi,clay,dry,delux ponni,80.0,6410.0,False
+258,5,Sankarapuram,alluvial,dry,CO_43,90.0,6171.0,False
+259,5,Chinnasalem,clay,dry,delux ponni,80.0,6050.0,False
+260,5,Cuddalore,clay,dry,ponmani,100.0,6122.0,False
+261,5,Kurinjipadi,clay,dry,CO_43,90.0,6015.0,False
+262,5,Panruti,alluvial,dry,ponmani,100.0,6213.0,False
+263,5,Kallakurichi,clay,dry,delux ponni,80.0,6227.0,False
+264,5,Sankarapuram,clay,dry,CO_43,90.0,6362.0,False
+265,5,Chinnasalem,alluvial,dry,ponmani,100.0,6151.0,False
+266,5,Cuddalore,alluvial,dry,delux ponni,80.0,6363.0,False
+267,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6418.0,False
+268,5,Panruti,alluvial,dry,delux ponni,80.0,6209.0,False
+269,5,Kallakurichi,alluvial,dry,ponmani,100.0,6431.0,False
+270,5,Sankarapuram,alluvial,dry,CO_43,90.0,6280.0,False
+271,5,Chinnasalem,alluvial,dry,ponmani,100.0,6161.0,False
+272,5,Cuddalore,clay,dry,delux ponni,80.0,6311.0,False
+273,5,Kurinjipadi,clay,dry,CO_43,90.0,6050.0,False
+274,5,Panruti,clay,dry,ponmani,100.0,6122.0,False
+275,5,Kallakurichi,clay,dry,delux ponni,80.0,6115.0,False
+276,5,Sankarapuram,clay,dry,CO_43,90.0,6321.0,False
+277,5,Chinnasalem,clay,dry,delux ponni,80.0,6227.0,False
+278,5,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+279,5,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+280,5,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+281,5,Kallakurichi,alluvial,dry,ponmani,100.0,5492.0,False
+282,5,Sankarapuram,alluvial,dry,CO_43,90.0,5873.0,False
+283,5,Chinnasalem,alluvial,dry,ponmani,100.0,5836.0,False
+284,5,Cuddalore,clay,dry,ponmani,100.0,5916.0,False
+285,5,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+286,5,Panruti,alluvial,dry,delux ponni,80.0,6325.0,False
+287,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6469.0,False
+288,5,Sankarapuram,clay,dry,delux ponni,80.0,6280.0,False
+289,5,Chinnasalem,clay,dry,ponmani,100.0,6108.0,False
+290,5,Cuddalore,clay,dry,delux ponni,80.0,6181.0,False
+291,5,Kurinjipadi,clay,dry,CO_43,90.0,6161.0,False
+292,5,Panruti,clay,dry,delux ponni,80.0,6307.0,False
+293,5,Kallakurichi,clay,dry,delux ponni,80.0,6311.0,False
+294,5,Sankarapuram,clay,dry,CO_43,90.0,6109.0,False
+295,5,Chinnasalem,alluvial,dry,ponmani,100.0,6384.0,False
+296,5,Cuddalore,clay,dry,delux ponni,80.0,6207.0,False
+297,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6161.0,False
+298,5,Panruti,clay,dry,ponmani,100.0,6057.0,False
+299,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6410.0,False
+300,5,Sankarapuram,alluvial,dry,CO_43,90.0,6171.0,False
+301,5,Chinnasalem,clay,dry,delux ponni,80.0,6050.0,False
+302,5,Cuddalore,alluvial,dry,ponmani,100.0,6122.0,False
+303,5,Kurinjipadi,clay,dry,CO_43,90.0,6015.0,False
+304,5,Panruti,alluvial,dry,ponmani,100.0,6213.0,False
+305,5,Kallakurichi,clay,dry,delux ponni,80.0,6227.0,False
+306,5,Sankarapuram,alluvial,dry,CO_43,90.0,6362.0,False
+307,5,Chinnasalem,clay,dry,ponmani,100.0,6151.0,False
+308,5,Cuddalore,clay,dry,delux ponni,80.0,6363.0,False
+309,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6418.0,False
+310,5,Panruti,clay,dry,delux ponni,80.0,6209.0,False
+311,5,Kallakurichi,clay,dry,ponmani,100.0,6431.0,False
+312,5,Sankarapuram,alluvial,dry,CO_43,90.0,6280.0,False
+313,5,Chinnasalem,clay,dry,ponmani,100.0,6161.0,False
+314,5,Cuddalore,clay,dry,delux ponni,80.0,6311.0,False
+315,5,Kurinjipadi,clay,dry,CO_43,90.0,6050.0,False
+316,5,Panruti,clay,dry,ponmani,100.0,6122.0,False
+317,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6115.0,False
+318,5,Sankarapuram,clay,dry,CO_43,90.0,6321.0,False
+319,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6227.0,False
+320,5,Cuddalore,clay,dry,ponmani,100.0,5855.0,False
+321,5,Kurinjipadi,clay,wet,ponmani,100.0,5453.0,False
+322,5,Panruti,alluvial,wet,ponmani,100.0,5612.0,False
+323,5,Kallakurichi,clay,wet,ponmani,100.0,5873.0,False
+324,5,Sankarapuram,alluvial,wet,CO_43,90.0,5883.0,False
+325,5,Chinnasalem,alluvial,wet,ponmani,100.0,5836.0,False
+326,5,Cuddalore,clay,wet,ponmani,100.0,5723.0,False
+327,5,Kurinjipadi,alluvial,wet,ponmani,100.0,5492.0,False
+328,5,Panruti,alluvial,wet,delux ponni,80.0,6325.0,False
+329,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6469.0,False
+330,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6280.0,False
+331,5,Chinnasalem,clay,wet,ponmani,100.0,6108.0,False
+332,5,Cuddalore,alluvial,wet,delux ponni,80.0,6181.0,False
+333,5,Kurinjipadi,clay,wet,CO_43,90.0,6161.0,False
+334,5,Panruti,clay,wet,delux ponni,80.0,6307.0,False
+335,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6311.0,False
+336,5,Sankarapuram,clay,wet,CO_43,90.0,6109.0,False
+337,5,Chinnasalem,clay,wet,ponmani,100.0,6384.0,False
+338,5,Cuddalore,clay,wet,delux ponni,80.0,6207.0,False
+339,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6161.0,False
+340,5,Panruti,alluvial,wet,ponmani,100.0,6057.0,False
+341,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6410.0,False
+342,5,Sankarapuram,clay,wet,CO_43,90.0,6171.0,False
+343,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6050.0,False
+344,5,Cuddalore,clay,dry,ponmani,100.0,6122.0,False
+345,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6015.0,False
+346,5,Panruti,alluvial,dry,ponmani,100.0,6213.0,False
+347,5,Kallakurichi,clay,dry,delux ponni,80.0,6227.0,False
+348,5,Sankarapuram,clay,dry,CO_43,90.0,6362.0,False
+349,5,Chinnasalem,alluvial,dry,ponmani,100.0,6151.0,False
+350,5,Chinnasalem,clay,dry,delux ponni,80.0,6363.0,False
+351,5,Chinnasalem,alluvial,dry,CO_43,90.0,6418.0,False
+352,5,Chinnasalem,clay,dry,delux ponni,80.0,6209.0,False
+353,5,Chinnasalem,clay,dry,ponmani,100.0,6431.0,False
+354,5,Kallakurichi,alluvial,dry,CO_43,90.0,6280.0,False
+355,5,Kallakurichi,clay,dry,ponmani,100.0,6161.0,False
+356,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6311.0,False
+357,5,Kallakurichi,clay,dry,CO_43,90.0,6050.0,False
+358,5,Panruti,alluvial,dry,ponmani,100.0,6122.0,False
+359,5,Panruti,alluvial,dry,delux ponni,80.0,6115.0,False
+360,5,Panruti,clay,dry,CO_43,90.0,6321.0,False
+361,5,Panruti,alluvial,dry,delux ponni,80.0,6227.0,False
+362,5,Panruti,clay,wet,ponmani,100.0,5891.0,False
+363,5,Cuddalore,alluvial,wet,ponmani,100.0,5986.0,False
+364,5,Cuddalore,clay,wet,ponmani,100.0,5420.0,False
+365,5,Cuddalore,alluvial,wet,ponmani,100.0,5454.0,False
+366,5,Cuddalore,clay,wet,CO_43,90.0,5532.0,False
+367,5,Cuddalore,clay,wet,ponmani,100.0,5680.0,False
+368,5,Cuddalore,clay,wet,ponmani,100.0,5836.0,False
+369,5,Cuddalore,clay,wet,ponmani,100.0,5873.0,False
+370,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6325.0,False
+371,5,Kurinjipadi,clay,wet,delux ponni,80.0,6469.0,False
+372,5,Kurinjipadi,clay,wet,delux ponni,80.0,6280.0,False
+373,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6108.0,False
+374,5,Kurinjipadi,clay,wet,delux ponni,80.0,6181.0,False
+375,5,Kurinjipadi,clay,wet,CO_43,90.0,6161.0,False
+376,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6307.0,False
+377,5,Kurinjipadi,clay,wet,delux ponni,80.0,6311.0,False
+378,5,Kurinjipadi,clay,wet,CO_43,90.0,6109.0,False
+379,5,Kurinjipadi,clay,wet,ponmani,100.0,6384.0,False
+380,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6207.0,False
+381,5,Sankarapuram,clay,wet,CO_43,90.0,6161.0,False
+382,5,Sankarapuram,clay,wet,ponmani,100.0,6057.0,False
+383,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6410.0,False
+384,5,Sankarapuram,alluvial,wet,CO_43,90.0,6171.0,False
+385,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6050.0,False
+386,5,Sankarapuram,alluvial,wet,ponmani,100.0,6122.0,False
+387,5,Sankarapuram,alluvial,wet,CO_43,90.0,6015.0,False
+388,5,Sankarapuram,alluvial,wet,ponmani,100.0,6213.0,False
+389,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6227.0,False
+390,5,Sankarapuram,clay,wet,CO_43,90.0,6362.0,False
+391,5,Sankarapuram,clay,wet,ponmani,100.0,6151.0,False
+392,5,Sankarapuram,clay,wet,delux ponni,80.0,6363.0,False
+393,5,Sankarapuram,clay,wet,CO_43,90.0,6418.0,False
+394,5,Sankarapuram,clay,dry,delux ponni,80.0,6209.0,False
+395,5,Sankarapuram,clay,dry,ponmani,100.0,6431.0,False
+396,5,Sankarapuram,clay,dry,CO_43,90.0,6280.0,False
+397,5,Sankarapuram,clay,dry,ponmani,100.0,6161.0,False
+398,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6311.0,False
+399,5,Sankarapuram,alluvial,dry,CO_43,90.0,6050.0,False
+400,5,Cuddalore,alluvial,dry,ponmani,100.0,6122.0,False
+401,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6115.0,False
+402,5,Panruti,alluvial,dry,CO_43,90.0,6321.0,False
+403,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6227.0,False
+404,5,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+405,5,Chinnasalem,alluvial,dry,ponmani,100.0,5463.0,False
+406,5,Cuddalore,clay,dry,ponmani,100.0,5492.0,False
+407,5,Kurinjipadi,clay,dry,ponmani,100.0,5723.0,False
+408,5,Panruti,clay,dry,CO_43,90.0,5836.0,False
+409,5,Kallakurichi,clay,dry,ponmani,100.0,5855.0,False
+410,5,Sankarapuram,clay,dry,ponmani,100.0,5836.0,False
+411,5,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+412,5,Cuddalore,clay,dry,delux ponni,80.0,6020.0,False
+413,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6417.0,False
+414,5,Panruti,clay,dry,delux ponni,80.0,6396.0,False
+415,5,Kallakurichi,alluvial,dry,ponmani,100.0,5836.0,False
+416,5,Sankarapuram,clay,dry,delux ponni,80.0,6311.0,False
+417,5,Chinnasalem,alluvial,wet,CO_43,90.0,5863.0,False
+418,5,Cuddalore,alluvial,wet,delux ponni,80.0,6081.0,False
+419,5,Kurinjipadi,clay,wet,delux ponni,80.0,6284.0,False
+420,5,Panruti,alluvial,wet,CO_43,90.0,5836.0,False
+421,5,Kallakurichi,clay,wet,ponmani,100.0,5723.0,False
+422,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6193.0,False
+423,5,Chinnasalem,clay,wet,CO_43,90.0,5873.0,False
+424,5,Cuddalore,alluvial,wet,ponmani,100.0,5463.0,False
+425,5,Kurinjipadi,clay,wet,delux ponni,80.0,6228.0,False
+426,5,Panruti,clay,wet,CO_43,90.0,5453.0,False
+427,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6050.0,False
+428,5,Sankarapuram,clay,dry,ponmani,100.0,6122.0,False
+429,5,Chinnasalem,clay,dry,CO_43,90.0,6115.0,False
+430,5,Cuddalore,alluvial,dry,ponmani,100.0,6015.0,False
+431,5,Kurinjipadi,clay,dry,delux ponni,80.0,6321.0,False
+432,5,Panruti,clay,dry,CO_43,90.0,6213.0,False
+433,5,Kallakurichi,clay,dry,ponmani,100.0,6227.0,False
+434,5,Sankarapuram,clay,dry,delux ponni,80.0,6416.0,False
+435,5,Chinnasalem,alluvial,dry,CO_43,90.0,6227.0,False
+436,5,Cuddalore,clay,dry,delux ponni,80.0,6362.0,False
+437,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6177.0,False
+438,5,Panruti,clay,wet,CO_43,90.0,6286.0,False
+439,5,Kallakurichi,clay,wet,ponmani,100.0,6151.0,False
+440,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6189.0,False
+441,5,Chinnasalem,clay,wet,CO_43,90.0,6363.0,False
+442,5,Cuddalore,alluvial,wet,ponmani,100.0,6092.0,False
+443,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6192.0,False
+444,5,Panruti,clay,wet,CO_43,90.0,6404.0,False
+445,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6418.0,False
+446,5,Sankarapuram,alluvial,wet,ponmani,100.0,6356.0,False
+447,5,Chinnasalem,alluvial,wet,ponmani,100.0,6159.0,False
+448,5,Cuddalore,alluvial,wet,ponmani,100.0,6209.0,False
+449,5,Kurinjipadi,clay,wet,ponmani,100.0,6115.0,False
+450,5,Panruti,alluvial,wet,CO_43,90.0,6431.0,False
+451,5,Kallakurichi,clay,wet,ponmani,100.0,6071.0,False
+452,5,Sankarapuram,clay,wet,ponmani,100.0,6325.0,False
+453,5,Chinnasalem,alluvial,wet,ponmani,100.0,6469.0,False
+454,5,Cuddalore,clay,wet,delux ponni,80.0,6280.0,False
+455,5,Kurinjipadi,clay,wet,delux ponni,80.0,6108.0,False
+456,5,Panruti,clay,wet,delux ponni,80.0,6181.0,False
+457,5,Kallakurichi,alluvial,wet,ponmani,100.0,6161.0,False
+458,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6307.0,False
+459,5,Chinnasalem,alluvial,wet,CO_43,90.0,6311.0,False
+460,5,Cuddalore,clay,dry,delux ponni,80.0,6109.0,False
+461,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6384.0,False
+462,5,Panruti,clay,dry,CO_43,90.0,6207.0,False
+463,5,Kallakurichi,alluvial,dry,ponmani,100.0,6161.0,False
+464,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6057.0,False
+465,5,Chinnasalem,clay,dry,CO_43,90.0,6410.0,False
+466,5,Cuddalore,clay,dry,ponmani,100.0,6171.0,False
+467,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6050.0,False
+468,5,Panruti,clay,dry,CO_43,90.0,6122.0,False
+469,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6015.0,False
+470,5,Sankarapuram,clay,dry,ponmani,100.0,6213.0,False
+471,5,Chinnasalem,clay,wet,CO_43,90.0,6227.0,False
+472,5,Cuddalore,alluvial,wet,ponmani,100.0,6362.0,False
+473,5,Kurinjipadi,clay,wet,delux ponni,80.0,6151.0,False
+474,5,Panruti,alluvial,wet,CO_43,90.0,6363.0,False
+475,5,Kallakurichi,clay,wet,ponmani,100.0,6418.0,False
+476,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6209.0,False
+477,5,Chinnasalem,alluvial,wet,CO_43,90.0,6431.0,False
+478,5,Cuddalore,clay,wet,delux ponni,80.0,6280.0,False
+479,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6161.0,False
+480,5,Panruti,clay,wet,CO_43,90.0,6311.0,False
+481,5,Kallakurichi,alluvial,wet,ponmani,100.0,6050.0,False
+482,5,Sankarapuram,clay,wet,delux ponni,80.0,6122.0,False
+483,5,Chinnasalem,alluvial,wet,CO_43,90.0,6115.0,False
+484,5,Cuddalore,clay,dry,ponmani,100.0,6321.0,False
+485,5,Kurinjipadi,clay,dry,delux ponni,80.0,6227.0,False
+486,5,Panruti,clay,dry,CO_43,90.0,6416.0,False
+487,5,Kallakurichi,clay,dry,delux ponni,80.0,6177.0,False
+488,5,Sankarapuram,alluvial,dry,ponmani,100.0,6189.0,False
+489,5,Chinnasalem,clay,dry,ponmani,100.0,6092.0,False
+490,5,Cuddalore,clay,dry,ponmani,100.0,6356.0,False
+491,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+492,5,Panruti,clay,dry,CO_43,90.0,6071.0,False
+493,5,Kallakurichi,clay,wet,ponmani,100.0,6108.0,False
+494,5,Sankarapuram,alluvial,wet,ponmani,100.0,6307.0,False
+495,5,Chinnasalem,clay,wet,ponmani,100.0,6109.0,False
+496,5,Cuddalore,clay,wet,delux ponni,80.0,6325.0,False
+497,5,Kurinjipadi,clay,wet,delux ponni,80.0,6469.0,False
+498,5,Panruti,alluvial,wet,delux ponni,80.0,6280.0,False
+499,5,Kallakurichi,clay,wet,ponmani,100.0,6181.0,False
+500,5,Sankarapuram,clay,wet,delux ponni,80.0,6307.0,False
+501,5,Chinnasalem,alluvial,wet,CO_43,90.0,6311.0,False
+502,5,Cuddalore,alluvial,wet,delux ponni,80.0,6207.0,False
+503,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6410.0,False
+504,5,Panruti,alluvial,dry,CO_43,90.0,6050.0,False
+505,5,Kallakurichi,alluvial,dry,ponmani,100.0,6227.0,False
+506,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6363.0,False
+507,5,Chinnasalem,alluvial,dry,CO_43,90.0,6209.0,False
+508,5,Cuddalore,clay,dry,ponmani,100.0,6311.0,False
+509,5,Kurinjipadi,clay,dry,delux ponni,80.0,6115.0,False
+510,5,Panruti,clay,dry,CO_43,90.0,6227.0,False
+511,5,Kallakurichi,clay,dry,delux ponni,80.0,6325.0,False
+512,5,Sankarapuram,clay,dry,ponmani,100.0,6469.0,False
+513,5,Chinnasalem,clay,dry,CO_43,90.0,6280.0,False
+514,5,Cuddalore,clay,wet,ponmani,100.0,6181.0,False
+515,5,Kurinjipadi,clay,wet,delux ponni,80.0,6307.0,False
+516,5,Panruti,alluvial,wet,CO_43,90.0,6311.0,False
+517,5,Kallakurichi,alluvial,wet,ponmani,100.0,6207.0,False
+518,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6410.0,False
+519,5,Chinnasalem,alluvial,wet,CO_43,90.0,6050.0,False
+520,5,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+521,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6363.0,False
+522,5,Panruti,alluvial,wet,CO_43,90.0,6209.0,False
+523,5,Kallakurichi,alluvial,wet,ponmani,100.0,6311.0,False
+524,5,Sankarapuram,clay,wet,delux ponni,80.0,6115.0,False
+525,5,Chinnasalem,clay,wet,CO_43,90.0,6227.0,False
+526,5,Cuddalore,clay,dry,ponmani,100.0,6325.0,False
+527,5,Kurinjipadi,clay,dry,delux ponni,80.0,6469.0,False
+528,5,Panruti,clay,dry,CO_43,90.0,6280.0,False
+529,5,Kallakurichi,clay,dry,delux ponni,80.0,6181.0,False
+530,5,Sankarapuram,clay,dry,ponmani,100.0,6307.0,False
+531,5,Chinnasalem,alluvial,dry,ponmani,100.0,6311.0,False
+532,5,Cuddalore,clay,dry,ponmani,100.0,6207.0,False
+533,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6410.0,False
+534,5,Panruti,clay,dry,CO_43,90.0,6050.0,False
+535,5,Kallakurichi,alluvial,dry,ponmani,100.0,6227.0,False
+536,5,Sankarapuram,alluvial,wet,ponmani,100.0,6363.0,False
+537,5,Chinnasalem,clay,wet,ponmani,100.0,6209.0,False
+538,5,Cuddalore,alluvial,wet,delux ponni,80.0,6311.0,False
+539,5,Kurinjipadi,clay,wet,delux ponni,80.0,6115.0,False
+540,5,Panruti,alluvial,wet,delux ponni,80.0,6227.0,False
+541,5,Kallakurichi,clay,wet,ponmani,100.0,6325.0,False
+542,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6469.0,False
+543,5,Chinnasalem,clay,wet,CO_43,90.0,6280.0,False
+544,5,Cuddalore,clay,wet,delux ponni,80.0,6181.0,False
+545,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6307.0,False
+546,5,Panruti,clay,wet,CO_43,90.0,6311.0,False
+547,5,Kallakurichi,clay,wet,ponmani,100.0,6207.0,False
+548,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6410.0,False
+549,5,Chinnasalem,clay,wet,CO_43,90.0,6050.0,False
+550,5,Chinnasalem,clay,wet,ponmani,100.0,6227.0,False
+551,5,Chinnasalem,clay,wet,delux ponni,80.0,6363.0,False
+552,5,Chinnasalem,clay,wet,CO_43,90.0,6209.0,False
+553,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6311.0,False
+554,5,Kallakurichi,clay,wet,ponmani,100.0,6115.0,False
+555,5,Kallakurichi,alluvial,wet,CO_43,90.0,6227.0,False
+556,5,Kallakurichi,clay,wet,ponmani,100.0,6325.0,False
+557,5,Kallakurichi,clay,wet,delux ponni,80.0,6469.0,False
+558,5,Panruti,alluvial,wet,CO_43,90.0,6280.0,False
+559,5,Panruti,clay,wet,ponmani,100.0,6181.0,False
+560,5,Panruti,alluvial,wet,delux ponni,80.0,6307.0,False
+561,5,Panruti,alluvial,wet,CO_43,90.0,6311.0,False
+562,5,Panruti,clay,wet,delux ponni,80.0,6207.0,False
+563,5,Cuddalore,alluvial,wet,ponmani,100.0,6410.0,False
+564,5,Cuddalore,alluvial,wet,CO_43,90.0,6050.0,False
+565,5,Cuddalore,alluvial,wet,ponmani,100.0,6227.0,False
+566,5,Cuddalore,alluvial,wet,delux ponni,80.0,6363.0,False
+567,5,Cuddalore,clay,wet,CO_43,90.0,6209.0,False
+568,5,Cuddalore,alluvial,wet,ponmani,100.0,6311.0,False
+569,5,Cuddalore,clay,wet,delux ponni,80.0,6115.0,False
+570,5,Kurinjipadi,clay,wet,CO_43,90.0,6227.0,False
+571,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6020.0,False
+572,5,Kurinjipadi,clay,dry,ponmani,100.0,6417.0,False
+573,5,Kurinjipadi,clay,dry,ponmani,100.0,6396.0,False
+574,5,Kurinjipadi,clay,dry,ponmani,100.0,6311.0,False
+575,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6081.0,False
+576,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6284.0,False
+577,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6193.0,False
+578,5,Kurinjipadi,clay,dry,ponmani,100.0,6228.0,False
+579,5,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+580,5,Sankarapuram,clay,dry,delux ponni,80.0,6050.0,False
+581,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6122.0,False
+582,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6115.0,False
+583,5,Sankarapuram,clay,wet,ponmani,100.0,6015.0,False
+584,5,Sankarapuram,clay,wet,delux ponni,80.0,6321.0,False
+585,5,Sankarapuram,alluvial,wet,CO_43,90.0,6213.0,False
+586,5,Sankarapuram,clay,wet,delux ponni,80.0,6227.0,False
+587,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6416.0,False
+588,5,Sankarapuram,clay,wet,CO_43,90.0,6227.0,False
+589,5,Sankarapuram,clay,wet,ponmani,100.0,6362.0,False
+590,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6177.0,False
+591,5,Sankarapuram,clay,wet,CO_43,90.0,6286.0,False
+592,5,Sankarapuram,alluvial,wet,ponmani,100.0,6151.0,False
+593,5,Sankarapuram,clay,wet,delux ponni,80.0,6189.0,False
+594,5,Sankarapuram,alluvial,wet,CO_43,90.0,6363.0,False
+595,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6092.0,False
+596,5,Sankarapuram,clay,wet,ponmani,100.0,6192.0,False
+597,5,Sankarapuram,alluvial,wet,CO_43,90.0,6404.0,False
+598,5,Sankarapuram,clay,wet,ponmani,100.0,6418.0,False
+599,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6356.0,False
+600,5,Cuddalore,clay,wet,CO_43,90.0,6159.0,False
+601,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6209.0,False
+602,5,Panruti,clay,wet,delux ponni,80.0,6115.0,False
+603,5,Kallakurichi,clay,wet,CO_43,90.0,6431.0,False
+604,5,Sankarapuram,clay,wet,delux ponni,80.0,6071.0,False
+605,5,Chinnasalem,clay,wet,ponmani,100.0,6325.0,False
+606,5,Cuddalore,alluvial,wet,CO_43,90.0,6469.0,False
+607,5,Kurinjipadi,clay,wet,ponmani,100.0,6280.0,False
+608,5,Panruti,clay,wet,delux ponni,80.0,6108.0,False
+609,5,Kallakurichi,alluvial,wet,CO_43,90.0,6181.0,False
+610,5,Sankarapuram,clay,wet,ponmani,100.0,6161.0,False
+611,5,Chinnasalem,clay,wet,delux ponni,80.0,6307.0,False
+612,5,Cuddalore,alluvial,wet,CO_43,90.0,6311.0,False
+613,5,Kurinjipadi,clay,wet,delux ponni,80.0,6109.0,False
+614,5,Panruti,clay,dry,ponmani,100.0,6384.0,False
+615,5,Kallakurichi,clay,dry,ponmani,100.0,6207.0,False
+616,5,Sankarapuram,alluvial,dry,ponmani,100.0,6161.0,False
+617,5,Chinnasalem,clay,dry,ponmani,100.0,6057.0,False
+618,5,Cuddalore,clay,dry,CO_43,90.0,6410.0,False
+619,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6171.0,False
+620,5,Panruti,alluvial,dry,ponmani,100.0,6050.0,False
+621,5,Kallakurichi,alluvial,dry,ponmani,100.0,6122.0,False
+622,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6015.0,False
+623,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6213.0,False
+624,5,Cuddalore,alluvial,dry,delux ponni,80.0,6227.0,False
+625,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6362.0,False
+626,5,Panruti,clay,dry,delux ponni,80.0,6151.0,False
+627,5,Kallakurichi,clay,dry,CO_43,90.0,6363.0,False
+628,5,Sankarapuram,clay,dry,delux ponni,80.0,6418.0,False
+629,5,Chinnasalem,clay,dry,delux ponni,80.0,6209.0,False
+630,5,Cuddalore,clay,wet,CO_43,90.0,6431.0,False
+631,5,Kurinjipadi,clay,wet,ponmani,100.0,6280.0,False
+632,5,Panruti,clay,wet,delux ponni,80.0,6161.0,False
+633,5,Kallakurichi,clay,wet,CO_43,90.0,6311.0,False
+634,5,Sankarapuram,alluvial,wet,ponmani,100.0,6050.0,False
+635,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6122.0,False
+636,5,Cuddalore,alluvial,wet,CO_43,90.0,6115.0,False
+637,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6321.0,False
+638,5,Panruti,clay,dry,ponmani,100.0,6227.0,False
+639,5,Kallakurichi,alluvial,dry,CO_43,90.0,6416.0,False
+640,5,Sankarapuram,alluvial,dry,ponmani,100.0,6177.0,False
+641,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6189.0,False
+642,5,Cuddalore,clay,dry,CO_43,90.0,6092.0,False
+643,5,Kurinjipadi,clay,dry,ponmani,100.0,6356.0,False
+644,5,Panruti,clay,dry,delux ponni,80.0,6115.0,False
+645,5,Kallakurichi,clay,dry,CO_43,90.0,6071.0,False
+646,5,Sankarapuram,clay,dry,delux ponni,80.0,6108.0,False
+647,5,Chinnasalem,clay,wet,ponmani,100.0,6307.0,False
+648,5,Cuddalore,clay,wet,CO_43,90.0,6109.0,False
+649,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6325.0,False
+650,5,Panruti,clay,wet,delux ponni,80.0,6469.0,False
+651,5,Kallakurichi,alluvial,wet,CO_43,90.0,6280.0,False
+652,5,Sankarapuram,clay,wet,ponmani,100.0,6181.0,False
+653,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6307.0,False
+654,5,Cuddalore,alluvial,wet,CO_43,90.0,6311.0,False
+655,5,Kurinjipadi,clay,wet,delux ponni,80.0,6207.0,False
+656,5,Panruti,alluvial,wet,ponmani,100.0,6410.0,False
+657,5,Kallakurichi,clay,wet,ponmani,100.0,6050.0,False
+658,5,Sankarapuram,alluvial,wet,ponmani,100.0,6227.0,False
+659,5,Chinnasalem,clay,wet,ponmani,100.0,6363.0,False
+660,5,Cuddalore,alluvial,wet,CO_43,90.0,6209.0,False
+661,5,Kurinjipadi,clay,wet,ponmani,100.0,6311.0,False
+662,5,Panruti,clay,wet,ponmani,100.0,6115.0,False
+663,5,Kallakurichi,alluvial,wet,ponmani,100.0,6227.0,False
+664,5,Sankarapuram,clay,wet,delux ponni,80.0,6325.0,False
+665,5,Chinnasalem,clay,dry,delux ponni,80.0,6469.0,False
+666,5,Cuddalore,alluvial,dry,delux ponni,80.0,6280.0,False
+667,5,Kurinjipadi,clay,dry,ponmani,100.0,6181.0,False
+668,5,Panruti,clay,dry,delux ponni,80.0,6307.0,False
+669,5,Kallakurichi,clay,dry,CO_43,90.0,6311.0,False
+670,5,Sankarapuram,clay,dry,delux ponni,80.0,6207.0,False
+671,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6410.0,False
+672,5,Cuddalore,clay,dry,CO_43,90.0,6050.0,False
+673,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6227.0,False
+674,5,Panruti,clay,dry,delux ponni,80.0,6363.0,False
+675,5,Kallakurichi,clay,wet,CO_43,90.0,6209.0,False
+676,5,Sankarapuram,alluvial,wet,ponmani,100.0,6311.0,False
+677,5,Chinnasalem,clay,wet,delux ponni,80.0,6115.0,False
+678,5,Cuddalore,alluvial,wet,CO_43,90.0,6227.0,False
+679,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6325.0,False
+680,5,Panruti,clay,wet,ponmani,100.0,6469.0,False
+681,5,Kallakurichi,alluvial,wet,CO_43,90.0,6280.0,False
+682,5,Sankarapuram,alluvial,wet,ponmani,100.0,6181.0,False
+683,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6307.0,False
+684,5,Cuddalore,alluvial,wet,CO_43,90.0,6311.0,False
+685,5,Kurinjipadi,clay,wet,ponmani,100.0,6207.0,False
+686,5,Panruti,alluvial,dry,delux ponni,80.0,6410.0,False
+687,5,Kallakurichi,clay,dry,CO_43,90.0,6050.0,False
+688,5,Sankarapuram,clay,dry,delux ponni,80.0,6227.0,False
+689,5,Chinnasalem,alluvial,dry,ponmani,100.0,6363.0,False
+690,5,Cuddalore,clay,dry,CO_43,90.0,6209.0,False
+691,5,Kurinjipadi,clay,dry,ponmani,100.0,6311.0,False
+692,5,Panruti,clay,dry,delux ponni,80.0,6115.0,False
+693,5,Kallakurichi,alluvial,dry,CO_43,90.0,6227.0,False
+694,5,Sankarapuram,alluvial,dry,ponmani,100.0,6325.0,False
+695,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6469.0,False
+696,5,Cuddalore,clay,wet,CO_43,90.0,6280.0,False
+697,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6181.0,False
+698,5,Panruti,clay,wet,ponmani,100.0,6307.0,False
+699,5,Kallakurichi,alluvial,wet,ponmani,100.0,6311.0,False
+700,5,Sankarapuram,alluvial,wet,ponmani,100.0,6207.0,False
+701,5,Chinnasalem,clay,wet,ponmani,100.0,6410.0,False
+702,5,Cuddalore,clay,wet,CO_43,90.0,6050.0,False
+703,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6227.0,False
+704,5,Panruti,clay,wet,ponmani,100.0,6363.0,False
+705,5,Kallakurichi,alluvial,wet,ponmani,100.0,6209.0,False
+706,5,Sankarapuram,clay,wet,delux ponni,80.0,6311.0,False
+707,5,Chinnasalem,clay,wet,delux ponni,80.0,6115.0,False
+708,5,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+709,5,Kurinjipadi,clay,dry,ponmani,100.0,6325.0,False
+710,5,Panruti,alluvial,dry,delux ponni,80.0,6469.0,False
+711,5,Kallakurichi,clay,dry,CO_43,90.0,6280.0,False
+712,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6181.0,False
+713,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6307.0,False
+714,5,Cuddalore,clay,dry,CO_43,90.0,6311.0,False
+715,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6207.0,False
+716,5,Panruti,clay,dry,delux ponni,80.0,6410.0,False
+717,5,Kallakurichi,alluvial,dry,CO_43,90.0,6050.0,False
+718,5,Sankarapuram,clay,dry,ponmani,100.0,6227.0,False
+719,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6363.0,False
+720,5,Cuddalore,clay,wet,CO_43,90.0,6209.0,False
+721,5,Kurinjipadi,clay,wet,delux ponni,80.0,6311.0,False
+722,5,Panruti,clay,wet,ponmani,100.0,6115.0,False
+723,5,Kallakurichi,clay,wet,CO_43,90.0,6227.0,False
+724,5,Sankarapuram,alluvial,wet,ponmani,100.0,6020.0,False
+725,5,Chinnasalem,clay,wet,delux ponni,80.0,6417.0,False
+726,5,Cuddalore,clay,wet,CO_43,90.0,6396.0,False
+727,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6311.0,False
+728,5,Panruti,clay,wet,delux ponni,80.0,6081.0,False
+729,5,Kallakurichi,clay,wet,CO_43,90.0,6284.0,False
+730,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6193.0,False
+731,5,Chinnasalem,clay,wet,ponmani,100.0,6228.0,False
+732,5,Cuddalore,clay,wet,CO_43,90.0,5838.0,False
+733,5,Kurinjipadi,clay,wet,ponmani,100.0,5902.0,False
+734,5,Panruti,alluvial,dry,delux ponni,80.0,6050.0,False
+735,5,Kallakurichi,clay,dry,CO_43,90.0,6122.0,False
+736,5,Sankarapuram,clay,dry,ponmani,100.0,6115.0,False
+737,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6015.0,False
+738,5,Cuddalore,alluvial,dry,CO_43,90.0,6321.0,False
+739,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6213.0,False
+740,5,Panruti,alluvial,dry,ponmani,100.0,6227.0,False
+741,5,Kallakurichi,alluvial,dry,ponmani,100.0,6416.0,False
+742,5,Sankarapuram,alluvial,dry,ponmani,100.0,6227.0,False
+743,5,Chinnasalem,alluvial,dry,ponmani,100.0,6362.0,False
+744,5,Cuddalore,clay,dry,CO_43,90.0,6177.0,False
+745,5,Kurinjipadi,clay,dry,ponmani,100.0,6286.0,False
+746,5,Panruti,clay,dry,ponmani,100.0,6151.0,False
+747,5,Kallakurichi,clay,dry,ponmani,100.0,6189.0,False
+748,5,Sankarapuram,clay,dry,delux ponni,80.0,6363.0,False
+749,5,Chinnasalem,clay,dry,delux ponni,80.0,6092.0,False
+750,5,Chinnasalem,clay,dry,delux ponni,80.0,6192.0,False
+751,5,Chinnasalem,clay,dry,ponmani,100.0,6404.0,False
+752,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6418.0,False
+753,5,Chinnasalem,alluvial,dry,CO_43,90.0,6356.0,False
+754,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6159.0,False
+755,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6209.0,False
+756,5,Kallakurichi,alluvial,dry,CO_43,90.0,6115.0,False
+757,5,Kallakurichi,alluvial,dry,ponmani,100.0,6431.0,False
+758,5,Panruti,alluvial,dry,delux ponni,80.0,6071.0,False
+759,5,Panruti,alluvial,dry,CO_43,90.0,6325.0,False
+760,5,Panruti,clay,dry,ponmani,100.0,6469.0,False
+761,5,Panruti,clay,dry,delux ponni,80.0,6280.0,False
+762,5,Panruti,clay,dry,CO_43,90.0,6108.0,False
+763,5,Cuddalore,clay,dry,delux ponni,80.0,6181.0,False
+764,5,Cuddalore,clay,dry,ponmani,100.0,6161.0,False
+765,5,Cuddalore,clay,dry,CO_43,90.0,6307.0,False
+766,5,Cuddalore,clay,dry,ponmani,100.0,6311.0,False
+767,5,Cuddalore,alluvial,dry,delux ponni,80.0,6109.0,False
+768,5,Cuddalore,clay,dry,CO_43,90.0,6384.0,False
+769,5,Cuddalore,alluvial,dry,ponmani,100.0,6207.0,False
+770,5,Kurinjipadi,clay,dry,delux ponni,80.0,6161.0,False
+771,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6057.0,False
+772,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6410.0,False
+773,5,Kurinjipadi,clay,dry,ponmani,100.0,6171.0,False
+774,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6050.0,False
+775,5,Kurinjipadi,clay,dry,ponmani,100.0,6122.0,False
+776,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6015.0,False
+777,5,Kurinjipadi,clay,dry,CO_43,90.0,6213.0,False
+778,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6227.0,False
+779,5,Kurinjipadi,clay,dry,delux ponni,80.0,6362.0,False
+780,5,Sankarapuram,clay,wet,CO_43,90.0,6151.0,False
+781,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6363.0,False
+782,5,Sankarapuram,clay,wet,ponmani,100.0,6418.0,False
+783,5,Sankarapuram,clay,wet,ponmani,100.0,6209.0,False
+784,5,Sankarapuram,alluvial,wet,ponmani,100.0,6431.0,False
+785,5,Sankarapuram,clay,wet,ponmani,100.0,6280.0,False
+786,5,Sankarapuram,clay,wet,CO_43,90.0,6161.0,False
+787,5,Sankarapuram,clay,wet,ponmani,100.0,6311.0,False
+788,5,Sankarapuram,clay,wet,ponmani,100.0,6050.0,False
+789,5,Sankarapuram,alluvial,wet,ponmani,100.0,6122.0,False
+790,5,Sankarapuram,clay,wet,delux ponni,80.0,6115.0,False
+791,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6321.0,False
+792,5,Sankarapuram,clay,dry,delux ponni,80.0,6227.0,False
+793,5,Sankarapuram,clay,dry,ponmani,100.0,6416.0,False
+794,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6177.0,False
+795,5,Sankarapuram,clay,dry,CO_43,90.0,6189.0,False
+796,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6092.0,False
+797,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6356.0,False
+798,5,Sankarapuram,clay,dry,CO_43,90.0,6115.0,False
+799,5,Sankarapuram,alluvial,dry,ponmani,100.0,6071.0,False
+800,5,Cuddalore,alluvial,dry,delux ponni,80.0,6108.0,False
+801,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6307.0,False
+802,5,Panruti,alluvial,dry,ponmani,100.0,6109.0,False
+803,5,Kallakurichi,clay,wet,delux ponni,80.0,6325.0,False
+804,5,Sankarapuram,alluvial,wet,CO_43,90.0,6469.0,False
+805,5,Chinnasalem,clay,wet,delux ponni,80.0,6280.0,False
+806,5,Cuddalore,clay,wet,ponmani,100.0,6181.0,False
+807,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6307.0,False
+808,5,Panruti,clay,wet,ponmani,100.0,6311.0,False
+809,5,Kallakurichi,clay,wet,delux ponni,80.0,6207.0,False
+810,5,Sankarapuram,clay,wet,CO_43,90.0,6410.0,False
+811,5,Chinnasalem,alluvial,wet,ponmani,100.0,6050.0,False
+812,5,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+813,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6363.0,False
+814,5,Panruti,clay,wet,delux ponni,80.0,6209.0,False
+815,5,Kallakurichi,alluvial,dry,ponmani,100.0,6311.0,False
+816,5,Sankarapuram,clay,dry,CO_43,90.0,6115.0,False
+817,5,Chinnasalem,alluvial,dry,ponmani,100.0,6227.0,False
+818,5,Cuddalore,alluvial,dry,delux ponni,80.0,6325.0,False
+819,5,Kurinjipadi,clay,dry,CO_43,90.0,6469.0,False
+820,5,Panruti,clay,dry,ponmani,100.0,6280.0,False
+821,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6181.0,False
+822,5,Sankarapuram,clay,dry,CO_43,90.0,6307.0,False
+823,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6311.0,False
+824,5,Cuddalore,clay,dry,ponmani,100.0,6207.0,False
+825,5,Kurinjipadi,clay,dry,ponmani,100.0,6410.0,False
+826,5,Panruti,alluvial,dry,ponmani,100.0,6050.0,False
+827,5,Kallakurichi,clay,dry,ponmani,100.0,6227.0,False
+828,5,Sankarapuram,alluvial,dry,CO_43,90.0,6363.0,False
+829,5,Chinnasalem,clay,dry,ponmani,100.0,6209.0,False
+830,5,Cuddalore,alluvial,dry,ponmani,100.0,6311.0,False
+831,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+832,5,Panruti,clay,dry,delux ponni,80.0,6227.0,False
+833,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6325.0,False
+834,5,Sankarapuram,clay,dry,delux ponni,80.0,6469.0,False
+835,5,Chinnasalem,alluvial,dry,ponmani,100.0,6280.0,False
+836,5,Cuddalore,clay,dry,delux ponni,80.0,6181.0,False
+837,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6307.0,False
+838,5,Panruti,clay,dry,delux ponni,80.0,6311.0,False
+839,5,Kallakurichi,clay,dry,delux ponni,80.0,6207.0,False
+840,5,Sankarapuram,clay,dry,CO_43,90.0,6410.0,False
+841,5,Chinnasalem,clay,dry,ponmani,100.0,6050.0,False
+842,5,Cuddalore,alluvial,dry,delux ponni,80.0,6227.0,False
+843,5,Kurinjipadi,clay,dry,CO_43,90.0,6363.0,False
+844,5,Panruti,clay,wet,ponmani,100.0,6209.0,False
+845,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6311.0,False
+846,5,Sankarapuram,clay,wet,CO_43,90.0,6115.0,False
+847,5,Chinnasalem,clay,wet,delux ponni,80.0,6227.0,False
+848,5,Cuddalore,alluvial,wet,ponmani,100.0,6325.0,False
+849,5,Kurinjipadi,clay,wet,CO_43,90.0,6469.0,False
+850,5,Panruti,clay,wet,ponmani,100.0,6280.0,False
+851,5,Kallakurichi,clay,wet,delux ponni,80.0,6181.0,False
+852,5,Sankarapuram,alluvial,wet,CO_43,90.0,6307.0,False
+853,5,Chinnasalem,clay,wet,ponmani,100.0,6311.0,False
+854,5,Cuddalore,clay,wet,delux ponni,80.0,6207.0,False
+855,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6410.0,False
+856,5,Panruti,alluvial,wet,delux ponni,80.0,6050.0,False
+857,5,Kallakurichi,alluvial,dry,ponmani,100.0,6227.0,False
+858,5,Sankarapuram,alluvial,dry,CO_43,90.0,6363.0,False
+859,5,Chinnasalem,alluvial,dry,ponmani,100.0,6209.0,False
+860,5,Cuddalore,alluvial,dry,delux ponni,80.0,6311.0,False
+861,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6115.0,False
+862,5,Panruti,clay,dry,ponmani,100.0,6227.0,False
+863,5,Kallakurichi,clay,dry,delux ponni,80.0,6325.0,False
+864,5,Sankarapuram,clay,dry,CO_43,90.0,6469.0,False
+865,5,Chinnasalem,clay,dry,delux ponni,80.0,6280.0,False
+866,5,Cuddalore,clay,dry,ponmani,100.0,6181.0,False
+867,5,Kurinjipadi,clay,dry,ponmani,100.0,6307.0,False
+868,5,Panruti,clay,dry,ponmani,100.0,6311.0,False
+869,5,Kallakurichi,clay,dry,ponmani,100.0,6207.0,False
+870,5,Sankarapuram,alluvial,dry,CO_43,90.0,6410.0,False
+871,5,Chinnasalem,alluvial,dry,ponmani,100.0,6050.0,False
+872,5,Cuddalore,alluvial,dry,ponmani,100.0,6227.0,False
+873,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6363.0,False
+874,5,Panruti,alluvial,dry,delux ponni,80.0,6209.0,False
+875,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6311.0,False
+876,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6115.0,False
+877,5,Chinnasalem,alluvial,dry,ponmani,100.0,6227.0,False
+878,5,Cuddalore,clay,dry,delux ponni,80.0,6020.0,False
+879,5,Kurinjipadi,clay,dry,CO_43,90.0,6417.0,False
+880,5,Panruti,clay,dry,delux ponni,80.0,6396.0,False
+881,5,Kallakurichi,clay,wet,delux ponni,80.0,6311.0,False
+882,5,Sankarapuram,clay,dry,CO_43,90.0,6081.0,False
+883,5,Chinnasalem,clay,wet,ponmani,100.0,6284.0,False
+884,5,Cuddalore,clay,dry,delux ponni,80.0,6193.0,False
+885,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6228.0,False
+886,5,Panruti,clay,wet,ponmani,100.0,5520.0,False
+887,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6050.0,False
+888,5,Sankarapuram,clay,dry,CO_43,90.0,6122.0,False
+889,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6115.0,False
+890,5,Cuddalore,alluvial,wet,ponmani,100.0,6015.0,False
+891,5,Kurinjipadi,clay,wet,CO_43,90.0,6321.0,False
+892,5,Panruti,alluvial,wet,ponmani,100.0,6213.0,False
+893,5,Kallakurichi,clay,wet,delux ponni,80.0,6227.0,False
+894,5,Sankarapuram,alluvial,wet,CO_43,90.0,6416.0,False
+895,5,Chinnasalem,clay,wet,ponmani,100.0,6227.0,False
+896,5,Cuddalore,alluvial,dry,delux ponni,80.0,6362.0,False
+897,5,Kurinjipadi,clay,dry,CO_43,90.0,6177.0,False
+898,5,Panruti,clay,dry,delux ponni,80.0,6286.0,False
+899,5,Kallakurichi,alluvial,dry,ponmani,100.0,6151.0,False
+900,5,Sankarapuram,clay,dry,CO_43,90.0,6189.0,False
+901,5,Chinnasalem,clay,dry,ponmani,100.0,6363.0,False
+902,5,Cuddalore,alluvial,dry,delux ponni,80.0,6092.0,False
+903,5,Kurinjipadi,clay,dry,CO_43,90.0,6192.0,False
+904,5,Panruti,clay,dry,ponmani,100.0,6404.0,False
+905,5,Kallakurichi,clay,dry,delux ponni,80.0,6418.0,False
+906,5,Sankarapuram,clay,dry,CO_43,90.0,6356.0,False
+907,5,Chinnasalem,alluvial,dry,delux ponni,80.0,6159.0,False
+908,5,Cuddalore,clay,dry,ponmani,100.0,6209.0,False
+909,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+910,5,Panruti,clay,dry,ponmani,100.0,6431.0,False
+911,5,Kallakurichi,clay,dry,ponmani,100.0,6071.0,False
+912,5,Sankarapuram,alluvial,dry,CO_43,90.0,6325.0,False
+913,5,Chinnasalem,clay,dry,ponmani,100.0,6469.0,False
+914,5,Cuddalore,alluvial,dry,ponmani,100.0,6280.0,False
+915,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6108.0,False
+916,5,Panruti,clay,dry,delux ponni,80.0,6181.0,False
+917,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6161.0,False
+918,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6307.0,False
+919,5,Chinnasalem,alluvial,dry,ponmani,100.0,6311.0,False
+920,5,Cuddalore,alluvial,dry,delux ponni,80.0,6109.0,False
+921,5,Kurinjipadi,clay,dry,CO_43,90.0,6384.0,False
+922,5,Panruti,alluvial,dry,delux ponni,80.0,6207.0,False
+923,5,Kallakurichi,clay,wet,delux ponni,80.0,6161.0,False
+924,5,Sankarapuram,clay,wet,CO_43,90.0,6057.0,False
+925,5,Chinnasalem,alluvial,wet,ponmani,100.0,6410.0,False
+926,5,Cuddalore,clay,wet,delux ponni,80.0,6171.0,False
+927,5,Kurinjipadi,clay,wet,CO_43,90.0,6050.0,False
+928,5,Panruti,clay,wet,ponmani,100.0,6122.0,False
+929,5,Kallakurichi,alluvial,wet,delux ponni,80.0,6015.0,False
+930,5,Sankarapuram,alluvial,wet,CO_43,90.0,6213.0,False
+931,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6227.0,False
+932,5,Cuddalore,clay,wet,ponmani,100.0,6362.0,False
+933,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6151.0,False
+934,5,Panruti,clay,wet,ponmani,100.0,6363.0,False
+935,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6418.0,False
+936,5,Sankarapuram,alluvial,dry,CO_43,90.0,6209.0,False
+937,5,Chinnasalem,clay,dry,ponmani,100.0,6431.0,False
+938,5,Cuddalore,clay,dry,delux ponni,80.0,6280.0,False
+939,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6161.0,False
+940,5,Panruti,clay,dry,delux ponni,80.0,6311.0,False
+941,5,Kallakurichi,alluvial,dry,ponmani,100.0,6050.0,False
+942,5,Sankarapuram,clay,dry,CO_43,90.0,6122.0,False
+943,5,Chinnasalem,clay,wet,ponmani,100.0,6115.0,False
+944,5,Cuddalore,alluvial,wet,delux ponni,80.0,6321.0,False
+945,5,Kurinjipadi,clay,wet,CO_43,90.0,6227.0,False
+946,5,Panruti,alluvial,wet,ponmani,100.0,6416.0,False
+947,5,Kallakurichi,clay,wet,delux ponni,80.0,6177.0,False
+948,5,Sankarapuram,alluvial,wet,CO_43,90.0,6189.0,False
+949,5,Chinnasalem,alluvial,wet,delux ponni,80.0,6092.0,False
+950,5,Chinnasalem,clay,dry,ponmani,100.0,6356.0,False
+951,5,Chinnasalem,alluvial,dry,ponmani,100.0,6115.0,False
+952,5,Chinnasalem,clay,dry,ponmani,100.0,6071.0,False
+953,5,Chinnasalem,alluvial,dry,ponmani,100.0,6108.0,False
+954,5,Kallakurichi,clay,dry,CO_43,90.0,6307.0,False
+955,5,Kallakurichi,alluvial,dry,ponmani,100.0,6109.0,False
+956,5,Kallakurichi,clay,dry,ponmani,100.0,6325.0,False
+957,5,Kallakurichi,clay,dry,ponmani,100.0,6469.0,False
+958,5,Panruti,clay,wet,delux ponni,80.0,6280.0,False
+959,5,Panruti,clay,wet,delux ponni,80.0,6181.0,False
+960,5,Panruti,alluvial,wet,delux ponni,80.0,6307.0,False
+961,5,Panruti,clay,wet,ponmani,100.0,6311.0,False
+962,5,Panruti,clay,wet,delux ponni,80.0,6207.0,False
+963,5,Cuddalore,alluvial,wet,CO_43,90.0,6410.0,False
+964,5,Cuddalore,clay,wet,delux ponni,80.0,6050.0,False
+965,5,Cuddalore,clay,wet,delux ponni,80.0,6227.0,False
+966,5,Cuddalore,alluvial,wet,CO_43,90.0,6363.0,False
+967,5,Cuddalore,clay,wet,ponmani,100.0,6209.0,False
+968,5,Cuddalore,clay,wet,delux ponni,80.0,6311.0,False
+969,5,Cuddalore,clay,wet,CO_43,90.0,6115.0,False
+970,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6227.0,False
+971,5,Kurinjipadi,clay,dry,delux ponni,80.0,6325.0,False
+972,5,Kurinjipadi,clay,dry,CO_43,90.0,6469.0,False
+973,5,Kurinjipadi,alluvial,dry,delux ponni,80.0,6280.0,False
+974,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6181.0,False
+975,5,Kurinjipadi,alluvial,dry,CO_43,90.0,6307.0,False
+976,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6311.0,False
+977,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6207.0,False
+978,5,Kurinjipadi,alluvial,wet,CO_43,90.0,6410.0,False
+979,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6050.0,False
+980,5,Sankarapuram,clay,wet,delux ponni,80.0,6227.0,False
+981,5,Sankarapuram,clay,wet,CO_43,90.0,6363.0,False
+982,5,Sankarapuram,clay,wet,delux ponni,80.0,6209.0,False
+983,5,Sankarapuram,clay,dry,ponmani,100.0,6311.0,False
+984,5,Sankarapuram,clay,dry,CO_43,90.0,6115.0,False
+985,5,Sankarapuram,clay,dry,ponmani,100.0,6227.0,False
+986,5,Sankarapuram,clay,dry,delux ponni,80.0,6325.0,False
+987,5,Sankarapuram,clay,dry,CO_43,90.0,6469.0,False
+988,5,Sankarapuram,alluvial,wet,ponmani,100.0,6280.0,False
+989,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6181.0,False
+990,5,Sankarapuram,alluvial,wet,CO_43,90.0,6307.0,False
+991,5,Sankarapuram,alluvial,wet,delux ponni,80.0,6311.0,False
+992,5,Sankarapuram,clay,wet,ponmani,100.0,6207.0,False
+993,5,Sankarapuram,alluvial,dry,ponmani,100.0,6410.0,False
+994,5,Sankarapuram,alluvial,dry,ponmani,100.0,6050.0,False
+995,5,Sankarapuram,alluvial,dry,ponmani,100.0,6227.0,False
+996,5,Sankarapuram,clay,dry,CO_43,90.0,6363.0,False
+997,5,Sankarapuram,clay,dry,ponmani,100.0,6209.0,False
+998,5,Sankarapuram,clay,dry,ponmani,100.0,6311.0,False
+999,5,Sankarapuram,clay,dry,ponmani,100.0,6115.0,False
+1000,5,Cuddalore,clay,dry,delux ponni,80.0,6227.0,False
+1001,5,Kurinjipadi,clay,dry,delux ponni,80.0,6325.0,False
+1002,5,Panruti,clay,wet,delux ponni,80.0,6469.0,False
+1003,5,Kallakurichi,alluvial,wet,ponmani,100.0,6280.0,False
+1004,5,Sankarapuram,clay,wet,delux ponni,80.0,6181.0,False
+1005,5,Chinnasalem,alluvial,wet,CO_43,90.0,6307.0,False
+1006,5,Cuddalore,clay,wet,delux ponni,80.0,6311.0,False
+1007,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6207.0,False
+1008,5,Panruti,alluvial,dry,CO_43,90.0,6410.0,False
+1009,5,Kallakurichi,clay,dry,ponmani,100.0,6050.0,False
+1010,5,Sankarapuram,alluvial,dry,delux ponni,80.0,6227.0,False
+1011,5,Chinnasalem,clay,dry,CO_43,90.0,6363.0,False
+1012,5,Cuddalore,alluvial,dry,ponmani,100.0,6209.0,False
+1013,5,Kurinjipadi,clay,dry,delux ponni,80.0,6311.0,False
+1014,5,Panruti,alluvial,dry,CO_43,90.0,6115.0,False
+1015,5,Kallakurichi,clay,dry,delux ponni,80.0,6227.0,False
+1016,5,Sankarapuram,clay,dry,ponmani,100.0,6325.0,False
+1017,5,Chinnasalem,alluvial,dry,CO_43,90.0,6469.0,False
+1018,5,Cuddalore,clay,dry,ponmani,100.0,6280.0,False
+1019,5,Kurinjipadi,clay,dry,delux ponni,80.0,6181.0,False
+1020,5,Panruti,alluvial,wet,CO_43,90.0,6307.0,False
+1021,5,Kallakurichi,clay,wet,ponmani,100.0,6311.0,False
+1022,5,Sankarapuram,clay,wet,delux ponni,80.0,6207.0,False
+1023,5,Chinnasalem,clay,wet,CO_43,90.0,6410.0,False
+1024,5,Cuddalore,clay,wet,delux ponni,80.0,6050.0,False
+1025,5,Kurinjipadi,alluvial,wet,ponmani,100.0,6227.0,False
+1026,5,Panruti,clay,wet,CO_43,90.0,6363.0,False
+1027,5,Kallakurichi,alluvial,wet,ponmani,100.0,6209.0,False
+1028,5,Sankarapuram,clay,wet,delux ponni,80.0,6311.0,False
+1029,5,Chinnasalem,clay,wet,CO_43,90.0,6115.0,False
+1030,5,Cuddalore,alluvial,wet,ponmani,100.0,6227.0,False
+1031,5,Kurinjipadi,clay,wet,delux ponni,80.0,6020.0,False
+1032,5,Panruti,alluvial,wet,CO_43,90.0,6417.0,False
+1033,5,Kallakurichi,alluvial,dry,delux ponni,80.0,6396.0,False
+1034,5,Sankarapuram,clay,dry,ponmani,100.0,6311.0,False
+1035,5,Chinnasalem,alluvial,dry,ponmani,100.0,6081.0,False
+1036,5,Cuddalore,alluvial,dry,ponmani,100.0,6284.0,False
+1037,5,Kurinjipadi,alluvial,dry,ponmani,100.0,6193.0,False
+1038,5,Panruti,alluvial,dry,CO_43,90.0,6228.0,False
+1039,5,Kallakurichi,clay,dry,ponmani,100.0,5916.0,False
+1040,5,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+1041,5,Chinnasalem,clay,wet,ponmani,100.0,5836.0,False
+1042,5,Cuddalore,clay,wet,delux ponni,80.0,6050.0,False
+1043,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6122.0,False
+1044,5,Panruti,clay,wet,delux ponni,80.0,6115.0,False
+1045,5,Kallakurichi,clay,wet,ponmani,100.0,6015.0,False
+1046,5,Sankarapuram,clay,wet,delux ponni,80.0,6321.0,False
+1047,5,Chinnasalem,alluvial,wet,CO_43,90.0,6213.0,False
+1048,5,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+1049,5,Kurinjipadi,alluvial,wet,delux ponni,80.0,6416.0,False
+1050,4,Panruti,clay,wet,CO_43,90.0,6227.0,False
+1051,4,Kallakurichi,alluvial,wet,ponmani,100.0,6362.0,False
+1052,4,Sankarapuram,clay,wet,delux ponni,80.0,6177.0,False
+1053,4,Chinnasalem,alluvial,dry,CO_43,90.0,6286.0,False
+1054,4,Cuddalore,alluvial,dry,ponmani,100.0,6151.0,False
+1055,4,Kurinjipadi,clay,dry,delux ponni,80.0,6189.0,False
+1056,4,Panruti,clay,dry,CO_43,90.0,6363.0,False
+1057,4,Kallakurichi,alluvial,dry,delux ponni,80.0,6092.0,False
+1058,4,Sankarapuram,clay,dry,ponmani,100.0,6192.0,False
+1059,4,Chinnasalem,alluvial,dry,CO_43,90.0,6404.0,False
+1060,4,Cuddalore,clay,dry,ponmani,100.0,6418.0,False
+1061,4,Kurinjipadi,clay,dry,delux ponni,80.0,6356.0,False
+1062,4,Panruti,alluvial,dry,CO_43,90.0,6159.0,False
+1063,4,Kallakurichi,clay,dry,ponmani,100.0,6209.0,False
+1064,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6115.0,False
+1065,4,Chinnasalem,clay,dry,CO_43,90.0,6431.0,False
+1066,4,Cuddalore,alluvial,dry,delux ponni,80.0,6071.0,False
+1067,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6325.0,False
+1068,4,Panruti,clay,wet,CO_43,90.0,6469.0,False
+1069,4,Kallakurichi,alluvial,wet,ponmani,100.0,6280.0,False
+1070,4,Sankarapuram,clay,wet,delux ponni,80.0,6108.0,False
+1071,4,Chinnasalem,alluvial,wet,CO_43,90.0,6181.0,False
+1072,4,Cuddalore,clay,wet,ponmani,100.0,6161.0,False
+1073,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,6307.0,False
+1074,4,Panruti,clay,wet,CO_43,90.0,6311.0,False
+1075,4,Kallakurichi,clay,wet,delux ponni,80.0,6109.0,False
+1076,4,Sankarapuram,clay,wet,ponmani,100.0,6384.0,False
+1077,4,Chinnasalem,clay,wet,ponmani,100.0,6207.0,False
+1078,4,Cuddalore,alluvial,wet,ponmani,100.0,6161.0,False
+1079,4,Kurinjipadi,clay,wet,ponmani,100.0,6057.0,False
+1080,4,Panruti,clay,wet,CO_43,90.0,6410.0,False
+1081,4,Kallakurichi,alluvial,wet,ponmani,100.0,6171.0,False
+1082,4,Sankarapuram,clay,wet,ponmani,100.0,6050.0,False
+1083,4,Chinnasalem,clay,wet,ponmani,100.0,6122.0,False
+1084,4,Cuddalore,alluvial,wet,delux ponni,80.0,6015.0,False
+1085,4,Kurinjipadi,clay,wet,delux ponni,80.0,6213.0,False
+1086,4,Panruti,clay,wet,delux ponni,80.0,6227.0,False
+1087,4,Kallakurichi,clay,wet,ponmani,100.0,6362.0,False
+1088,4,Sankarapuram,alluvial,wet,delux ponni,80.0,6151.0,False
+1089,4,Chinnasalem,clay,dry,CO_43,90.0,6363.0,False
+1090,4,Cuddalore,clay,dry,delux ponni,80.0,6418.0,False
+1091,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6209.0,False
+1092,4,Panruti,alluvial,dry,CO_43,90.0,6431.0,False
+1093,4,Kallakurichi,alluvial,dry,ponmani,100.0,6280.0,False
+1094,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6161.0,False
+1095,4,Chinnasalem,alluvial,dry,CO_43,90.0,6311.0,False
+1096,4,Cuddalore,alluvial,dry,ponmani,100.0,6050.0,False
+1097,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6122.0,False
+1098,4,Panruti,clay,dry,CO_43,90.0,6115.0,False
+1099,4,Kallakurichi,clay,dry,delux ponni,80.0,6321.0,False
+1100,4,Sankarapuram,clay,dry,ponmani,100.0,6227.0,False
+1101,4,Chinnasalem,clay,dry,CO_43,90.0,6416.0,False
+1102,4,Cuddalore,clay,dry,ponmani,100.0,6177.0,False
+1103,4,Kurinjipadi,clay,dry,delux ponni,80.0,6189.0,False
+1104,4,Panruti,clay,dry,CO_43,90.0,6092.0,False
+1105,4,Kallakurichi,clay,dry,ponmani,100.0,6356.0,False
+1106,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6115.0,False
+1107,4,Chinnasalem,alluvial,dry,CO_43,90.0,6071.0,False
+1108,4,Cuddalore,alluvial,dry,delux ponni,80.0,6108.0,False
+1109,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6307.0,False
+1110,4,Panruti,alluvial,dry,CO_43,90.0,6109.0,False
+1111,4,Kallakurichi,alluvial,dry,ponmani,100.0,6325.0,False
+1112,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6469.0,False
+1113,4,Chinnasalem,alluvial,dry,CO_43,90.0,6280.0,False
+1114,4,Cuddalore,clay,dry,ponmani,100.0,6181.0,False
+1115,4,Kurinjipadi,clay,dry,delux ponni,80.0,6307.0,False
+1116,4,Panruti,clay,dry,CO_43,90.0,6311.0,False
+1117,4,Kallakurichi,clay,dry,delux ponni,80.0,6207.0,False
+1118,4,Sankarapuram,clay,dry,ponmani,100.0,6410.0,False
+1119,4,Chinnasalem,clay,dry,ponmani,100.0,6050.0,False
+1120,4,Cuddalore,clay,dry,ponmani,100.0,6227.0,False
+1121,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6363.0,False
+1122,4,Panruti,clay,dry,CO_43,90.0,6209.0,False
+1123,4,Kallakurichi,alluvial,dry,ponmani,100.0,6311.0,False
+1124,4,Sankarapuram,clay,dry,ponmani,100.0,6115.0,False
+1125,4,Chinnasalem,alluvial,dry,ponmani,100.0,6227.0,False
+1126,4,Cuddalore,alluvial,dry,delux ponni,80.0,6325.0,False
+1127,4,Kurinjipadi,clay,dry,delux ponni,80.0,6469.0,False
+1128,4,Panruti,alluvial,dry,delux ponni,80.0,6280.0,False
+1129,4,Kallakurichi,clay,dry,ponmani,100.0,6181.0,False
+1130,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6307.0,False
+1131,4,Chinnasalem,clay,dry,CO_43,90.0,6311.0,False
+1132,4,Cuddalore,alluvial,dry,delux ponni,80.0,6207.0,False
+1133,4,Kurinjipadi,clay,dry,delux ponni,80.0,6410.0,False
+1134,4,Panruti,clay,dry,CO_43,90.0,6050.0,False
+1135,4,Kallakurichi,alluvial,dry,ponmani,100.0,6227.0,False
+1136,4,Sankarapuram,clay,dry,delux ponni,80.0,6363.0,False
+1137,4,Chinnasalem,clay,dry,CO_43,90.0,6209.0,False
+1138,4,Cuddalore,alluvial,dry,ponmani,100.0,6311.0,False
+1139,4,Kurinjipadi,clay,dry,delux ponni,80.0,6115.0,False
+1140,4,Panruti,clay,dry,CO_43,90.0,6227.0,False
+1141,4,Kallakurichi,clay,dry,delux ponni,80.0,6325.0,False
+1142,4,Sankarapuram,clay,dry,ponmani,100.0,6469.0,False
+1143,4,Chinnasalem,alluvial,dry,CO_43,90.0,6280.0,False
+1144,4,Cuddalore,clay,dry,ponmani,100.0,6181.0,False
+1145,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6307.0,False
+1146,4,Panruti,clay,dry,CO_43,90.0,6311.0,False
+1147,4,Kallakurichi,clay,dry,ponmani,100.0,6207.0,False
+1148,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6410.0,False
+1149,4,Chinnasalem,clay,dry,CO_43,90.0,6050.0,False
+1150,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6227.0,False
+1151,4,Chinnasalem,alluvial,dry,ponmani,100.0,6363.0,False
+1152,4,Chinnasalem,clay,dry,CO_43,90.0,6209.0,False
+1153,4,Chinnasalem,alluvial,dry,ponmani,100.0,6311.0,False
+1154,4,Kallakurichi,alluvial,dry,delux ponni,80.0,6115.0,False
+1155,4,Kallakurichi,alluvial,dry,CO_43,90.0,6227.0,False
+1156,4,Kallakurichi,alluvial,dry,ponmani,100.0,6325.0,False
+1157,4,Kallakurichi,clay,dry,delux ponni,80.0,6469.0,False
+1158,4,Panruti,alluvial,dry,CO_43,90.0,6280.0,False
+1159,4,Panruti,clay,dry,delux ponni,80.0,6181.0,False
+1160,4,Panruti,clay,dry,ponmani,100.0,6307.0,False
+1161,4,Panruti,alluvial,dry,ponmani,100.0,6311.0,False
+1162,4,Panruti,clay,dry,ponmani,100.0,6207.0,False
+1163,4,Cuddalore,clay,dry,ponmani,100.0,6410.0,False
+1164,4,Cuddalore,clay,dry,CO_43,90.0,6050.0,False
+1165,4,Cuddalore,alluvial,dry,ponmani,100.0,6227.0,False
+1166,4,Cuddalore,alluvial,dry,ponmani,100.0,6363.0,False
+1167,4,Cuddalore,alluvial,dry,ponmani,100.0,6209.0,False
+1168,4,Cuddalore,clay,dry,delux ponni,80.0,6311.0,False
+1169,4,Cuddalore,alluvial,dry,delux ponni,80.0,6115.0,False
+1170,4,Kurinjipadi,clay,dry,delux ponni,80.0,6227.0,False
+1171,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6325.0,False
+1172,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6469.0,False
+1173,4,Kurinjipadi,clay,dry,CO_43,90.0,6280.0,False
+1174,4,Kurinjipadi,clay,dry,delux ponni,80.0,6181.0,False
+1175,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6307.0,False
+1176,4,Kurinjipadi,clay,dry,CO_43,90.0,6311.0,False
+1177,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6207.0,False
+1178,4,Kurinjipadi,clay,dry,delux ponni,80.0,6410.0,False
+1179,4,Kurinjipadi,clay,dry,CO_43,90.0,6050.0,False
+1180,4,Sankarapuram,alluvial,dry,ponmani,100.0,6227.0,False
+1181,4,Sankarapuram,clay,dry,delux ponni,80.0,6363.0,False
+1182,4,Sankarapuram,alluvial,dry,CO_43,90.0,6209.0,False
+1183,4,Sankarapuram,clay,dry,delux ponni,80.0,6311.0,False
+1184,4,Sankarapuram,alluvial,dry,ponmani,100.0,6115.0,False
+1185,4,Sankarapuram,alluvial,dry,CO_43,90.0,6227.0,False
+1186,4,Sankarapuram,clay,dry,ponmani,100.0,6020.0,False
+1187,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6417.0,False
+1188,4,Sankarapuram,clay,dry,CO_43,90.0,6396.0,False
+1189,4,Sankarapuram,alluvial,dry,ponmani,100.0,6311.0,False
+1190,4,Sankarapuram,clay,dry,delux ponni,80.0,6081.0,False
+1191,4,Sankarapuram,alluvial,dry,CO_43,90.0,6284.0,False
+1192,4,Sankarapuram,clay,dry,delux ponni,80.0,6193.0,False
+1193,4,Sankarapuram,clay,dry,ponmani,100.0,6228.0,False
+1194,4,Sankarapuram,clay,dry,CO_43,90.0,5873.0,False
+1195,4,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+1196,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6050.0,False
+1197,4,Sankarapuram,clay,dry,CO_43,90.0,6122.0,False
+1198,4,Sankarapuram,clay,dry,ponmani,100.0,6115.0,False
+1199,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6015.0,False
+1200,4,Cuddalore,clay,dry,CO_43,90.0,6321.0,False
+1201,4,Kurinjipadi,clay,wet,delux ponni,80.0,6213.0,False
+1202,4,Panruti,alluvial,wet,ponmani,100.0,6227.0,False
+1203,4,Kallakurichi,clay,wet,ponmani,100.0,6416.0,False
+1204,4,Sankarapuram,clay,wet,ponmani,100.0,6227.0,False
+1205,4,Chinnasalem,clay,wet,ponmani,100.0,6362.0,False
+1206,4,Cuddalore,alluvial,wet,CO_43,90.0,6177.0,False
+1207,4,Kurinjipadi,clay,wet,ponmani,100.0,6286.0,False
+1208,4,Panruti,clay,wet,ponmani,100.0,6151.0,False
+1209,4,Kallakurichi,alluvial,wet,ponmani,100.0,6189.0,False
+1210,4,Sankarapuram,alluvial,wet,delux ponni,80.0,6363.0,False
+1211,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6092.0,False
+1212,4,Cuddalore,alluvial,wet,delux ponni,80.0,6192.0,False
+1213,4,Kurinjipadi,alluvial,wet,ponmani,100.0,6404.0,False
+1214,4,Panruti,alluvial,wet,delux ponni,80.0,6418.0,False
+1215,4,Kallakurichi,alluvial,wet,CO_43,90.0,6356.0,False
+1216,4,Sankarapuram,clay,wet,delux ponni,80.0,6159.0,False
+1217,4,Chinnasalem,clay,wet,delux ponni,80.0,6209.0,False
+1218,4,Cuddalore,clay,wet,CO_43,90.0,6115.0,False
+1219,4,Kurinjipadi,clay,wet,ponmani,100.0,6431.0,False
+1220,4,Panruti,clay,wet,delux ponni,80.0,6071.0,False
+1221,4,Kallakurichi,clay,wet,CO_43,90.0,6325.0,False
+1222,4,Sankarapuram,clay,wet,ponmani,100.0,6469.0,False
+1223,4,Chinnasalem,clay,wet,delux ponni,80.0,6280.0,False
+1224,4,Cuddalore,alluvial,dry,CO_43,90.0,6108.0,False
+1225,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6181.0,False
+1226,4,Panruti,alluvial,dry,ponmani,100.0,6161.0,False
+1227,4,Kallakurichi,alluvial,dry,CO_43,90.0,6307.0,False
+1228,4,Sankarapuram,alluvial,dry,ponmani,100.0,6311.0,False
+1229,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6109.0,False
+1230,4,Cuddalore,alluvial,dry,CO_43,90.0,6384.0,False
+1231,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6207.0,False
+1232,4,Panruti,clay,dry,delux ponni,80.0,6161.0,False
+1233,4,Kallakurichi,clay,dry,CO_43,90.0,6057.0,False
+1234,4,Sankarapuram,clay,dry,delux ponni,80.0,6410.0,False
+1235,4,Chinnasalem,clay,dry,ponmani,100.0,6171.0,False
+1236,4,Cuddalore,clay,dry,CO_43,90.0,6050.0,False
+1237,4,Kurinjipadi,clay,dry,ponmani,100.0,6122.0,False
+1238,4,Panruti,clay,dry,delux ponni,80.0,6015.0,False
+1239,4,Kallakurichi,alluvial,dry,CO_43,90.0,6213.0,False
+1240,4,Sankarapuram,clay,dry,ponmani,100.0,6227.0,False
+1241,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6362.0,False
+1242,4,Cuddalore,clay,wet,CO_43,90.0,6151.0,False
+1243,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,6363.0,False
+1244,4,Panruti,alluvial,wet,ponmani,100.0,6418.0,False
+1245,4,Kallakurichi,clay,wet,ponmani,100.0,6209.0,False
+1246,4,Sankarapuram,alluvial,wet,ponmani,100.0,6431.0,False
+1247,4,Chinnasalem,clay,wet,ponmani,100.0,6280.0,False
+1248,4,Cuddalore,alluvial,wet,CO_43,90.0,6161.0,False
+1249,4,Kurinjipadi,clay,wet,ponmani,100.0,6311.0,False
+1250,4,Panruti,alluvial,wet,ponmani,100.0,6050.0,False
+1251,4,Kallakurichi,clay,wet,ponmani,100.0,6122.0,False
+1252,4,Sankarapuram,clay,wet,delux ponni,80.0,6115.0,False
+1253,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6321.0,False
+1254,4,Cuddalore,clay,wet,delux ponni,80.0,6227.0,False
+1255,4,Kurinjipadi,clay,wet,ponmani,100.0,6416.0,False
+1256,4,Panruti,alluvial,wet,delux ponni,80.0,6177.0,False
+1257,4,Kallakurichi,clay,wet,CO_43,90.0,6189.0,False
+1258,4,Sankarapuram,clay,wet,delux ponni,80.0,6092.0,False
+1259,4,Chinnasalem,clay,wet,delux ponni,80.0,6356.0,False
+1260,4,Cuddalore,clay,wet,CO_43,90.0,6115.0,False
+1261,4,Kurinjipadi,alluvial,wet,ponmani,100.0,6071.0,False
+1262,4,Panruti,clay,wet,delux ponni,80.0,6108.0,False
+1263,4,Kallakurichi,alluvial,wet,CO_43,90.0,6307.0,False
+1264,4,Sankarapuram,clay,wet,ponmani,100.0,6109.0,False
+1265,4,Chinnasalem,clay,wet,delux ponni,80.0,6325.0,False
+1266,4,Cuddalore,alluvial,wet,CO_43,90.0,6469.0,False
+1267,4,Kurinjipadi,clay,wet,delux ponni,80.0,6280.0,False
+1268,4,Panruti,alluvial,wet,ponmani,100.0,6181.0,False
+1269,4,Kallakurichi,alluvial,wet,CO_43,90.0,6307.0,False
+1270,4,Sankarapuram,clay,wet,ponmani,100.0,6311.0,False
+1271,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6207.0,False
+1272,4,Cuddalore,alluvial,wet,CO_43,90.0,6410.0,False
+1273,4,Kurinjipadi,alluvial,wet,ponmani,100.0,6050.0,False
+1274,4,Panruti,alluvial,dry,delux ponni,80.0,6227.0,False
+1275,4,Kallakurichi,clay,dry,CO_43,90.0,6363.0,False
+1276,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6209.0,False
+1277,4,Chinnasalem,clay,dry,ponmani,100.0,6311.0,False
+1278,4,Cuddalore,clay,dry,CO_43,90.0,6115.0,False
+1279,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6227.0,False
+1280,4,Panruti,clay,dry,delux ponni,80.0,6325.0,False
+1281,4,Kallakurichi,clay,dry,CO_43,90.0,6469.0,False
+1282,4,Sankarapuram,clay,dry,ponmani,100.0,6280.0,False
+1283,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6181.0,False
+1284,4,Cuddalore,alluvial,dry,CO_43,90.0,6307.0,False
+1285,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6311.0,False
+1286,4,Panruti,clay,dry,ponmani,100.0,6207.0,False
+1287,4,Kallakurichi,alluvial,dry,ponmani,100.0,6410.0,False
+1288,4,Sankarapuram,clay,dry,ponmani,100.0,6050.0,False
+1289,4,Chinnasalem,alluvial,dry,ponmani,100.0,6227.0,False
+1290,4,Cuddalore,alluvial,dry,CO_43,90.0,6363.0,False
+1291,4,Kurinjipadi,clay,dry,ponmani,100.0,6209.0,False
+1292,4,Panruti,clay,dry,ponmani,100.0,6311.0,False
+1293,4,Kallakurichi,alluvial,dry,ponmani,100.0,6115.0,False
+1294,4,Sankarapuram,clay,dry,delux ponni,80.0,6227.0,False
+1295,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6325.0,False
+1296,4,Cuddalore,clay,dry,delux ponni,80.0,6469.0,False
+1297,4,Kurinjipadi,clay,wet,ponmani,100.0,6280.0,False
+1298,4,Panruti,alluvial,wet,delux ponni,80.0,6181.0,False
+1299,4,Kallakurichi,clay,wet,CO_43,90.0,6307.0,False
+1300,4,Sankarapuram,alluvial,wet,delux ponni,80.0,6311.0,False
+1301,4,Chinnasalem,clay,wet,delux ponni,80.0,6207.0,False
+1302,4,Cuddalore,alluvial,wet,CO_43,90.0,6410.0,False
+1303,4,Kurinjipadi,alluvial,wet,ponmani,100.0,6050.0,False
+1304,4,Panruti,clay,wet,delux ponni,80.0,6227.0,False
+1305,4,Kallakurichi,alluvial,wet,CO_43,90.0,6363.0,False
+1306,4,Sankarapuram,clay,wet,ponmani,100.0,6209.0,False
+1307,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6311.0,False
+1308,4,Cuddalore,clay,dry,CO_43,90.0,6115.0,False
+1309,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,6227.0,False
+1310,4,Panruti,clay,dry,ponmani,100.0,6325.0,False
+1311,4,Kallakurichi,clay,dry,CO_43,90.0,6469.0,False
+1312,4,Sankarapuram,clay,dry,ponmani,100.0,6280.0,False
+1313,4,Chinnasalem,clay,dry,delux ponni,80.0,6181.0,False
+1314,4,Cuddalore,alluvial,dry,CO_43,90.0,6307.0,False
+1315,4,Kurinjipadi,clay,dry,ponmani,100.0,6311.0,False
+1316,4,Panruti,clay,dry,delux ponni,80.0,6207.0,False
+1317,4,Kallakurichi,alluvial,dry,CO_43,90.0,6410.0,False
+1318,4,Sankarapuram,clay,wet,delux ponni,80.0,6050.0,False
+1319,4,Chinnasalem,clay,wet,ponmani,100.0,6227.0,False
+1320,4,Cuddalore,alluvial,wet,CO_43,90.0,6363.0,False
+1321,4,Kurinjipadi,clay,wet,ponmani,100.0,6209.0,False
+1322,4,Panruti,clay,wet,delux ponni,80.0,6311.0,False
+1323,4,Kallakurichi,clay,wet,CO_43,90.0,6115.0,False
+1324,4,Sankarapuram,alluvial,wet,ponmani,100.0,6227.0,False
+1325,4,Chinnasalem,clay,wet,delux ponni,80.0,6325.0,False
+1326,4,Cuddalore,clay,wet,CO_43,90.0,6469.0,False
+1327,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,6280.0,False
+1328,4,Panruti,alluvial,wet,ponmani,100.0,6181.0,False
+1329,4,Kallakurichi,alluvial,wet,ponmani,100.0,6307.0,False
+1330,4,Sankarapuram,alluvial,wet,ponmani,100.0,6311.0,False
+1331,4,Chinnasalem,alluvial,wet,ponmani,100.0,6207.0,False
+1332,4,Cuddalore,alluvial,wet,CO_43,90.0,6410.0,False
+1333,4,Kurinjipadi,alluvial,wet,ponmani,100.0,6050.0,False
+1334,4,Panruti,clay,wet,ponmani,100.0,6227.0,False
+1335,4,Kallakurichi,clay,wet,ponmani,100.0,6363.0,False
+1336,4,Sankarapuram,clay,wet,delux ponni,80.0,6209.0,False
+1337,4,Chinnasalem,clay,wet,delux ponni,80.0,6311.0,False
+1338,4,Cuddalore,clay,wet,delux ponni,80.0,6115.0,False
+1339,4,Kurinjipadi,clay,wet,ponmani,100.0,6227.0,False
+1340,4,Panruti,clay,dry,delux ponni,80.0,6020.0,False
+1341,4,Kallakurichi,clay,dry,CO_43,90.0,6417.0,False
+1342,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6396.0,False
+1343,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6311.0,False
+1344,4,Cuddalore,alluvial,dry,CO_43,90.0,6081.0,False
+1345,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6284.0,False
+1346,4,Panruti,clay,dry,delux ponni,80.0,6193.0,False
+1347,4,Kallakurichi,alluvial,dry,CO_43,90.0,6228.0,False
+1348,4,Sankarapuram,alluvial,dry,ponmani,100.0,5916.0,False
+1349,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6050.0,False
+1350,4,Chinnasalem,clay,dry,CO_43,90.0,6122.0,False
+1351,4,Chinnasalem,clay,wet,delux ponni,80.0,6115.0,False
+1352,4,Chinnasalem,clay,wet,ponmani,100.0,6015.0,False
+1353,4,Chinnasalem,clay,wet,CO_43,90.0,6321.0,False
+1354,4,Kallakurichi,clay,wet,ponmani,100.0,6213.0,False
+1355,4,Kallakurichi,clay,wet,delux ponni,80.0,6227.0,False
+1356,4,Kallakurichi,clay,wet,CO_43,90.0,6416.0,False
+1357,4,Kallakurichi,alluvial,wet,ponmani,100.0,6227.0,False
+1358,4,Panruti,clay,wet,delux ponni,80.0,6362.0,False
+1359,4,Panruti,alluvial,wet,CO_43,90.0,6177.0,False
+1360,4,Panruti,clay,wet,delux ponni,80.0,6286.0,False
+1361,4,Panruti,alluvial,wet,ponmani,100.0,6151.0,False
+1362,4,Panruti,alluvial,wet,CO_43,90.0,6189.0,False
+1363,4,Cuddalore,clay,wet,ponmani,100.0,6363.0,False
+1364,4,Cuddalore,alluvial,dry,delux ponni,80.0,6092.0,False
+1365,4,Cuddalore,clay,dry,CO_43,90.0,6192.0,False
+1366,4,Cuddalore,alluvial,dry,ponmani,100.0,6404.0,False
+1367,4,Cuddalore,clay,dry,delux ponni,80.0,6418.0,False
+1368,4,Cuddalore,alluvial,dry,CO_43,90.0,6356.0,False
+1369,4,Cuddalore,clay,dry,delux ponni,80.0,6159.0,False
+1370,4,Kurinjipadi,clay,dry,ponmani,100.0,6209.0,False
+1371,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+1372,4,Kurinjipadi,clay,dry,ponmani,100.0,6431.0,False
+1373,4,Kurinjipadi,clay,wet,ponmani,100.0,6071.0,False
+1374,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6325.0,False
+1375,4,Kurinjipadi,clay,wet,ponmani,100.0,6469.0,False
+1376,4,Kurinjipadi,clay,wet,ponmani,100.0,6280.0,False
+1377,4,Kurinjipadi,clay,wet,ponmani,100.0,6108.0,False
+1378,4,Kurinjipadi,clay,wet,delux ponni,80.0,6181.0,False
+1379,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,6161.0,False
+1380,4,Sankarapuram,clay,wet,delux ponni,80.0,6307.0,False
+1381,4,Sankarapuram,alluvial,wet,ponmani,100.0,6311.0,False
+1382,4,Sankarapuram,clay,wet,delux ponni,80.0,6109.0,False
+1383,4,Sankarapuram,clay,dry,CO_43,90.0,6384.0,False
+1384,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6207.0,False
+1385,4,Sankarapuram,clay,dry,delux ponni,80.0,6161.0,False
+1386,4,Sankarapuram,alluvial,dry,CO_43,90.0,6057.0,False
+1387,4,Sankarapuram,alluvial,dry,ponmani,100.0,6410.0,False
+1388,4,Sankarapuram,clay,dry,delux ponni,80.0,6171.0,False
+1389,4,Sankarapuram,alluvial,dry,CO_43,90.0,6050.0,False
+1390,4,Sankarapuram,alluvial,dry,ponmani,100.0,6122.0,False
+1391,4,Sankarapuram,alluvial,dry,delux ponni,80.0,6015.0,False
+1392,4,Sankarapuram,alluvial,dry,CO_43,90.0,6213.0,False
+1393,4,Sankarapuram,clay,dry,delux ponni,80.0,6227.0,False
+1394,4,Sankarapuram,alluvial,wet,ponmani,100.0,6362.0,False
+1395,4,Sankarapuram,clay,wet,CO_43,90.0,6151.0,False
+1396,4,Sankarapuram,clay,wet,ponmani,100.0,6363.0,False
+1397,4,Sankarapuram,alluvial,wet,delux ponni,80.0,6418.0,False
+1398,4,Sankarapuram,clay,wet,CO_43,90.0,6209.0,False
+1399,4,Sankarapuram,clay,wet,ponmani,100.0,6431.0,False
+1400,4,Cuddalore,clay,wet,delux ponni,80.0,6280.0,False
+1401,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6161.0,False
+1402,4,Panruti,alluvial,wet,delux ponni,80.0,6311.0,False
+1403,4,Kallakurichi,alluvial,wet,ponmani,100.0,6050.0,False
+1404,4,Sankarapuram,clay,wet,CO_43,90.0,6122.0,False
+1405,4,Chinnasalem,alluvial,wet,ponmani,100.0,6115.0,False
+1406,4,Cuddalore,clay,dry,delux ponni,80.0,6321.0,False
+1407,4,Kurinjipadi,alluvial,dry,CO_43,90.0,6227.0,False
+1408,4,Panruti,alluvial,dry,ponmani,100.0,6416.0,False
+1409,4,Kallakurichi,clay,dry,delux ponni,80.0,6177.0,False
+1410,4,Sankarapuram,clay,dry,CO_43,90.0,6189.0,False
+1411,4,Chinnasalem,alluvial,dry,delux ponni,80.0,6092.0,False
+1412,4,Cuddalore,clay,dry,ponmani,100.0,6356.0,False
+1413,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+1414,4,Panruti,clay,dry,ponmani,100.0,6071.0,False
+1415,4,Kallakurichi,clay,dry,ponmani,100.0,6108.0,False
+1416,4,Sankarapuram,alluvial,wet,CO_43,90.0,6307.0,False
+1417,4,Chinnasalem,clay,wet,ponmani,100.0,6109.0,False
+1418,4,Cuddalore,alluvial,wet,ponmani,100.0,6325.0,False
+1419,4,Kurinjipadi,clay,wet,ponmani,100.0,6469.0,False
+1420,4,Panruti,alluvial,wet,delux ponni,80.0,6280.0,False
+1421,4,Kallakurichi,alluvial,wet,delux ponni,80.0,6181.0,False
+1422,4,Sankarapuram,clay,wet,delux ponni,80.0,6307.0,False
+1423,4,Chinnasalem,alluvial,wet,ponmani,100.0,6311.0,False
+1424,4,Cuddalore,clay,wet,delux ponni,80.0,6207.0,False
+1425,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6410.0,False
+1426,4,Panruti,clay,wet,delux ponni,80.0,6050.0,False
+1427,4,Kallakurichi,alluvial,wet,delux ponni,80.0,6227.0,False
+1428,4,Sankarapuram,clay,wet,CO_43,90.0,6363.0,False
+1429,4,Chinnasalem,clay,wet,ponmani,100.0,6209.0,False
+1430,4,Cuddalore,clay,wet,delux ponni,80.0,6311.0,False
+1431,4,Kurinjipadi,clay,wet,CO_43,90.0,6115.0,False
+1432,4,Panruti,alluvial,wet,ponmani,100.0,6227.0,False
+1433,4,Kallakurichi,clay,wet,delux ponni,80.0,6325.0,False
+1434,4,Sankarapuram,clay,wet,CO_43,90.0,6469.0,False
+1435,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6280.0,False
+1436,4,Cuddalore,clay,wet,ponmani,100.0,6181.0,False
+1437,4,Kurinjipadi,clay,wet,CO_43,90.0,6307.0,False
+1438,4,Panruti,alluvial,wet,ponmani,100.0,6311.0,False
+1439,4,Kallakurichi,clay,wet,delux ponni,80.0,6207.0,False
+1440,4,Sankarapuram,clay,wet,CO_43,90.0,6410.0,False
+1441,4,Chinnasalem,clay,wet,ponmani,100.0,6050.0,False
+1442,4,Cuddalore,alluvial,wet,delux ponni,80.0,6227.0,False
+1443,4,Kurinjipadi,clay,wet,CO_43,90.0,6363.0,False
+1444,4,Panruti,clay,wet,delux ponni,80.0,6209.0,False
+1445,4,Kallakurichi,alluvial,wet,ponmani,100.0,6311.0,False
+1446,4,Sankarapuram,alluvial,wet,CO_43,90.0,6115.0,False
+1447,4,Chinnasalem,alluvial,wet,ponmani,100.0,6227.0,False
+1448,4,Cuddalore,alluvial,wet,delux ponni,80.0,6325.0,False
+1449,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6469.0,False
+1450,4,Panruti,alluvial,wet,ponmani,100.0,6280.0,False
+1451,4,Kallakurichi,alluvial,wet,delux ponni,80.0,6181.0,False
+1452,4,Sankarapuram,clay,dry,CO_43,90.0,6307.0,False
+1453,4,Chinnasalem,clay,dry,delux ponni,80.0,6311.0,False
+1454,4,Cuddalore,clay,dry,ponmani,100.0,6207.0,False
+1455,4,Kurinjipadi,clay,dry,ponmani,100.0,6410.0,False
+1456,4,Panruti,clay,dry,ponmani,100.0,6050.0,False
+1457,4,Kallakurichi,clay,dry,ponmani,100.0,6227.0,False
+1458,4,Sankarapuram,clay,dry,CO_43,90.0,6363.0,False
+1459,4,Chinnasalem,clay,dry,ponmani,100.0,6209.0,False
+1460,4,Cuddalore,alluvial,dry,ponmani,100.0,6311.0,False
+1461,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6115.0,False
+1462,4,Panruti,alluvial,dry,delux ponni,80.0,6227.0,False
+1463,4,Kallakurichi,alluvial,wet,delux ponni,80.0,6325.0,False
+1464,4,Sankarapuram,alluvial,wet,delux ponni,80.0,6469.0,False
+1465,4,Chinnasalem,alluvial,wet,ponmani,100.0,6280.0,False
+1466,4,Cuddalore,alluvial,wet,delux ponni,80.0,6181.0,False
+1467,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6307.0,False
+1468,4,Panruti,clay,wet,delux ponni,80.0,6311.0,False
+1469,4,Kallakurichi,clay,wet,delux ponni,80.0,6207.0,False
+1470,4,Sankarapuram,clay,wet,CO_43,90.0,6410.0,False
+1471,4,Chinnasalem,clay,wet,ponmani,100.0,6050.0,False
+1472,4,Cuddalore,clay,wet,delux ponni,80.0,6227.0,False
+1473,4,Kurinjipadi,clay,wet,CO_43,90.0,6363.0,False
+1474,4,Panruti,clay,wet,ponmani,100.0,6209.0,False
+1475,4,Kallakurichi,alluvial,wet,delux ponni,80.0,6311.0,False
+1476,4,Sankarapuram,clay,wet,CO_43,90.0,6115.0,False
+1477,4,Chinnasalem,alluvial,wet,delux ponni,80.0,6227.0,False
+1478,4,Cuddalore,clay,wet,ponmani,100.0,6325.0,False
+1479,4,Kurinjipadi,alluvial,wet,CO_43,90.0,6469.0,False
+1480,4,Panruti,alluvial,wet,ponmani,100.0,6280.0,False
+1481,4,Kallakurichi,clay,wet,delux ponni,80.0,6181.0,False
+1482,4,Sankarapuram,alluvial,wet,CO_43,90.0,6307.0,False
+1483,4,Chinnasalem,clay,wet,ponmani,100.0,6311.0,False
+1484,4,Cuddalore,alluvial,wet,delux ponni,80.0,6207.0,False
+1485,4,Kurinjipadi,clay,wet,CO_43,90.0,6410.0,False
+1486,4,Panruti,alluvial,wet,delux ponni,80.0,6050.0,False
+1487,4,Kallakurichi,clay,wet,ponmani,100.0,6227.0,False
+1488,4,Sankarapuram,clay,wet,CO_43,90.0,6363.0,False
+1489,4,Chinnasalem,alluvial,wet,ponmani,100.0,6209.0,False
+1490,4,Cuddalore,clay,wet,delux ponni,80.0,6311.0,False
+1491,4,Kurinjipadi,clay,wet,CO_43,90.0,6115.0,False
+1492,4,Panruti,alluvial,wet,ponmani,100.0,6227.0,False
+1493,4,Kallakurichi,clay,wet,delux ponni,80.0,6020.0,False
+1494,4,Sankarapuram,clay,dry,CO_43,90.0,6417.0,False
+1495,4,Chinnasalem,clay,dry,delux ponni,80.0,6396.0,False
+1496,4,Cuddalore,clay,dry,ponmani,100.0,6311.0,False
+1497,4,Kurinjipadi,alluvial,dry,ponmani,100.0,6081.0,False
+1498,4,Panruti,clay,dry,ponmani,100.0,6284.0,False
+1499,4,Kallakurichi,alluvial,dry,ponmani,100.0,6193.0,False
+1500,4,Sankarapuram,clay,dry,CO_43,90.0,6228.0,False
+1501,4,Chinnasalem,clay,dry,ponmani,100.0,5904.0,False
+1502,4,Cuddalore,alluvial,dry,ponmani,100.0,5856.0,False
+1503,4,Kurinjipadi,clay,dry,ponmani,100.0,5642.0,False
+1504,4,Panruti,alluvial,dry,delux ponni,80.0,6000.0,False
+1505,4,Kallakurichi,alluvial,dry,delux ponni,80.0,5886.0,False
+1506,4,Sankarapuram,clay,dry,delux ponni,80.0,5926.0,False
+1507,4,Chinnasalem,alluvial,dry,ponmani,100.0,5590.0,False
+1508,4,Cuddalore,alluvial,dry,delux ponni,80.0,5472.0,False
+1509,4,Kurinjipadi,alluvial,dry,CO_43,90.0,5883.0,False
+1510,4,Panruti,alluvial,wet,delux ponni,80.0,5703.0,False
+1511,4,Kallakurichi,clay,wet,delux ponni,80.0,5908.0,False
+1512,4,Sankarapuram,alluvial,wet,CO_43,90.0,5932.0,False
+1513,4,Chinnasalem,clay,wet,ponmani,100.0,5527.0,False
+1514,4,Cuddalore,clay,wet,delux ponni,80.0,5410.0,False
+1515,4,Kurinjipadi,alluvial,wet,CO_43,90.0,5723.0,False
+1516,4,Panruti,clay,wet,ponmani,100.0,5463.0,False
+1517,4,Kallakurichi,clay,wet,delux ponni,80.0,5628.0,False
+1518,4,Sankarapuram,clay,dry,CO_43,90.0,5780.0,False
+1519,4,Chinnasalem,alluvial,dry,delux ponni,80.0,5644.0,False
+1520,4,Cuddalore,alluvial,dry,ponmani,100.0,5855.0,False
+1521,4,Kurinjipadi,alluvial,dry,CO_43,90.0,5873.0,False
+1522,4,Panruti,clay,dry,ponmani,100.0,5883.0,False
+1523,4,Kallakurichi,alluvial,dry,delux ponni,80.0,5908.0,False
+1524,4,Sankarapuram,clay,dry,CO_43,90.0,5836.0,False
+1525,4,Chinnasalem,alluvial,dry,ponmani,100.0,5861.0,False
+1526,4,Cuddalore,alluvial,dry,delux ponni,80.0,5410.0,False
+1527,4,Kurinjipadi,clay,wet,CO_43,90.0,5723.0,False
+1528,4,Panruti,clay,wet,delux ponni,80.0,5755.0,False
+1529,4,Kallakurichi,alluvial,wet,ponmani,100.0,5628.0,False
+1530,4,Sankarapuram,clay,wet,CO_43,90.0,5492.0,False
+1531,4,Chinnasalem,alluvial,wet,ponmani,100.0,5863.0,False
+1532,4,Cuddalore,clay,wet,delux ponni,80.0,5758.0,False
+1533,4,Kurinjipadi,clay,wet,CO_43,90.0,5873.0,False
+1534,4,Panruti,alluvial,wet,ponmani,100.0,5883.0,False
+1535,4,Kallakurichi,clay,wet,delux ponni,80.0,5964.0,False
+1536,4,Sankarapuram,alluvial,wet,CO_43,90.0,5505.0,False
+1537,4,Chinnasalem,clay,wet,delux ponni,80.0,5527.0,False
+1538,4,Cuddalore,alluvial,wet,ponmani,100.0,5410.0,False
+1539,4,Kurinjipadi,alluvial,wet,ponmani,100.0,5880.0,False
+1540,4,Panruti,clay,wet,ponmani,100.0,5463.0,False
+1541,4,Kallakurichi,alluvial,wet,ponmani,100.0,5843.0,False
+1542,4,Sankarapuram,clay,wet,CO_43,90.0,5916.0,False
+1543,4,Chinnasalem,alluvial,wet,ponmani,100.0,5453.0,False
+1544,4,Cuddalore,clay,wet,ponmani,100.0,5964.0,False
+1545,4,Kurinjipadi,alluvial,dry,ponmani,100.0,5873.0,False
+1546,4,Panruti,clay,dry,delux ponni,80.0,5883.0,False
+1547,4,Kallakurichi,clay,dry,delux ponni,80.0,5776.0,False
+1548,4,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1549,4,Chinnasalem,clay,dry,ponmani,100.0,5527.0,False
+1550,4,Chinnasalem,alluvial,dry,delux ponni,80.0,5593.0,False
+1551,4,Chinnasalem,clay,dry,CO_43,90.0,5723.0,False
+1552,4,Chinnasalem,clay,dry,delux ponni,80.0,5463.0,False
+1553,4,Chinnasalem,alluvial,dry,delux ponni,80.0,5492.0,False
+1554,4,Kallakurichi,clay,dry,CO_43,90.0,5530.0,False
+1555,4,Kallakurichi,clay,wet,ponmani,100.0,5453.0,False
+1556,4,Kallakurichi,alluvial,wet,delux ponni,80.0,5612.0,False
+1557,4,Kallakurichi,clay,wet,CO_43,90.0,5873.0,False
+1558,4,Panruti,clay,wet,ponmani,100.0,5578.0,False
+1559,4,Panruti,clay,wet,delux ponni,80.0,5908.0,False
+1560,4,Panruti,alluvial,wet,CO_43,90.0,5836.0,False
+1561,4,Panruti,clay,wet,delux ponni,80.0,5527.0,False
+1562,4,Panruti,clay,wet,ponmani,100.0,5999.0,False
+1563,4,Cuddalore,alluvial,wet,CO_43,90.0,5723.0,False
+1564,4,Cuddalore,alluvial,wet,ponmani,100.0,5563.0,False
+1565,4,Cuddalore,alluvial,wet,delux ponni,80.0,5863.0,False
+1566,4,Cuddalore,alluvial,dry,CO_43,90.0,5855.0,False
+1567,4,Cuddalore,alluvial,dry,ponmani,100.0,5826.0,False
+1568,4,Cuddalore,alluvial,dry,delux ponni,80.0,5612.0,False
+1569,4,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+1570,4,Kurinjipadi,clay,dry,delux ponni,80.0,5770.0,False
+1571,4,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+1572,4,Kurinjipadi,clay,dry,CO_43,90.0,5723.0,False
+1573,4,Kurinjipadi,clay,dry,ponmani,100.0,5715.0,False
+1574,4,Kurinjipadi,clay,dry,delux ponni,80.0,5873.0,False
+1575,4,Kurinjipadi,clay,dry,CO_43,90.0,5723.0,False
+1576,4,Kurinjipadi,clay,wet,ponmani,100.0,5836.0,False
+1577,4,Kurinjipadi,clay,wet,delux ponni,80.0,5723.0,False
+1578,4,Kurinjipadi,alluvial,wet,CO_43,90.0,5961.0,False
+1579,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,5873.0,False
+1580,4,Sankarapuram,alluvial,wet,ponmani,100.0,5804.0,False
+1581,4,Sankarapuram,alluvial,wet,ponmani,100.0,5723.0,False
+1582,4,Sankarapuram,alluvial,wet,ponmani,100.0,5855.0,False
+1583,4,Sankarapuram,alluvial,wet,ponmani,100.0,5778.0,False
+1584,4,Sankarapuram,alluvial,wet,CO_43,90.0,5908.0,False
+1585,4,Sankarapuram,alluvial,wet,ponmani,100.0,5969.0,False
+1586,4,Sankarapuram,clay,wet,ponmani,100.0,5410.0,False
+1587,4,Sankarapuram,clay,wet,ponmani,100.0,5628.0,False
+1588,4,Sankarapuram,clay,wet,delux ponni,80.0,5944.0,False
+1589,4,Sankarapuram,clay,dry,delux ponni,80.0,5916.0,False
+1590,4,Sankarapuram,clay,dry,delux ponni,80.0,5994.0,False
+1591,4,Sankarapuram,clay,dry,ponmani,100.0,5855.0,False
+1592,4,Sankarapuram,clay,dry,delux ponni,80.0,5997.0,False
+1593,4,Sankarapuram,alluvial,dry,CO_43,90.0,5612.0,False
+1594,4,Sankarapuram,clay,dry,delux ponni,80.0,5667.0,False
+1595,4,Sankarapuram,alluvial,dry,delux ponni,80.0,5855.0,False
+1596,4,Sankarapuram,clay,dry,CO_43,90.0,5836.0,False
+1597,4,Sankarapuram,alluvial,dry,ponmani,100.0,5520.0,False
+1598,4,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+1599,4,Sankarapuram,clay,dry,CO_43,90.0,5619.0,False
+1600,4,Cuddalore,alluvial,wet,ponmani,100.0,5873.0,False
+1601,4,Kurinjipadi,clay,wet,delux ponni,80.0,5969.0,False
+1602,4,Panruti,alluvial,wet,CO_43,90.0,5723.0,False
+1603,4,Kallakurichi,clay,wet,delux ponni,80.0,5916.0,False
+1604,4,Sankarapuram,alluvial,wet,ponmani,100.0,5920.0,False
+1605,4,Chinnasalem,clay,wet,CO_43,90.0,5545.0,False
+1606,4,Cuddalore,clay,wet,ponmani,100.0,5723.0,False
+1607,4,Kurinjipadi,alluvial,wet,delux ponni,80.0,5969.0,False
+1608,4,Panruti,clay,wet,CO_43,90.0,5734.0,False
+1609,4,Kallakurichi,clay,wet,ponmani,100.0,5520.0,False
+1610,4,Sankarapuram,alluvial,wet,delux ponni,80.0,5927.0,False
+1611,4,Chinnasalem,clay,wet,CO_43,90.0,5519.0,False
+1612,4,Cuddalore,clay,wet,delux ponni,80.0,5769.0,False
+1613,4,Kurinjipadi,clay,wet,ponmani,100.0,5595.0,False
+1614,4,Panruti,clay,dry,CO_43,90.0,5580.0,False
+1615,4,Kallakurichi,alluvial,dry,ponmani,100.0,5674.0,False
+1616,4,Sankarapuram,clay,dry,delux ponni,80.0,5899.0,False
+1617,4,Chinnasalem,alluvial,dry,CO_43,90.0,5623.0,False
+1618,4,Cuddalore,clay,dry,ponmani,100.0,5754.0,False
+1619,4,Kurinjipadi,clay,dry,delux ponni,80.0,5520.0,False
+1620,4,Panruti,alluvial,dry,CO_43,90.0,5723.0,False
+1621,4,Kallakurichi,clay,dry,delux ponni,80.0,5520.0,False
+1622,4,Sankarapuram,alluvial,dry,ponmani,100.0,5769.0,False
+1623,4,Chinnasalem,alluvial,dry,ponmani,100.0,5674.0,False
+1624,4,Cuddalore,clay,dry,ponmani,100.0,5754.0,False
+1625,4,Kurinjipadi,alluvial,dry,ponmani,100.0,5873.0,False
+1626,4,Panruti,alluvial,dry,CO_43,90.0,5836.0,False
+1627,4,Kallakurichi,alluvial,dry,ponmani,100.0,5723.0,False
+1628,4,Sankarapuram,alluvial,dry,ponmani,100.0,5916.0,False
+1629,4,Chinnasalem,clay,dry,ponmani,100.0,5873.0,False
+1630,4,Cuddalore,alluvial,dry,delux ponni,80.0,5723.0,False
+1631,4,Kurinjipadi,clay,dry,delux ponni,80.0,5908.0,False
+1632,4,Panruti,clay,dry,delux ponni,80.0,5836.0,False
+1633,4,Kallakurichi,alluvial,dry,ponmani,100.0,5527.0,False
+1634,4,Sankarapuram,clay,dry,delux ponni,80.0,5410.0,False
+1635,4,Chinnasalem,clay,dry,CO_43,90.0,5723.0,False
+1636,4,Cuddalore,clay,dry,delux ponni,80.0,5463.0,False
+1637,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,5628.0,False
+1638,4,Panruti,alluvial,dry,CO_43,90.0,5492.0,False
+1639,4,Kallakurichi,alluvial,dry,ponmani,100.0,5916.0,False
+1640,4,Sankarapuram,clay,dry,delux ponni,80.0,5863.0,False
+1641,4,Chinnasalem,alluvial,dry,CO_43,90.0,5453.0,False
+1642,4,Cuddalore,clay,dry,ponmani,100.0,5883.0,False
+1643,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,5836.0,False
+1644,4,Panruti,alluvial,dry,CO_43,90.0,5723.0,False
+1645,4,Kallakurichi,clay,dry,delux ponni,80.0,5892.0,False
+1646,4,Sankarapuram,clay,dry,ponmani,100.0,5641.0,False
+1647,4,Chinnasalem,alluvial,dry,CO_43,90.0,5756.0,False
+1648,4,Cuddalore,clay,dry,ponmani,100.0,5580.0,False
+1649,4,Kurinjipadi,alluvial,dry,delux ponni,80.0,5525.0,False
+1650,3,Panruti,clay,dry,CO_43,90.0,5609.0,False
+1651,3,Kallakurichi,clay,dry,ponmani,100.0,5857.0,False
+1652,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5736.0,False
+1653,3,Chinnasalem,clay,dry,CO_43,90.0,5645.0,False
+1654,3,Cuddalore,alluvial,dry,delux ponni,80.0,5917.0,False
+1655,3,Kurinjipadi,clay,dry,ponmani,100.0,5667.0,False
+1656,3,Panruti,alluvial,dry,CO_43,90.0,5537.0,False
+1657,3,Kallakurichi,alluvial,dry,ponmani,100.0,5983.0,False
+1658,3,Sankarapuram,clay,dry,delux ponni,80.0,5527.0,False
+1659,3,Chinnasalem,alluvial,dry,CO_43,90.0,5410.0,False
+1660,3,Cuddalore,clay,wet,ponmani,100.0,5723.0,False
+1661,3,Kurinjipadi,alluvial,wet,delux ponni,80.0,5463.0,False
+1662,3,Panruti,clay,wet,CO_43,90.0,5628.0,False
+1663,3,Kallakurichi,alluvial,wet,delux ponni,80.0,5916.0,False
+1664,3,Sankarapuram,clay,wet,ponmani,100.0,5453.0,False
+1665,3,Chinnasalem,clay,wet,ponmani,100.0,5612.0,False
+1666,3,Cuddalore,clay,wet,ponmani,100.0,5873.0,False
+1667,3,Kurinjipadi,clay,wet,ponmani,100.0,5883.0,False
+1668,3,Panruti,alluvial,wet,CO_43,90.0,5836.0,False
+1669,3,Kallakurichi,clay,wet,ponmani,100.0,5641.0,False
+1670,3,Sankarapuram,clay,wet,ponmani,100.0,5525.0,False
+1671,3,Chinnasalem,alluvial,wet,ponmani,100.0,5736.0,False
+1672,3,Cuddalore,clay,dry,delux ponni,80.0,5667.0,False
+1673,3,Kurinjipadi,clay,dry,delux ponni,80.0,5723.0,False
+1674,3,Panruti,alluvial,dry,delux ponni,80.0,5873.0,False
+1675,3,Kallakurichi,clay,dry,ponmani,100.0,5916.0,False
+1676,3,Sankarapuram,clay,dry,delux ponni,80.0,5873.0,False
+1677,3,Chinnasalem,clay,dry,CO_43,90.0,5836.0,False
+1678,3,Cuddalore,alluvial,dry,delux ponni,80.0,5723.0,False
+1679,3,Kurinjipadi,clay,dry,delux ponni,80.0,5855.0,False
+1680,3,Panruti,clay,dry,CO_43,90.0,5873.0,False
+1681,3,Kallakurichi,alluvial,dry,ponmani,100.0,5908.0,False
+1682,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5836.0,False
+1683,3,Chinnasalem,alluvial,wet,CO_43,90.0,5527.0,False
+1684,3,Cuddalore,alluvial,wet,ponmani,100.0,5410.0,False
+1685,3,Kurinjipadi,alluvial,wet,delux ponni,80.0,5655.0,False
+1686,3,Panruti,alluvial,wet,CO_43,90.0,5772.0,False
+1687,3,Kallakurichi,alluvial,wet,delux ponni,80.0,5634.0,False
+1688,3,Sankarapuram,clay,wet,ponmani,100.0,5712.0,False
+1689,3,Chinnasalem,clay,wet,CO_43,90.0,5760.0,False
+1690,3,Cuddalore,clay,wet,ponmani,100.0,5851.0,False
+1691,3,Kurinjipadi,clay,wet,delux ponni,80.0,5931.0,False
+1692,3,Panruti,clay,wet,CO_43,90.0,5966.0,False
+1693,3,Kallakurichi,clay,wet,ponmani,100.0,5726.0,False
+1694,3,Sankarapuram,clay,wet,delux ponni,80.0,5640.0,False
+1695,3,Chinnasalem,clay,dry,CO_43,90.0,5806.0,False
+1696,3,Cuddalore,alluvial,dry,delux ponni,80.0,5767.0,False
+1697,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5682.0,False
+1698,3,Panruti,alluvial,dry,CO_43,90.0,5801.0,False
+1699,3,Kallakurichi,alluvial,dry,ponmani,100.0,5673.0,False
+1700,3,Sankarapuram,clay,dry,delux ponni,80.0,5727.0,False
+1701,3,Chinnasalem,alluvial,dry,CO_43,90.0,5823.0,False
+1702,3,Cuddalore,alluvial,dry,ponmani,100.0,5942.0,False
+1703,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5787.0,False
+1704,3,Panruti,clay,dry,CO_43,90.0,5907.0,False
+1705,3,Kallakurichi,clay,dry,delux ponni,80.0,5757.0,False
+1706,3,Sankarapuram,clay,dry,ponmani,100.0,5867.0,False
+1707,3,Chinnasalem,clay,dry,ponmani,100.0,5970.0,False
+1708,3,Cuddalore,clay,dry,ponmani,100.0,5997.0,False
+1709,3,Kurinjipadi,clay,dry,ponmani,100.0,5722.0,False
+1710,3,Panruti,clay,dry,CO_43,90.0,5492.0,False
+1711,3,Kallakurichi,alluvial,dry,ponmani,100.0,5916.0,False
+1712,3,Sankarapuram,clay,dry,ponmani,100.0,5863.0,False
+1713,3,Chinnasalem,alluvial,dry,ponmani,100.0,5855.0,False
+1714,3,Cuddalore,clay,dry,delux ponni,80.0,5453.0,False
+1715,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5612.0,False
+1716,3,Panruti,alluvial,dry,delux ponni,80.0,5873.0,False
+1717,3,Kallakurichi,clay,dry,ponmani,100.0,5883.0,False
+1718,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+1719,3,Chinnasalem,clay,dry,CO_43,90.0,5836.0,False
+1720,3,Cuddalore,alluvial,dry,delux ponni,80.0,5723.0,False
+1721,3,Kurinjipadi,clay,dry,delux ponni,80.0,5492.0,False
+1722,3,Panruti,alluvial,dry,CO_43,90.0,5873.0,False
+1723,3,Kallakurichi,clay,dry,ponmani,100.0,5836.0,False
+1724,3,Sankarapuram,clay,wet,delux ponni,80.0,5723.0,False
+1725,3,Chinnasalem,alluvial,wet,CO_43,90.0,5916.0,False
+1726,3,Cuddalore,clay,wet,ponmani,100.0,5873.0,False
+1727,3,Kurinjipadi,clay,wet,delux ponni,80.0,5836.0,False
+1728,3,Panruti,alluvial,wet,CO_43,90.0,5723.0,False
+1729,3,Kallakurichi,clay,wet,delux ponni,80.0,5873.0,False
+1730,3,Sankarapuram,clay,wet,ponmani,100.0,5908.0,False
+1731,3,Chinnasalem,clay,wet,CO_43,90.0,5836.0,False
+1732,3,Cuddalore,clay,wet,ponmani,100.0,5527.0,False
+1733,3,Kurinjipadi,alluvial,wet,delux ponni,80.0,5410.0,False
+1734,3,Panruti,clay,wet,CO_43,90.0,5723.0,False
+1735,3,Kallakurichi,alluvial,wet,ponmani,100.0,5463.0,False
+1736,3,Sankarapuram,clay,wet,delux ponni,80.0,5628.0,False
+1737,3,Chinnasalem,clay,dry,CO_43,90.0,5492.0,False
+1738,3,Cuddalore,alluvial,dry,delux ponni,80.0,5916.0,False
+1739,3,Kurinjipadi,clay,dry,ponmani,100.0,5863.0,False
+1740,3,Panruti,alluvial,dry,CO_43,90.0,5453.0,False
+1741,3,Kallakurichi,alluvial,dry,ponmani,100.0,5883.0,False
+1742,3,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1743,3,Chinnasalem,alluvial,dry,CO_43,90.0,5723.0,False
+1744,3,Cuddalore,alluvial,dry,ponmani,100.0,5492.0,False
+1745,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5873.0,False
+1746,3,Panruti,alluvial,dry,CO_43,90.0,5836.0,False
+1747,3,Kallakurichi,clay,dry,delux ponni,80.0,5723.0,False
+1748,3,Sankarapuram,alluvial,dry,ponmani,100.0,5492.0,False
+1749,3,Chinnasalem,clay,dry,ponmani,100.0,5873.0,False
+1750,3,Chinnasalem,clay,dry,ponmani,100.0,5836.0,False
+1751,3,Chinnasalem,alluvial,dry,ponmani,100.0,5916.0,False
+1752,3,Chinnasalem,clay,dry,CO_43,90.0,5723.0,False
+1753,3,Chinnasalem,clay,dry,ponmani,100.0,5855.0,False
+1754,3,Kallakurichi,clay,dry,ponmani,100.0,5873.0,False
+1755,3,Kallakurichi,alluvial,dry,ponmani,100.0,5908.0,False
+1756,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5836.0,False
+1757,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5527.0,False
+1758,3,Panruti,clay,dry,delux ponni,80.0,5410.0,False
+1759,3,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+1760,3,Panruti,clay,dry,delux ponni,80.0,5463.0,False
+1761,3,Panruti,alluvial,wet,CO_43,90.0,5628.0,False
+1762,3,Panruti,alluvial,dry,delux ponni,80.0,5916.0,False
+1763,3,Cuddalore,clay,wet,delux ponni,80.0,5453.0,False
+1764,3,Cuddalore,clay,dry,CO_43,90.0,5612.0,False
+1765,3,Cuddalore,alluvial,wet,ponmani,100.0,5873.0,False
+1766,3,Cuddalore,clay,wet,delux ponni,80.0,5883.0,False
+1767,3,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+1768,3,Cuddalore,clay,dry,ponmani,100.0,5723.0,False
+1769,3,Cuddalore,clay,dry,delux ponni,80.0,5492.0,False
+1770,3,Kurinjipadi,alluvial,wet,CO_43,90.0,5873.0,False
+1771,3,Kurinjipadi,clay,wet,delux ponni,80.0,5836.0,False
+1772,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5723.0,False
+1773,3,Kurinjipadi,clay,wet,CO_43,90.0,5873.0,False
+1774,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5916.0,False
+1775,3,Kurinjipadi,alluvial,wet,delux ponni,80.0,5873.0,False
+1776,3,Kurinjipadi,clay,dry,CO_43,90.0,5836.0,False
+1777,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+1778,3,Kurinjipadi,clay,dry,delux ponni,80.0,5855.0,False
+1779,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5873.0,False
+1780,3,Sankarapuram,clay,dry,delux ponni,80.0,5908.0,False
+1781,3,Sankarapuram,alluvial,dry,ponmani,100.0,5836.0,False
+1782,3,Sankarapuram,clay,dry,CO_43,90.0,5527.0,False
+1783,3,Sankarapuram,clay,dry,ponmani,100.0,5410.0,False
+1784,3,Sankarapuram,clay,dry,delux ponni,80.0,5463.0,False
+1785,3,Sankarapuram,clay,dry,CO_43,90.0,5916.0,False
+1786,3,Sankarapuram,alluvial,dry,ponmani,100.0,5863.0,False
+1787,3,Sankarapuram,clay,dry,delux ponni,80.0,5855.0,False
+1788,3,Sankarapuram,clay,dry,CO_43,90.0,5453.0,False
+1789,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5612.0,False
+1790,3,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+1791,3,Sankarapuram,clay,dry,ponmani,100.0,5883.0,False
+1792,3,Sankarapuram,alluvial,dry,ponmani,100.0,5836.0,False
+1793,3,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+1794,3,Sankarapuram,clay,dry,CO_43,90.0,5492.0,False
+1795,3,Sankarapuram,clay,dry,ponmani,100.0,5836.0,False
+1796,3,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+1797,3,Sankarapuram,clay,dry,ponmani,100.0,5836.0,False
+1798,3,Sankarapuram,clay,dry,delux ponni,80.0,5723.0,False
+1799,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5916.0,False
+1800,3,Cuddalore,alluvial,dry,delux ponni,80.0,5873.0,False
+1801,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5836.0,False
+1802,3,Panruti,alluvial,dry,delux ponni,80.0,5723.0,False
+1803,3,Kallakurichi,alluvial,wet,CO_43,90.0,5855.0,False
+1804,3,Sankarapuram,alluvial,wet,delux ponni,80.0,5873.0,False
+1805,3,Chinnasalem,alluvial,wet,delux ponni,80.0,5908.0,False
+1806,3,Cuddalore,clay,wet,CO_43,90.0,5527.0,False
+1807,3,Kurinjipadi,clay,wet,ponmani,100.0,5463.0,False
+1808,3,Panruti,clay,wet,delux ponni,80.0,5628.0,False
+1809,3,Kallakurichi,clay,wet,CO_43,90.0,5492.0,False
+1810,3,Sankarapuram,clay,wet,ponmani,100.0,5916.0,False
+1811,3,Chinnasalem,clay,wet,delux ponni,80.0,5863.0,False
+1812,3,Cuddalore,clay,wet,CO_43,90.0,5855.0,False
+1813,3,Kurinjipadi,clay,wet,delux ponni,80.0,5453.0,False
+1814,3,Panruti,alluvial,wet,ponmani,100.0,5612.0,False
+1815,3,Kallakurichi,alluvial,dry,CO_43,90.0,5873.0,False
+1816,3,Sankarapuram,alluvial,dry,ponmani,100.0,5883.0,False
+1817,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5723.0,False
+1818,3,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+1819,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+1820,3,Panruti,alluvial,dry,delux ponni,80.0,5492.0,False
+1821,3,Kallakurichi,alluvial,dry,CO_43,90.0,5873.0,False
+1822,3,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1823,3,Chinnasalem,clay,wet,ponmani,100.0,5723.0,False
+1824,3,Cuddalore,clay,wet,CO_43,90.0,5916.0,False
+1825,3,Kurinjipadi,clay,wet,ponmani,100.0,5873.0,False
+1826,3,Panruti,clay,wet,delux ponni,80.0,5836.0,False
+1827,3,Kallakurichi,clay,wet,CO_43,90.0,5723.0,False
+1828,3,Sankarapuram,clay,wet,ponmani,100.0,5873.0,False
+1829,3,Chinnasalem,alluvial,wet,delux ponni,80.0,5891.0,False
+1830,3,Cuddalore,clay,dry,CO_43,90.0,5986.0,False
+1831,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5420.0,False
+1832,3,Panruti,clay,dry,ponmani,100.0,5454.0,False
+1833,3,Kallakurichi,alluvial,dry,ponmani,100.0,5532.0,False
+1834,3,Sankarapuram,alluvial,dry,ponmani,100.0,5680.0,False
+1835,3,Chinnasalem,clay,dry,ponmani,100.0,5836.0,False
+1836,3,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+1837,3,Kurinjipadi,clay,dry,ponmani,100.0,5527.0,False
+1838,3,Panruti,alluvial,wet,ponmani,100.0,5916.0,False
+1839,3,Kallakurichi,clay,wet,ponmani,100.0,5883.0,False
+1840,3,Sankarapuram,alluvial,wet,delux ponni,80.0,5873.0,False
+1841,3,Chinnasalem,clay,wet,delux ponni,80.0,5855.0,False
+1842,3,Cuddalore,clay,wet,delux ponni,80.0,5527.0,False
+1843,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5492.0,False
+1844,3,Panruti,clay,wet,delux ponni,80.0,5855.0,False
+1845,3,Kallakurichi,clay,wet,CO_43,90.0,5873.0,False
+1846,3,Sankarapuram,alluvial,wet,delux ponni,80.0,5836.0,False
+1847,3,Chinnasalem,clay,wet,delux ponni,80.0,5873.0,False
+1848,3,Cuddalore,clay,wet,CO_43,90.0,5916.0,False
+1849,3,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+1850,3,Panruti,clay,dry,delux ponni,80.0,5532.0,False
+1851,3,Kallakurichi,alluvial,dry,CO_43,90.0,5723.0,False
+1852,3,Sankarapuram,clay,dry,ponmani,100.0,5916.0,False
+1853,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5873.0,False
+1854,3,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+1855,3,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+1856,3,Panruti,alluvial,dry,ponmani,100.0,5916.0,False
+1857,3,Kallakurichi,clay,wet,CO_43,90.0,5723.0,False
+1858,3,Sankarapuram,alluvial,wet,ponmani,100.0,5908.0,False
+1859,3,Chinnasalem,alluvial,wet,delux ponni,80.0,5410.0,False
+1860,3,Cuddalore,clay,wet,CO_43,90.0,5863.0,False
+1861,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5836.0,False
+1862,3,Panruti,alluvial,wet,delux ponni,80.0,5836.0,False
+1863,3,Kallakurichi,alluvial,dry,CO_43,90.0,5873.0,False
+1864,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5463.0,False
+1865,3,Chinnasalem,clay,dry,ponmani,100.0,5916.0,False
+1866,3,Cuddalore,alluvial,dry,CO_43,90.0,5453.0,False
+1867,3,Kurinjipadi,clay,dry,ponmani,100.0,5883.0,False
+1868,3,Panruti,clay,wet,delux ponni,80.0,5723.0,False
+1869,3,Kallakurichi,alluvial,wet,CO_43,90.0,5836.0,False
+1870,3,Sankarapuram,clay,wet,ponmani,100.0,5873.0,False
+1871,3,Chinnasalem,clay,wet,delux ponni,80.0,5873.0,False
+1872,3,Cuddalore,clay,wet,CO_43,90.0,5463.0,False
+1873,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5492.0,False
+1874,3,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+1875,3,Kallakurichi,alluvial,dry,ponmani,100.0,5836.0,False
+1876,3,Sankarapuram,clay,dry,ponmani,100.0,5855.0,False
+1877,3,Chinnasalem,alluvial,dry,ponmani,100.0,5836.0,False
+1878,3,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+1879,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5916.0,False
+1880,3,Panruti,alluvial,dry,ponmani,100.0,5873.0,False
+1881,3,Kallakurichi,clay,dry,ponmani,100.0,5723.0,False
+1882,3,Sankarapuram,clay,wet,delux ponni,80.0,5836.0,False
+1883,3,Chinnasalem,alluvial,wet,delux ponni,80.0,5723.0,False
+1884,3,Cuddalore,clay,wet,delux ponni,80.0,5863.0,False
+1885,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5612.0,False
+1886,3,Panruti,clay,wet,delux ponni,80.0,5836.0,False
+1887,3,Kallakurichi,clay,wet,CO_43,90.0,5836.0,False
+1888,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+1889,3,Chinnasalem,clay,dry,delux ponni,80.0,5836.0,False
+1890,3,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+1891,3,Kurinjipadi,clay,dry,ponmani,100.0,5463.0,False
+1892,3,Panruti,alluvial,dry,delux ponni,80.0,5916.0,False
+1893,3,Kallakurichi,alluvial,dry,CO_43,90.0,5453.0,False
+1894,3,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+1895,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5873.0,False
+1896,3,Cuddalore,clay,dry,CO_43,90.0,5420.0,False
+1897,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5680.0,False
+1898,3,Panruti,clay,dry,ponmani,100.0,5527.0,False
+1899,3,Kallakurichi,alluvial,dry,CO_43,90.0,5873.0,False
+1900,3,Sankarapuram,clay,wet,ponmani,100.0,5492.0,False
+1901,3,Chinnasalem,clay,wet,delux ponni,80.0,5836.0,False
+1902,3,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+1903,3,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+1904,3,Panruti,alluvial,wet,delux ponni,80.0,5916.0,False
+1905,3,Kallakurichi,clay,wet,CO_43,90.0,5723.0,False
+1906,3,Sankarapuram,clay,wet,delux ponni,80.0,5723.0,False
+1907,3,Chinnasalem,alluvial,wet,ponmani,100.0,5908.0,False
+1908,3,Cuddalore,clay,wet,CO_43,90.0,5410.0,False
+1909,3,Kurinjipadi,clay,wet,ponmani,100.0,5863.0,False
+1910,3,Panruti,alluvial,wet,delux ponni,80.0,5612.0,False
+1911,3,Kallakurichi,clay,wet,CO_43,90.0,5836.0,False
+1912,3,Sankarapuram,clay,wet,ponmani,100.0,5836.0,False
+1913,3,Chinnasalem,clay,dry,delux ponni,80.0,5723.0,False
+1914,3,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+1915,3,Kurinjipadi,clay,dry,delux ponni,80.0,5873.0,False
+1916,3,Panruti,clay,dry,ponmani,100.0,5916.0,False
+1917,3,Kallakurichi,alluvial,dry,ponmani,100.0,5723.0,False
+1918,3,Sankarapuram,alluvial,dry,ponmani,100.0,5836.0,False
+1919,3,Chinnasalem,alluvial,dry,ponmani,100.0,5873.0,False
+1920,3,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+1921,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5527.0,False
+1922,3,Panruti,alluvial,wet,ponmani,100.0,5463.0,False
+1923,3,Kallakurichi,alluvial,wet,ponmani,100.0,5916.0,False
+1924,3,Sankarapuram,clay,wet,delux ponni,80.0,5883.0,False
+1925,3,Chinnasalem,clay,wet,delux ponni,80.0,5492.0,False
+1926,3,Cuddalore,clay,wet,delux ponni,80.0,5723.0,False
+1927,3,Kurinjipadi,clay,wet,ponmani,100.0,5855.0,False
+1928,3,Panruti,clay,wet,delux ponni,80.0,5916.0,False
+1929,3,Kallakurichi,clay,wet,CO_43,90.0,5873.0,False
+1930,3,Sankarapuram,clay,wet,delux ponni,80.0,5723.0,False
+1931,3,Chinnasalem,clay,wet,delux ponni,80.0,5836.0,False
+1932,3,Cuddalore,alluvial,wet,CO_43,90.0,5916.0,False
+1933,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+1934,3,Panruti,alluvial,dry,delux ponni,80.0,5908.0,False
+1935,3,Kallakurichi,alluvial,dry,CO_43,90.0,5410.0,False
+1936,3,Sankarapuram,alluvial,dry,ponmani,100.0,5863.0,False
+1937,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5612.0,False
+1938,3,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+1939,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5873.0,False
+1940,3,Panruti,clay,dry,ponmani,100.0,5463.0,False
+1941,3,Kallakurichi,clay,dry,CO_43,90.0,5916.0,False
+1942,3,Sankarapuram,clay,dry,ponmani,100.0,5453.0,False
+1943,3,Chinnasalem,clay,dry,delux ponni,80.0,5883.0,False
+1944,3,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+1945,3,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+1946,3,Panruti,clay,dry,delux ponni,80.0,5873.0,False
+1947,3,Kallakurichi,alluvial,dry,CO_43,90.0,5873.0,False
+1948,3,Sankarapuram,clay,wet,delux ponni,80.0,5420.0,False
+1949,3,Chinnasalem,alluvial,wet,ponmani,100.0,5527.0,False
+1950,3,Chinnasalem,clay,wet,CO_43,90.0,5836.0,False
+1951,3,Chinnasalem,alluvial,wet,ponmani,100.0,5723.0,False
+1952,3,Chinnasalem,alluvial,wet,delux ponni,80.0,5723.0,False
+1953,3,Chinnasalem,clay,wet,CO_43,90.0,5916.0,False
+1954,3,Kallakurichi,alluvial,wet,ponmani,100.0,5873.0,False
+1955,3,Kallakurichi,clay,wet,delux ponni,80.0,5723.0,False
+1956,3,Kallakurichi,alluvial,wet,CO_43,90.0,5836.0,False
+1957,3,Kallakurichi,clay,wet,delux ponni,80.0,5916.0,False
+1958,3,Panruti,alluvial,wet,ponmani,100.0,5723.0,False
+1959,3,Panruti,clay,wet,ponmani,100.0,5908.0,False
+1960,3,Panruti,clay,wet,ponmani,100.0,5863.0,False
+1961,3,Panruti,alluvial,wet,ponmani,100.0,5836.0,False
+1962,3,Panruti,clay,wet,CO_43,90.0,5723.0,False
+1963,3,Cuddalore,clay,wet,ponmani,100.0,5836.0,False
+1964,3,Cuddalore,alluvial,wet,ponmani,100.0,5873.0,False
+1965,3,Cuddalore,clay,wet,ponmani,100.0,5463.0,False
+1966,3,Cuddalore,clay,wet,delux ponni,80.0,5916.0,False
+1967,3,Cuddalore,clay,wet,delux ponni,80.0,5453.0,False
+1968,3,Cuddalore,clay,wet,delux ponni,80.0,5883.0,False
+1969,3,Cuddalore,alluvial,dry,ponmani,100.0,5723.0,False
+1970,3,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+1971,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5873.0,False
+1972,3,Kurinjipadi,clay,dry,delux ponni,80.0,5916.0,False
+1973,3,Kurinjipadi,clay,dry,delux ponni,80.0,5883.0,False
+1974,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5492.0,False
+1975,3,Kurinjipadi,clay,dry,ponmani,100.0,5723.0,False
+1976,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5836.0,False
+1977,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5855.0,False
+1978,3,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+1979,3,Kurinjipadi,alluvial,dry,delux ponni,80.0,5723.0,False
+1980,3,Sankarapuram,alluvial,dry,CO_43,90.0,5916.0,False
+1981,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5873.0,False
+1982,3,Sankarapuram,alluvial,dry,ponmani,100.0,5836.0,False
+1983,3,Sankarapuram,clay,dry,CO_43,90.0,5908.0,False
+1984,3,Sankarapuram,alluvial,dry,ponmani,100.0,5410.0,False
+1985,3,Sankarapuram,clay,dry,delux ponni,80.0,5863.0,False
+1986,3,Sankarapuram,clay,dry,CO_43,90.0,5612.0,False
+1987,3,Sankarapuram,alluvial,dry,ponmani,100.0,5836.0,False
+1988,3,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1989,3,Sankarapuram,clay,dry,CO_43,90.0,5723.0,False
+1990,3,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1991,3,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+1992,3,Sankarapuram,alluvial,dry,CO_43,90.0,5463.0,False
+1993,3,Sankarapuram,alluvial,dry,ponmani,100.0,5453.0,False
+1994,3,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+1995,3,Sankarapuram,alluvial,dry,CO_43,90.0,5873.0,False
+1996,3,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+1997,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5420.0,False
+1998,3,Sankarapuram,alluvial,dry,CO_43,90.0,5680.0,False
+1999,3,Sankarapuram,clay,dry,delux ponni,80.0,5527.0,False
+2000,3,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+2001,3,Kurinjipadi,alluvial,dry,ponmani,100.0,5492.0,False
+2002,3,Panruti,clay,dry,ponmani,100.0,5836.0,False
+2003,3,Kallakurichi,alluvial,dry,ponmani,100.0,5723.0,False
+2004,3,Sankarapuram,clay,dry,CO_43,90.0,5723.0,False
+2005,3,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2006,3,Cuddalore,alluvial,dry,ponmani,100.0,5836.0,False
+2007,3,Kurinjipadi,clay,dry,ponmani,100.0,5916.0,False
+2008,3,Panruti,alluvial,dry,delux ponni,80.0,5723.0,False
+2009,3,Kallakurichi,clay,dry,delux ponni,80.0,5908.0,False
+2010,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5410.0,False
+2011,3,Chinnasalem,alluvial,dry,ponmani,100.0,5863.0,False
+2012,3,Cuddalore,clay,dry,delux ponni,80.0,5612.0,False
+2013,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5836.0,False
+2014,3,Panruti,clay,dry,delux ponni,80.0,5836.0,False
+2015,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5836.0,False
+2016,3,Sankarapuram,clay,dry,CO_43,90.0,5916.0,False
+2017,3,Chinnasalem,alluvial,dry,ponmani,100.0,5453.0,False
+2018,3,Cuddalore,clay,dry,delux ponni,80.0,5883.0,False
+2019,3,Kurinjipadi,clay,dry,CO_43,90.0,5723.0,False
+2020,3,Panruti,clay,dry,ponmani,100.0,5836.0,False
+2021,3,Kallakurichi,clay,dry,delux ponni,80.0,5873.0,False
+2022,3,Sankarapuram,alluvial,dry,CO_43,90.0,5873.0,False
+2023,3,Chinnasalem,clay,dry,delux ponni,80.0,5527.0,False
+2024,3,Cuddalore,clay,dry,ponmani,100.0,5463.0,False
+2025,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5916.0,False
+2026,3,Panruti,clay,dry,ponmani,100.0,5492.0,False
+2027,3,Kallakurichi,clay,dry,delux ponni,80.0,5855.0,False
+2028,3,Sankarapuram,alluvial,dry,CO_43,90.0,5836.0,False
+2029,3,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2030,3,Cuddalore,clay,dry,delux ponni,80.0,5916.0,False
+2031,3,Kurinjipadi,clay,dry,CO_43,90.0,5873.0,False
+2032,3,Panruti,alluvial,dry,delux ponni,80.0,5723.0,False
+2033,3,Kallakurichi,clay,dry,ponmani,100.0,5836.0,False
+2034,3,Sankarapuram,clay,dry,CO_43,90.0,5916.0,False
+2035,3,Chinnasalem,alluvial,dry,ponmani,100.0,5723.0,False
+2036,3,Cuddalore,alluvial,dry,delux ponni,80.0,5908.0,False
+2037,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5863.0,False
+2038,3,Panruti,alluvial,dry,ponmani,100.0,5836.0,False
+2039,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5723.0,False
+2040,3,Sankarapuram,alluvial,dry,CO_43,90.0,5836.0,False
+2041,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5873.0,False
+2042,3,Cuddalore,clay,dry,ponmani,100.0,5463.0,False
+2043,3,Kurinjipadi,clay,dry,ponmani,100.0,5916.0,False
+2044,3,Panruti,clay,dry,ponmani,100.0,5453.0,False
+2045,3,Kallakurichi,clay,dry,ponmani,100.0,5883.0,False
+2046,3,Sankarapuram,clay,dry,CO_43,90.0,5723.0,False
+2047,3,Chinnasalem,clay,dry,ponmani,100.0,5836.0,False
+2048,3,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+2049,3,Kurinjipadi,clay,dry,ponmani,100.0,5527.0,False
+2050,3,Panruti,alluvial,dry,delux ponni,80.0,5873.0,False
+2051,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5492.0,False
+2052,3,Sankarapuram,alluvial,dry,delux ponni,80.0,5836.0,False
+2053,3,Chinnasalem,alluvial,dry,ponmani,100.0,5723.0,False
+2054,3,Cuddalore,clay,dry,delux ponni,80.0,5723.0,False
+2055,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5916.0,False
+2056,3,Panruti,alluvial,dry,delux ponni,80.0,5873.0,False
+2057,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5723.0,False
+2058,3,Sankarapuram,clay,dry,CO_43,90.0,5836.0,False
+2059,3,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2060,3,Cuddalore,clay,dry,delux ponni,80.0,5863.0,False
+2061,3,Kurinjipadi,clay,dry,CO_43,90.0,5612.0,False
+2062,3,Panruti,clay,dry,ponmani,100.0,5836.0,False
+2063,3,Kallakurichi,clay,dry,delux ponni,80.0,5836.0,False
+2064,3,Sankarapuram,clay,dry,CO_43,90.0,5723.0,False
+2065,3,Chinnasalem,alluvial,dry,delux ponni,80.0,5836.0,False
+2066,3,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+2067,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5463.0,False
+2068,3,Panruti,clay,dry,ponmani,100.0,5916.0,False
+2069,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5453.0,False
+2070,3,Sankarapuram,alluvial,dry,CO_43,90.0,5723.0,False
+2071,3,Chinnasalem,clay,dry,ponmani,100.0,5873.0,False
+2072,3,Cuddalore,alluvial,dry,delux ponni,80.0,5527.0,False
+2073,3,Kurinjipadi,clay,dry,CO_43,90.0,5463.0,False
+2074,3,Panruti,alluvial,dry,delux ponni,80.0,5916.0,False
+2075,3,Kallakurichi,clay,dry,ponmani,100.0,5883.0,False
+2076,3,Sankarapuram,alluvial,dry,CO_43,90.0,5492.0,False
+2077,3,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2078,3,Cuddalore,clay,dry,delux ponni,80.0,5836.0,False
+2079,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5855.0,False
+2080,3,Panruti,clay,dry,ponmani,100.0,5836.0,False
+2081,3,Kallakurichi,clay,wet,delux ponni,80.0,5916.0,False
+2082,3,Sankarapuram,alluvial,wet,CO_43,90.0,5836.0,False
+2083,3,Chinnasalem,clay,wet,delux ponni,80.0,5916.0,False
+2084,3,Cuddalore,clay,wet,ponmani,100.0,5723.0,False
+2085,3,Kurinjipadi,clay,wet,ponmani,100.0,5908.0,False
+2086,3,Panruti,clay,wet,ponmani,100.0,5410.0,False
+2087,3,Kallakurichi,alluvial,wet,ponmani,100.0,5863.0,False
+2088,3,Sankarapuram,clay,wet,CO_43,90.0,5612.0,False
+2089,3,Chinnasalem,alluvial,wet,ponmani,100.0,5836.0,False
+2090,3,Cuddalore,clay,wet,ponmani,100.0,5836.0,False
+2091,3,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+2092,3,Panruti,alluvial,wet,delux ponni,80.0,5873.0,False
+2093,3,Kallakurichi,clay,wet,delux ponni,80.0,5453.0,False
+2094,3,Sankarapuram,alluvial,wet,delux ponni,80.0,5883.0,False
+2095,3,Chinnasalem,alluvial,wet,ponmani,100.0,5723.0,False
+2096,3,Cuddalore,clay,wet,delux ponni,80.0,5836.0,False
+2097,3,Kurinjipadi,alluvial,wet,CO_43,90.0,5873.0,False
+2098,3,Panruti,alluvial,wet,delux ponni,80.0,5873.0,False
+2099,3,Kallakurichi,alluvial,wet,delux ponni,80.0,5420.0,False
+2100,3,Sankarapuram,alluvial,wet,CO_43,90.0,5680.0,False
+2101,3,Chinnasalem,clay,wet,ponmani,100.0,5527.0,False
+2102,3,Cuddalore,alluvial,wet,delux ponni,80.0,5873.0,False
+2103,3,Kurinjipadi,clay,wet,CO_43,90.0,5836.0,False
+2104,3,Panruti,clay,dry,ponmani,100.0,5723.0,False
+2105,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5916.0,False
+2106,3,Sankarapuram,clay,dry,CO_43,90.0,5873.0,False
+2107,3,Chinnasalem,clay,dry,delux ponni,80.0,5723.0,False
+2108,3,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2109,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5916.0,False
+2110,3,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+2111,3,Kallakurichi,alluvial,dry,delux ponni,80.0,5908.0,False
+2112,3,Sankarapuram,clay,dry,CO_43,90.0,5410.0,False
+2113,3,Chinnasalem,alluvial,dry,ponmani,100.0,5863.0,False
+2114,3,Cuddalore,clay,dry,delux ponni,80.0,5836.0,False
+2115,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5836.0,False
+2116,3,Panruti,alluvial,dry,delux ponni,80.0,5873.0,False
+2117,3,Kallakurichi,clay,dry,ponmani,100.0,5463.0,False
+2118,3,Sankarapuram,clay,dry,CO_43,90.0,5916.0,False
+2119,3,Chinnasalem,alluvial,dry,ponmani,100.0,5453.0,False
+2120,3,Cuddalore,clay,dry,delux ponni,80.0,5883.0,False
+2121,3,Kurinjipadi,alluvial,dry,CO_43,90.0,5723.0,False
+2122,3,Panruti,clay,wet,ponmani,100.0,5836.0,False
+2123,3,Kallakurichi,clay,wet,delux ponni,80.0,5873.0,False
+2124,3,Sankarapuram,alluvial,wet,CO_43,90.0,5873.0,False
+2125,3,Chinnasalem,clay,wet,delux ponni,80.0,5463.0,False
+2126,3,Cuddalore,alluvial,wet,ponmani,100.0,5492.0,False
+2127,3,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+2128,3,Panruti,alluvial,wet,ponmani,100.0,5836.0,False
+2129,3,Kallakurichi,alluvial,wet,ponmani,100.0,5855.0,False
+2130,3,Sankarapuram,clay,wet,CO_43,90.0,5836.0,False
+2131,3,Chinnasalem,alluvial,wet,ponmani,100.0,5723.0,False
+2132,3,Cuddalore,clay,wet,ponmani,100.0,5916.0,False
+2133,3,Kurinjipadi,alluvial,wet,ponmani,100.0,5873.0,False
+2134,3,Panruti,clay,wet,delux ponni,80.0,5723.0,False
+2135,3,Kallakurichi,alluvial,wet,delux ponni,80.0,5836.0,False
+2136,3,Sankarapuram,clay,wet,delux ponni,80.0,5723.0,False
+2137,3,Chinnasalem,clay,wet,ponmani,100.0,5863.0,False
+2138,3,Cuddalore,clay,wet,delux ponni,80.0,5612.0,False
+2139,3,Kurinjipadi,clay,wet,CO_43,90.0,5836.0,False
+2140,2,Panruti,alluvial,wet,delux ponni,80.0,5836.0,False
+2141,2,Kallakurichi,clay,wet,delux ponni,80.0,5723.0,False
+2142,2,Sankarapuram,clay,wet,CO_43,90.0,5836.0,False
+2143,2,Chinnasalem,alluvial,wet,ponmani,100.0,5873.0,False
+2144,2,Cuddalore,clay,wet,delux ponni,80.0,5463.0,False
+2145,2,Kurinjipadi,clay,wet,CO_43,90.0,5916.0,False
+2146,2,Panruti,alluvial,wet,ponmani,100.0,5453.0,False
+2147,2,Kallakurichi,clay,wet,delux ponni,80.0,5723.0,False
+2148,2,Sankarapuram,clay,wet,CO_43,90.0,5873.0,False
+2149,2,Chinnasalem,clay,wet,delux ponni,80.0,5420.0,False
+2150,2,Chinnasalem,alluvial,wet,ponmani,100.0,5680.0,False
+2151,2,Chinnasalem,clay,wet,CO_43,90.0,5527.0,False
+2152,2,Chinnasalem,clay,wet,ponmani,100.0,5873.0,False
+2153,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5492.0,False
+2154,2,Kallakurichi,alluvial,dry,CO_43,90.0,5836.0,False
+2155,2,Kallakurichi,alluvial,dry,ponmani,100.0,5723.0,False
+2156,2,Kallakurichi,alluvial,dry,delux ponni,80.0,5723.0,False
+2157,2,Kallakurichi,alluvial,dry,CO_43,90.0,5916.0,False
+2158,2,Panruti,alluvial,dry,delux ponni,80.0,5723.0,False
+2159,2,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+2160,2,Panruti,clay,dry,CO_43,90.0,5908.0,False
+2161,2,Panruti,clay,dry,ponmani,100.0,5410.0,False
+2162,2,Panruti,clay,dry,delux ponni,80.0,5863.0,False
+2163,2,Cuddalore,clay,dry,CO_43,90.0,5612.0,False
+2164,2,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2165,2,Cuddalore,clay,dry,delux ponni,80.0,5836.0,False
+2166,2,Cuddalore,clay,dry,CO_43,90.0,5723.0,False
+2167,2,Cuddalore,clay,dry,delux ponni,80.0,5836.0,False
+2168,2,Cuddalore,alluvial,dry,ponmani,100.0,5873.0,False
+2169,2,Cuddalore,alluvial,dry,ponmani,100.0,5916.0,False
+2170,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+2171,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5836.0,False
+2172,2,Kurinjipadi,alluvial,dry,CO_43,90.0,5873.0,False
+2173,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5873.0,False
+2174,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5527.0,False
+2175,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5463.0,False
+2176,2,Kurinjipadi,clay,dry,delux ponni,80.0,5916.0,False
+2177,2,Kurinjipadi,clay,wet,delux ponni,80.0,5883.0,False
+2178,2,Kurinjipadi,clay,wet,delux ponni,80.0,5492.0,False
+2179,2,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+2180,2,Sankarapuram,clay,wet,delux ponni,80.0,5855.0,False
+2181,2,Sankarapuram,clay,wet,CO_43,90.0,5916.0,False
+2182,2,Sankarapuram,clay,wet,delux ponni,80.0,5873.0,False
+2183,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5723.0,False
+2184,2,Sankarapuram,clay,wet,CO_43,90.0,5836.0,False
+2185,2,Sankarapuram,alluvial,wet,ponmani,100.0,5916.0,False
+2186,2,Sankarapuram,clay,wet,delux ponni,80.0,5723.0,False
+2187,2,Sankarapuram,alluvial,wet,CO_43,90.0,5908.0,False
+2188,2,Sankarapuram,alluvial,dry,ponmani,100.0,5410.0,False
+2189,2,Sankarapuram,clay,dry,delux ponni,80.0,5863.0,False
+2190,2,Sankarapuram,alluvial,dry,CO_43,90.0,5612.0,False
+2191,2,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+2192,2,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+2193,2,Sankarapuram,clay,dry,CO_43,90.0,5463.0,False
+2194,2,Sankarapuram,alluvial,dry,ponmani,100.0,5916.0,False
+2195,2,Sankarapuram,clay,dry,delux ponni,80.0,5453.0,False
+2196,2,Sankarapuram,clay,dry,CO_43,90.0,5883.0,False
+2197,2,Sankarapuram,alluvial,dry,ponmani,100.0,5723.0,False
+2198,2,Sankarapuram,clay,wet,delux ponni,80.0,5836.0,False
+2199,2,Sankarapuram,clay,wet,CO_43,90.0,5838.0,False
+2200,2,Cuddalore,alluvial,wet,delux ponni,80.0,5902.0,False
+2201,2,Kurinjipadi,clay,wet,ponmani,100.0,5710.0,False
+2202,2,Panruti,clay,wet,CO_43,90.0,5836.0,False
+2203,2,Kallakurichi,clay,wet,ponmani,100.0,5674.0,False
+2204,2,Sankarapuram,clay,wet,delux ponni,80.0,5552.0,False
+2205,2,Chinnasalem,alluvial,wet,CO_43,90.0,5527.0,False
+2206,2,Cuddalore,clay,wet,ponmani,100.0,5830.0,False
+2207,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5885.0,False
+2208,2,Panruti,clay,wet,CO_43,90.0,5410.0,False
+2209,2,Kallakurichi,clay,wet,delux ponni,80.0,5692.0,False
+2210,2,Sankarapuram,alluvial,wet,ponmani,100.0,5668.0,False
+2211,2,Chinnasalem,clay,wet,ponmani,100.0,5766.0,False
+2212,2,Cuddalore,alluvial,wet,ponmani,100.0,5743.0,False
+2213,2,Kurinjipadi,alluvial,wet,ponmani,100.0,5716.0,False
+2214,2,Panruti,clay,wet,CO_43,90.0,5463.0,False
+2215,2,Kallakurichi,alluvial,wet,ponmani,100.0,5456.0,False
+2216,2,Sankarapuram,alluvial,wet,ponmani,100.0,5611.0,False
+2217,2,Chinnasalem,alluvial,wet,ponmani,100.0,5731.0,False
+2218,2,Cuddalore,alluvial,wet,delux ponni,80.0,5943.0,False
+2219,2,Kurinjipadi,clay,wet,delux ponni,80.0,5890.0,False
+2220,2,Panruti,alluvial,dry,delux ponni,80.0,5786.0,False
+2221,2,Kallakurichi,clay,dry,ponmani,100.0,5941.0,False
+2222,2,Sankarapuram,clay,dry,delux ponni,80.0,5666.0,False
+2223,2,Chinnasalem,alluvial,dry,CO_43,90.0,5916.0,False
+2224,2,Cuddalore,clay,dry,delux ponni,80.0,5762.0,False
+2225,2,Kurinjipadi,clay,dry,delux ponni,80.0,5577.0,False
+2226,2,Panruti,clay,dry,CO_43,90.0,5634.0,False
+2227,2,Kallakurichi,alluvial,dry,ponmani,100.0,5923.0,False
+2228,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5754.0,False
+2229,2,Chinnasalem,alluvial,dry,CO_43,90.0,5855.0,False
+2230,2,Cuddalore,clay,dry,ponmani,100.0,5753.0,False
+2231,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5840.0,False
+2232,2,Panruti,clay,wet,CO_43,90.0,5627.0,False
+2233,2,Kallakurichi,alluvial,wet,delux ponni,80.0,5904.0,False
+2234,2,Sankarapuram,alluvial,wet,ponmani,100.0,5856.0,False
+2235,2,Chinnasalem,clay,wet,CO_43,90.0,5642.0,False
+2236,2,Cuddalore,clay,wet,ponmani,100.0,6000.0,False
+2237,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5886.0,False
+2238,2,Panruti,clay,wet,CO_43,90.0,5926.0,False
+2239,2,Kallakurichi,alluvial,wet,ponmani,100.0,5590.0,False
+2240,2,Sankarapuram,clay,wet,delux ponni,80.0,5472.0,False
+2241,2,Chinnasalem,clay,wet,CO_43,90.0,5883.0,False
+2242,2,Cuddalore,alluvial,wet,delux ponni,80.0,5703.0,False
+2243,2,Kurinjipadi,clay,wet,ponmani,100.0,5908.0,False
+2244,2,Panruti,alluvial,dry,CO_43,90.0,5932.0,False
+2245,2,Kallakurichi,clay,dry,ponmani,100.0,5527.0,False
+2246,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5410.0,False
+2247,2,Chinnasalem,alluvial,dry,CO_43,90.0,5723.0,False
+2248,2,Cuddalore,clay,dry,ponmani,100.0,5463.0,False
+2249,2,Kurinjipadi,alluvial,dry,delux ponni,80.0,5628.0,False
+2250,2,Panruti,clay,dry,CO_43,90.0,5780.0,False
+2251,2,Kallakurichi,alluvial,dry,delux ponni,80.0,5644.0,False
+2252,2,Sankarapuram,clay,dry,ponmani,100.0,5855.0,False
+2253,2,Chinnasalem,alluvial,wet,ponmani,100.0,5873.0,False
+2254,2,Cuddalore,clay,wet,ponmani,100.0,5883.0,False
+2255,2,Kurinjipadi,clay,wet,ponmani,100.0,5908.0,False
+2256,2,Panruti,clay,wet,CO_43,90.0,5836.0,False
+2257,2,Kallakurichi,clay,wet,ponmani,100.0,5861.0,False
+2258,2,Sankarapuram,alluvial,wet,ponmani,100.0,5410.0,False
+2259,2,Chinnasalem,clay,wet,ponmani,100.0,5723.0,False
+2260,2,Cuddalore,clay,wet,delux ponni,80.0,5755.0,False
+2261,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5628.0,False
+2262,2,Panruti,clay,wet,delux ponni,80.0,5492.0,False
+2263,2,Kallakurichi,clay,dry,ponmani,100.0,5863.0,False
+2264,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5758.0,False
+2265,2,Chinnasalem,clay,dry,CO_43,90.0,5873.0,False
+2266,2,Cuddalore,clay,dry,delux ponni,80.0,5883.0,False
+2267,2,Kurinjipadi,clay,dry,delux ponni,80.0,5964.0,False
+2268,2,Panruti,alluvial,dry,CO_43,90.0,5505.0,False
+2269,2,Kallakurichi,clay,dry,ponmani,100.0,5527.0,False
+2270,2,Sankarapuram,clay,dry,delux ponni,80.0,5410.0,False
+2271,2,Chinnasalem,alluvial,dry,CO_43,90.0,5880.0,False
+2272,2,Cuddalore,alluvial,dry,ponmani,100.0,5463.0,False
+2273,2,Kurinjipadi,alluvial,dry,delux ponni,80.0,5843.0,False
+2274,2,Panruti,alluvial,wet,CO_43,90.0,5916.0,False
+2275,2,Kallakurichi,alluvial,wet,delux ponni,80.0,5453.0,False
+2276,2,Sankarapuram,alluvial,wet,ponmani,100.0,5964.0,False
+2277,2,Chinnasalem,alluvial,wet,CO_43,90.0,5873.0,False
+2278,2,Cuddalore,clay,wet,ponmani,100.0,5883.0,False
+2279,2,Kurinjipadi,clay,wet,delux ponni,80.0,5776.0,False
+2280,2,Panruti,clay,wet,CO_43,90.0,5836.0,False
+2281,2,Kallakurichi,clay,wet,ponmani,100.0,5527.0,False
+2282,2,Sankarapuram,clay,wet,delux ponni,80.0,5593.0,False
+2283,2,Chinnasalem,clay,wet,CO_43,90.0,5723.0,False
+2284,2,Cuddalore,clay,wet,delux ponni,80.0,5463.0,False
+2285,2,Kurinjipadi,clay,wet,ponmani,100.0,5492.0,False
+2286,2,Panruti,alluvial,dry,CO_43,90.0,5530.0,False
+2287,2,Kallakurichi,alluvial,dry,ponmani,100.0,5453.0,False
+2288,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5612.0,False
+2289,2,Chinnasalem,alluvial,dry,CO_43,90.0,5873.0,False
+2290,2,Cuddalore,alluvial,dry,ponmani,100.0,5578.0,False
+2291,2,Kurinjipadi,alluvial,dry,delux ponni,80.0,5908.0,False
+2292,2,Panruti,alluvial,dry,CO_43,90.0,5836.0,False
+2293,2,Kallakurichi,alluvial,dry,delux ponni,80.0,5527.0,False
+2294,2,Sankarapuram,clay,dry,ponmani,100.0,5999.0,False
+2295,2,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2296,2,Cuddalore,clay,wet,ponmani,100.0,5563.0,False
+2297,2,Kurinjipadi,clay,wet,ponmani,100.0,5863.0,False
+2298,2,Panruti,clay,wet,CO_43,90.0,5855.0,False
+2299,2,Kallakurichi,clay,wet,ponmani,100.0,5826.0,False
+2300,2,Sankarapuram,clay,wet,ponmani,100.0,5612.0,False
+2301,2,Chinnasalem,alluvial,wet,ponmani,100.0,5873.0,False
+2302,2,Cuddalore,clay,wet,delux ponni,80.0,5770.0,False
+2303,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5836.0,False
+2304,2,Panruti,clay,wet,delux ponni,80.0,5723.0,False
+2305,2,Kallakurichi,alluvial,wet,ponmani,100.0,5715.0,False
+2306,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5873.0,False
+2307,2,Chinnasalem,clay,wet,CO_43,90.0,5723.0,False
+2308,2,Cuddalore,alluvial,wet,delux ponni,80.0,5836.0,False
+2309,2,Kurinjipadi,clay,wet,delux ponni,80.0,5723.0,False
+2310,2,Panruti,alluvial,wet,CO_43,90.0,5961.0,False
+2311,2,Kallakurichi,clay,wet,ponmani,100.0,5873.0,False
+2312,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5804.0,False
+2313,2,Chinnasalem,clay,wet,CO_43,90.0,5723.0,False
+2314,2,Cuddalore,clay,wet,ponmani,100.0,5855.0,False
+2315,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5778.0,False
+2316,2,Panruti,clay,wet,CO_43,90.0,5908.0,False
+2317,2,Kallakurichi,clay,wet,delux ponni,80.0,5969.0,False
+2318,2,Sankarapuram,alluvial,wet,ponmani,100.0,5410.0,False
+2319,2,Chinnasalem,clay,wet,CO_43,90.0,5628.0,False
+2320,2,Cuddalore,clay,wet,ponmani,100.0,5944.0,False
+2321,2,Kurinjipadi,clay,wet,delux ponni,80.0,5916.0,False
+2322,2,Panruti,clay,wet,CO_43,90.0,5994.0,False
+2323,2,Kallakurichi,alluvial,wet,ponmani,100.0,5855.0,False
+2324,2,Sankarapuram,clay,wet,delux ponni,80.0,5997.0,False
+2325,2,Chinnasalem,alluvial,wet,CO_43,90.0,5612.0,False
+2326,2,Cuddalore,clay,wet,delux ponni,80.0,5667.0,False
+2327,2,Kurinjipadi,clay,wet,ponmani,100.0,5855.0,False
+2328,2,Panruti,alluvial,wet,CO_43,90.0,5836.0,False
+2329,2,Kallakurichi,clay,wet,ponmani,100.0,5520.0,False
+2330,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5723.0,False
+2331,2,Chinnasalem,alluvial,wet,CO_43,90.0,5619.0,False
+2332,2,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+2333,2,Kurinjipadi,alluvial,dry,delux ponni,80.0,5969.0,False
+2334,2,Panruti,alluvial,dry,CO_43,90.0,5723.0,False
+2335,2,Kallakurichi,alluvial,dry,delux ponni,80.0,5916.0,False
+2336,2,Sankarapuram,alluvial,dry,ponmani,100.0,5920.0,False
+2337,2,Chinnasalem,clay,dry,ponmani,100.0,5545.0,False
+2338,2,Cuddalore,alluvial,dry,ponmani,100.0,5723.0,False
+2339,2,Kurinjipadi,clay,dry,ponmani,100.0,5969.0,False
+2340,2,Panruti,clay,dry,CO_43,90.0,5734.0,False
+2341,2,Kallakurichi,alluvial,dry,ponmani,100.0,5520.0,False
+2342,2,Sankarapuram,clay,dry,ponmani,100.0,5927.0,False
+2343,2,Chinnasalem,clay,wet,ponmani,100.0,5519.0,False
+2344,2,Cuddalore,clay,wet,delux ponni,80.0,5769.0,False
+2345,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5595.0,False
+2346,2,Panruti,alluvial,wet,delux ponni,80.0,5580.0,False
+2347,2,Kallakurichi,alluvial,wet,ponmani,100.0,5674.0,False
+2348,2,Sankarapuram,clay,wet,delux ponni,80.0,5899.0,False
+2349,2,Chinnasalem,alluvial,wet,CO_43,90.0,5623.0,False
+2350,2,Chinnasalem,clay,wet,delux ponni,80.0,5754.0,False
+2351,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5520.0,False
+2352,2,Chinnasalem,alluvial,wet,CO_43,90.0,5723.0,False
+2353,2,Chinnasalem,clay,wet,ponmani,100.0,5520.0,False
+2354,2,Kallakurichi,clay,wet,delux ponni,80.0,5769.0,False
+2355,2,Kallakurichi,alluvial,wet,CO_43,90.0,5674.0,False
+2356,2,Kallakurichi,clay,wet,ponmani,100.0,5754.0,False
+2357,2,Kallakurichi,alluvial,wet,delux ponni,80.0,5873.0,False
+2358,2,Panruti,clay,wet,CO_43,90.0,5836.0,False
+2359,2,Panruti,clay,wet,delux ponni,80.0,5723.0,False
+2360,2,Panruti,alluvial,wet,ponmani,100.0,5916.0,False
+2361,2,Panruti,clay,wet,CO_43,90.0,5873.0,False
+2362,2,Panruti,alluvial,wet,ponmani,100.0,5723.0,False
+2363,2,Cuddalore,clay,wet,delux ponni,80.0,5908.0,False
+2364,2,Cuddalore,alluvial,wet,CO_43,90.0,5836.0,False
+2365,2,Cuddalore,alluvial,wet,ponmani,100.0,5527.0,False
+2366,2,Cuddalore,clay,wet,delux ponni,80.0,5410.0,False
+2367,2,Cuddalore,alluvial,wet,CO_43,90.0,5723.0,False
+2368,2,Cuddalore,clay,wet,delux ponni,80.0,5463.0,False
+2369,2,Cuddalore,alluvial,wet,ponmani,100.0,5628.0,False
+2370,2,Kurinjipadi,clay,wet,CO_43,90.0,5492.0,False
+2371,2,Kurinjipadi,alluvial,wet,ponmani,100.0,5916.0,False
+2372,2,Kurinjipadi,clay,wet,delux ponni,80.0,5863.0,False
+2373,2,Kurinjipadi,clay,wet,CO_43,90.0,5453.0,False
+2374,2,Kurinjipadi,clay,dry,ponmani,100.0,5883.0,False
+2375,2,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+2376,2,Kurinjipadi,alluvial,dry,CO_43,90.0,5723.0,False
+2377,2,Kurinjipadi,clay,dry,delux ponni,80.0,5892.0,False
+2378,2,Kurinjipadi,clay,dry,ponmani,100.0,5641.0,False
+2379,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5756.0,False
+2380,2,Sankarapuram,clay,dry,ponmani,100.0,5580.0,False
+2381,2,Sankarapuram,clay,dry,ponmani,100.0,5525.0,False
+2382,2,Sankarapuram,alluvial,dry,CO_43,90.0,5609.0,False
+2383,2,Sankarapuram,clay,dry,ponmani,100.0,5857.0,False
+2384,2,Sankarapuram,clay,dry,ponmani,100.0,5736.0,False
+2385,2,Sankarapuram,clay,dry,ponmani,100.0,5645.0,False
+2386,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5917.0,False
+2387,2,Sankarapuram,clay,dry,delux ponni,80.0,5667.0,False
+2388,2,Sankarapuram,clay,dry,delux ponni,80.0,5537.0,False
+2389,2,Sankarapuram,alluvial,dry,ponmani,100.0,5983.0,False
+2390,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5527.0,False
+2391,2,Sankarapuram,alluvial,wet,CO_43,90.0,5410.0,False
+2392,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5723.0,False
+2393,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5463.0,False
+2394,2,Sankarapuram,alluvial,wet,CO_43,90.0,5628.0,False
+2395,2,Sankarapuram,alluvial,wet,ponmani,100.0,5916.0,False
+2396,2,Sankarapuram,clay,wet,delux ponni,80.0,5453.0,False
+2397,2,Sankarapuram,clay,wet,CO_43,90.0,5612.0,False
+2398,2,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+2399,2,Sankarapuram,clay,dry,delux ponni,80.0,5883.0,False
+2400,2,Cuddalore,clay,dry,CO_43,90.0,5836.0,False
+2401,2,Kurinjipadi,clay,dry,delux ponni,80.0,5641.0,False
+2402,2,Panruti,clay,dry,ponmani,100.0,5525.0,False
+2403,2,Kallakurichi,clay,dry,CO_43,90.0,5736.0,False
+2404,2,Sankarapuram,alluvial,dry,ponmani,100.0,5667.0,False
+2405,2,Chinnasalem,alluvial,dry,delux ponni,80.0,5723.0,False
+2406,2,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+2407,2,Kurinjipadi,alluvial,wet,ponmani,100.0,5916.0,False
+2408,2,Panruti,clay,wet,delux ponni,80.0,5873.0,False
+2409,2,Kallakurichi,alluvial,wet,CO_43,90.0,5836.0,False
+2410,2,Sankarapuram,alluvial,wet,delux ponni,80.0,5723.0,False
+2411,2,Chinnasalem,alluvial,wet,ponmani,100.0,5855.0,False
+2412,2,Cuddalore,clay,wet,CO_43,90.0,5873.0,False
+2413,2,Kurinjipadi,clay,wet,ponmani,100.0,5908.0,False
+2414,2,Panruti,clay,wet,delux ponni,80.0,5836.0,False
+2415,2,Kallakurichi,clay,wet,CO_43,90.0,5527.0,False
+2416,2,Sankarapuram,clay,wet,ponmani,100.0,5410.0,False
+2417,2,Chinnasalem,clay,wet,delux ponni,80.0,5655.0,False
+2418,2,Cuddalore,clay,wet,CO_43,90.0,5772.0,False
+2419,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5634.0,False
+2420,2,Panruti,clay,wet,ponmani,100.0,5712.0,False
+2421,2,Kallakurichi,alluvial,wet,ponmani,100.0,5760.0,False
+2422,2,Sankarapuram,clay,wet,ponmani,100.0,5851.0,False
+2423,2,Chinnasalem,alluvial,wet,ponmani,100.0,5931.0,False
+2424,2,Cuddalore,alluvial,wet,CO_43,90.0,5966.0,False
+2425,2,Kurinjipadi,clay,dry,ponmani,100.0,5726.0,False
+2426,2,Panruti,alluvial,dry,ponmani,100.0,5640.0,False
+2427,2,Kallakurichi,clay,dry,ponmani,100.0,5806.0,False
+2428,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5767.0,False
+2429,2,Chinnasalem,clay,dry,delux ponni,80.0,5682.0,False
+2430,2,Cuddalore,alluvial,dry,delux ponni,80.0,5801.0,False
+2431,2,Kurinjipadi,clay,dry,ponmani,100.0,5673.0,False
+2432,2,Panruti,clay,dry,delux ponni,80.0,5727.0,False
+2433,2,Kallakurichi,alluvial,dry,CO_43,90.0,5823.0,False
+2434,2,Sankarapuram,clay,dry,delux ponni,80.0,5942.0,False
+2435,2,Chinnasalem,clay,wet,delux ponni,80.0,5787.0,False
+2436,2,Cuddalore,alluvial,wet,CO_43,90.0,5907.0,False
+2437,2,Kurinjipadi,clay,wet,ponmani,100.0,5757.0,False
+2438,2,Panruti,clay,wet,delux ponni,80.0,5867.0,False
+2439,2,Kallakurichi,clay,wet,CO_43,90.0,5970.0,False
+2440,2,Sankarapuram,clay,wet,ponmani,100.0,5997.0,False
+2441,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5722.0,False
+2442,2,Cuddalore,clay,wet,CO_43,90.0,5492.0,False
+2443,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5916.0,False
+2444,2,Panruti,clay,wet,ponmani,100.0,5863.0,False
+2445,2,Kallakurichi,clay,wet,CO_43,90.0,5855.0,False
+2446,2,Sankarapuram,alluvial,dry,ponmani,100.0,5453.0,False
+2447,2,Chinnasalem,clay,dry,delux ponni,80.0,5612.0,False
+2448,2,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+2449,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5883.0,False
+2450,2,Panruti,clay,dry,delux ponni,80.0,5723.0,False
+2451,2,Kallakurichi,alluvial,dry,CO_43,90.0,5836.0,False
+2452,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+2453,2,Chinnasalem,alluvial,dry,ponmani,100.0,5492.0,False
+2454,2,Cuddalore,alluvial,dry,CO_43,90.0,5873.0,False
+2455,2,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+2456,2,Panruti,alluvial,wet,delux ponni,80.0,5723.0,False
+2457,2,Kallakurichi,clay,wet,CO_43,90.0,5916.0,False
+2458,2,Sankarapuram,clay,wet,ponmani,100.0,5873.0,False
+2459,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5836.0,False
+2460,2,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+2461,2,Kurinjipadi,clay,wet,delux ponni,80.0,5873.0,False
+2462,2,Panruti,clay,wet,ponmani,100.0,5908.0,False
+2463,2,Kallakurichi,alluvial,wet,ponmani,100.0,5836.0,False
+2464,2,Sankarapuram,alluvial,wet,ponmani,100.0,5527.0,False
+2465,2,Chinnasalem,alluvial,wet,ponmani,100.0,5410.0,False
+2466,2,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+2467,2,Kurinjipadi,alluvial,wet,ponmani,100.0,5463.0,False
+2468,2,Panruti,clay,wet,ponmani,100.0,5628.0,False
+2469,2,Kallakurichi,alluvial,dry,ponmani,100.0,5492.0,False
+2470,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5916.0,False
+2471,2,Chinnasalem,clay,dry,delux ponni,80.0,5863.0,False
+2472,2,Cuddalore,clay,dry,delux ponni,80.0,5453.0,False
+2473,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5883.0,False
+2474,2,Panruti,clay,dry,delux ponni,80.0,5836.0,False
+2475,2,Kallakurichi,alluvial,dry,CO_43,90.0,5723.0,False
+2476,2,Sankarapuram,clay,dry,delux ponni,80.0,5492.0,False
+2477,2,Chinnasalem,clay,dry,delux ponni,80.0,5873.0,False
+2478,2,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+2479,2,Kurinjipadi,clay,dry,ponmani,100.0,5723.0,False
+2480,2,Panruti,alluvial,wet,delux ponni,80.0,5492.0,False
+2481,2,Kallakurichi,clay,wet,CO_43,90.0,5873.0,False
+2482,2,Sankarapuram,alluvial,wet,ponmani,100.0,5836.0,False
+2483,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5916.0,False
+2484,2,Cuddalore,clay,wet,CO_43,90.0,5723.0,False
+2485,2,Kurinjipadi,alluvial,wet,delux ponni,80.0,5855.0,False
+2486,2,Panruti,clay,wet,ponmani,100.0,5873.0,False
+2487,2,Kallakurichi,alluvial,wet,CO_43,90.0,5908.0,False
+2488,2,Sankarapuram,clay,wet,ponmani,100.0,5836.0,False
+2489,2,Chinnasalem,alluvial,wet,delux ponni,80.0,5527.0,False
+2490,2,Cuddalore,clay,wet,CO_43,90.0,5410.0,False
+2491,2,Kurinjipadi,clay,wet,ponmani,100.0,5723.0,False
+2492,2,Panruti,clay,wet,delux ponni,80.0,5463.0,False
+2493,2,Kallakurichi,clay,wet,CO_43,90.0,5628.0,False
+2494,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5916.0,False
+2495,2,Chinnasalem,clay,dry,ponmani,100.0,5453.0,False
+2496,2,Cuddalore,clay,dry,CO_43,90.0,5612.0,False
+2497,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5873.0,False
+2498,2,Panruti,clay,dry,delux ponni,80.0,5883.0,False
+2499,2,Kallakurichi,clay,dry,CO_43,90.0,5836.0,False
+2500,2,Sankarapuram,alluvial,dry,ponmani,100.0,5723.0,False
+2501,2,Chinnasalem,clay,dry,delux ponni,80.0,5492.0,False
+2502,2,Cuddalore,clay,dry,CO_43,90.0,5873.0,False
+2503,2,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+2504,2,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+2505,2,Kallakurichi,clay,dry,ponmani,100.0,5873.0,False
+2506,2,Sankarapuram,clay,dry,ponmani,100.0,5916.0,False
+2507,2,Chinnasalem,alluvial,dry,ponmani,100.0,5873.0,False
+2508,2,Cuddalore,alluvial,dry,CO_43,90.0,5836.0,False
+2509,2,Kurinjipadi,alluvial,dry,ponmani,100.0,5723.0,False
+2510,2,Panruti,alluvial,dry,ponmani,100.0,5855.0,False
+2511,2,Kallakurichi,alluvial,dry,ponmani,100.0,5873.0,False
+2512,2,Sankarapuram,alluvial,dry,delux ponni,80.0,5908.0,False
+2513,2,Chinnasalem,alluvial,dry,delux ponni,80.0,5836.0,False
+2514,2,Cuddalore,clay,dry,delux ponni,80.0,5527.0,False
+2515,2,Kurinjipadi,clay,dry,ponmani,100.0,5410.0,False
+2516,2,Panruti,clay,dry,delux ponni,80.0,5463.0,False
+2517,2,Kallakurichi,clay,dry,CO_43,90.0,5916.0,False
+2518,2,Sankarapuram,clay,dry,delux ponni,80.0,5863.0,False
+2519,2,Cuddalore,clay,dry,delux ponni,80.0,5855.0,False
+2520,2,Kurinjipadi,clay,dry,CO_43,90.0,5453.0,False
+2521,2,Panruti,clay,dry,ponmani,100.0,5612.0,False
+2522,2,Kallakurichi,alluvial,dry,delux ponni,80.0,5873.0,False
+2523,2,Sankarapuram,alluvial,dry,CO_43,90.0,5883.0,False
+2524,2,Chinnasalem,alluvial,dry,ponmani,100.0,5836.0,False
+2525,2,Cuddalore,alluvial,dry,delux ponni,80.0,5723.0,False
+2526,2,Kurinjipadi,alluvial,dry,CO_43,90.0,5492.0,False
+2527,2,Panruti,alluvial,dry,delux ponni,80.0,5836.0,False
+2528,2,Kallakurichi,alluvial,dry,ponmani,100.0,5873.0,False
+2529,2,Sankarapuram,alluvial,dry,CO_43,90.0,5836.0,False
+2530,2,Chinnasalem,clay,dry,ponmani,100.0,5723.0,False
+2531,2,Cuddalore,clay,dry,delux ponni,80.0,5916.0,False
+2532,2,Kurinjipadi,clay,dry,CO_43,90.0,5873.0,False
+2533,2,Panruti,clay,dry,ponmani,100.0,5836.0,False
+2534,2,Kallakurichi,clay,dry,delux ponni,80.0,5723.0,False
+2535,2,Sankarapuram,clay,dry,CO_43,90.0,5855.0,False
+2536,2,Chinnasalem,clay,dry,delux ponni,80.0,5873.0,False
+2537,2,Cuddalore,alluvial,dry,ponmani,100.0,5908.0,False
+2538,2,Kurinjipadi,clay,dry,CO_43,90.0,5527.0,False
+2539,1,Panruti,alluvial,dry,ponmani,100.0,5463.0,False
+2540,1,Kallakurichi,clay,wet,delux ponni,80.0,5628.0,False
+2541,1,Sankarapuram,alluvial,wet,CO_43,90.0,5492.0,False
+2542,1,Chinnasalem,alluvial,wet,ponmani,100.0,5916.0,False
+2543,1,Cuddalore,clay,wet,delux ponni,80.0,5863.0,False
+2544,1,Kurinjipadi,alluvial,wet,CO_43,90.0,5855.0,False
+2545,1,Panruti,clay,wet,delux ponni,80.0,5453.0,False
+2546,1,Kallakurichi,alluvial,wet,ponmani,100.0,5612.0,False
+2547,1,Sankarapuram,clay,wet,ponmani,100.0,5873.0,False
+2548,1,Chinnasalem,alluvial,wet,ponmani,100.0,5883.0,False
+2549,1,Cuddalore,clay,wet,ponmani,100.0,5723.0,False
+2550,1,Kurinjipadi,clay,wet,CO_43,90.0,5836.0,False
+2551,1,Panruti,alluvial,wet,ponmani,100.0,5723.0,False
+2552,1,Kallakurichi,clay,dry,ponmani,100.0,5492.0,False
+2553,1,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+2554,1,Chinnasalem,alluvial,dry,delux ponni,80.0,5836.0,False
+2555,1,Cuddalore,clay,dry,delux ponni,80.0,5723.0,False
+2556,1,Kurinjipadi,clay,dry,delux ponni,80.0,5916.0,False
+2557,1,Panruti,clay,dry,ponmani,100.0,5873.0,False
+2558,1,Kallakurichi,clay,dry,delux ponni,80.0,5836.0,False
+2559,1,Sankarapuram,alluvial,dry,CO_43,90.0,5723.0,False
+2560,1,Chinnasalem,clay,dry,delux ponni,80.0,5873.0,False
+2561,1,Cuddalore,alluvial,dry,delux ponni,80.0,5891.0,False
+2562,1,Kurinjipadi,clay,dry,CO_43,90.0,5986.0,False
+2563,1,Panruti,clay,wet,ponmani,100.0,5420.0,False
+2564,1,Kallakurichi,alluvial,wet,delux ponni,80.0,5454.0,False
+2565,1,Sankarapuram,clay,wet,CO_43,90.0,5532.0,False
+2566,1,Chinnasalem,alluvial,wet,ponmani,100.0,5680.0,False
+2567,1,Cuddalore,alluvial,wet,delux ponni,80.0,5836.0,False
+2568,1,Kurinjipadi,clay,wet,CO_43,90.0,5873.0,False
+2569,1,Panruti,alluvial,wet,delux ponni,80.0,5527.0,False
+2570,1,Kallakurichi,alluvial,wet,ponmani,100.0,5916.0,False
+2571,1,Sankarapuram,alluvial,wet,CO_43,90.0,5883.0,False
+2572,1,Chinnasalem,alluvial,wet,ponmani,100.0,5873.0,False
+2573,1,Cuddalore,clay,wet,delux ponni,80.0,5855.0,False
+2574,1,Kurinjipadi,alluvial,wet,CO_43,90.0,5527.0,False
+2575,1,Panruti,clay,dry,ponmani,100.0,5492.0,False
+2576,1,Kallakurichi,clay,dry,delux ponni,80.0,5855.0,False
+2577,1,Sankarapuram,alluvial,dry,CO_43,90.0,5873.0,False
+2578,1,Chinnasalem,clay,dry,delux ponni,80.0,5836.0,False
+2579,1,Cuddalore,clay,dry,ponmani,100.0,5873.0,False
+2580,1,Kurinjipadi,clay,dry,CO_43,90.0,5916.0,False
+2581,1,Panruti,alluvial,dry,ponmani,100.0,5723.0,False
+2582,1,Kallakurichi,alluvial,dry,delux ponni,80.0,5532.0,False
+2583,1,Sankarapuram,alluvial,dry,CO_43,90.0,5723.0,False
+2584,1,Chinnasalem,clay,dry,ponmani,100.0,5916.0,False
+2585,1,Cuddalore,alluvial,dry,delux ponni,80.0,5873.0,False
+2586,1,Kurinjipadi,clay,dry,CO_43,90.0,5723.0,False
+2587,1,Panruti,alluvial,dry,delux ponni,80.0,5836.0,False
+2588,1,Kallakurichi,alluvial,dry,ponmani,100.0,5916.0,False
+2589,1,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+2590,1,Chinnasalem,clay,dry,ponmani,100.0,5908.0,False
+2591,1,Cuddalore,alluvial,dry,ponmani,100.0,5410.0,False
+2592,1,Kurinjipadi,clay,dry,CO_43,90.0,5863.0,False
+2593,1,Panruti,alluvial,dry,ponmani,100.0,5836.0,False
+2594,1,Kallakurichi,clay,dry,ponmani,100.0,5836.0,False
+2595,1,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+2596,1,Chinnasalem,alluvial,dry,delux ponni,80.0,5463.0,False
+2597,1,Cuddalore,clay,dry,delux ponni,80.0,5916.0,False
+2598,1,Kurinjipadi,alluvial,dry,delux ponni,80.0,5453.0,False
+2599,1,Panruti,clay,dry,ponmani,100.0,5883.0,False
+2600,1,Kallakurichi,alluvial,dry,delux ponni,80.0,5723.0,False
+2601,1,Sankarapuram,alluvial,dry,CO_43,90.0,5836.0,False
+2602,1,Chinnasalem,clay,dry,delux ponni,80.0,5873.0,False
+2603,1,Cuddalore,alluvial,dry,delux ponni,80.0,5873.0,False
+2604,1,Kurinjipadi,clay,wet,CO_43,90.0,5463.0,False
+2605,1,Panruti,alluvial,wet,ponmani,100.0,5492.0,False
+2606,1,Kallakurichi,clay,wet,delux ponni,80.0,5723.0,False
+2607,1,Sankarapuram,alluvial,wet,CO_43,90.0,5836.0,False
+2608,1,Chinnasalem,clay,wet,ponmani,100.0,5855.0,False
+2609,1,Cuddalore,clay,wet,delux ponni,80.0,5836.0,False
+2610,1,Kurinjipadi,clay,wet,CO_43,90.0,5723.0,False
+2611,1,Panruti,clay,wet,delux ponni,80.0,5916.0,False
+2612,1,Kallakurichi,alluvial,wet,ponmani,100.0,5873.0,False
+2613,1,Sankarapuram,clay,wet,CO_43,90.0,5723.0,False
+2614,1,Chinnasalem,clay,wet,ponmani,100.0,5836.0,False
+2615,1,Cuddalore,alluvial,wet,delux ponni,80.0,5723.0,False
+2616,1,Kurinjipadi,clay,wet,CO_43,90.0,5863.0,False
+2617,1,Panruti,clay,dry,ponmani,100.0,5612.0,False
+2618,1,Kallakurichi,alluvial,dry,delux ponni,80.0,5836.0,False
+2619,1,Sankarapuram,clay,dry,CO_43,90.0,5836.0,False
+2620,1,Chinnasalem,clay,dry,delux ponni,80.0,5723.0,False
+2621,1,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2622,1,Kurinjipadi,alluvial,dry,CO_43,90.0,5873.0,False
+2623,1,Panruti,clay,dry,ponmani,100.0,5463.0,False
+2624,1,Kallakurichi,clay,dry,delux ponni,80.0,5916.0,False
+2625,1,Sankarapuram,alluvial,dry,CO_43,90.0,5453.0,False
+2626,1,Chinnasalem,alluvial,dry,ponmani,100.0,5723.0,False
+2627,1,Cuddalore,alluvial,dry,delux ponni,80.0,5873.0,False
+2628,1,Kurinjipadi,alluvial,dry,CO_43,90.0,5420.0,False
+2629,1,Panruti,alluvial,dry,delux ponni,80.0,5680.0,False
+2630,1,Kallakurichi,alluvial,dry,ponmani,100.0,5527.0,False
+2631,1,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+2632,1,Chinnasalem,clay,dry,ponmani,100.0,5492.0,False
+2633,1,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2634,1,Kurinjipadi,clay,dry,CO_43,90.0,5723.0,False
+2635,1,Panruti,clay,dry,ponmani,100.0,5723.0,False
+2636,1,Kallakurichi,clay,dry,ponmani,100.0,5916.0,False
+2637,1,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+2638,1,Cuddalore,clay,dry,delux ponni,80.0,5723.0,False
+2639,1,Kurinjipadi,clay,dry,delux ponni,80.0,5908.0,False
+2640,1,Panruti,alluvial,wet,delux ponni,80.0,5410.0,False
+2641,1,Kallakurichi,alluvial,wet,ponmani,100.0,5863.0,False
+2642,1,Sankarapuram,alluvial,wet,delux ponni,80.0,5612.0,False
+2643,1,Chinnasalem,alluvial,wet,CO_43,90.0,5836.0,False
+2644,1,Cuddalore,alluvial,wet,delux ponni,80.0,5836.0,False
+2645,1,Kurinjipadi,alluvial,wet,delux ponni,80.0,5723.0,False
+2646,1,Panruti,alluvial,wet,CO_43,90.0,5836.0,False
+2647,1,Kallakurichi,alluvial,wet,ponmani,100.0,5873.0,False
+2648,1,Sankarapuram,clay,wet,delux ponni,80.0,5916.0,False
+2649,1,Chinnasalem,clay,wet,CO_43,90.0,5723.0,False
+2650,1,Cuddalore,clay,wet,ponmani,100.0,5836.0,False
+2651,1,Kurinjipadi,clay,wet,delux ponni,80.0,5873.0,False
+2652,1,Panruti,clay,wet,CO_43,90.0,5873.0,False
+2653,1,Kallakurichi,clay,dry,delux ponni,80.0,5527.0,False
+2654,1,Sankarapuram,clay,dry,ponmani,100.0,5463.0,False
+2655,1,Chinnasalem,alluvial,dry,CO_43,90.0,5916.0,False
+2656,1,Cuddalore,clay,dry,ponmani,100.0,5883.0,False
+2657,1,Kurinjipadi,alluvial,dry,delux ponni,80.0,5492.0,False
+2658,1,Panruti,clay,dry,CO_43,90.0,5723.0,False
+2659,1,Kallakurichi,alluvial,dry,ponmani,100.0,5855.0,False
+2660,1,Sankarapuram,alluvial,dry,delux ponni,80.0,5916.0,False
+2661,1,Chinnasalem,clay,dry,CO_43,90.0,5873.0,False
+2662,1,Cuddalore,alluvial,dry,delux ponni,80.0,5723.0,False
+2663,1,Kurinjipadi,clay,dry,ponmani,100.0,5836.0,False
+2664,1,Panruti,alluvial,dry,CO_43,90.0,5916.0,False
+2665,1,Kallakurichi,clay,dry,ponmani,100.0,5723.0,False
+2666,1,Sankarapuram,alluvial,dry,delux ponni,80.0,5908.0,False
+2667,1,Chinnasalem,clay,wet,CO_43,90.0,5410.0,False
+2668,1,Cuddalore,clay,wet,ponmani,100.0,5863.0,False
+2669,1,Kurinjipadi,alluvial,wet,delux ponni,80.0,5612.0,False
+2670,1,Panruti,clay,wet,CO_43,90.0,5836.0,False
+2671,1,Kallakurichi,clay,wet,delux ponni,80.0,5873.0,False
+2672,1,Sankarapuram,alluvial,wet,ponmani,100.0,5463.0,False
+2673,1,Chinnasalem,clay,wet,ponmani,100.0,5916.0,False
+2674,1,Cuddalore,clay,wet,ponmani,100.0,5453.0,False
+2675,1,Kurinjipadi,clay,wet,ponmani,100.0,5883.0,False
+2676,1,Panruti,clay,wet,CO_43,90.0,5723.0,False
+2677,1,Kallakurichi,alluvial,dry,ponmani,100.0,5836.0,False
+2678,1,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+2679,1,Chinnasalem,alluvial,dry,ponmani,100.0,5873.0,False
+2680,1,Cuddalore,clay,dry,delux ponni,80.0,5420.0,False
+2681,1,Kurinjipadi,clay,dry,delux ponni,80.0,5527.0,False
+2682,1,Panruti,alluvial,dry,delux ponni,80.0,5836.0,False
+2683,1,Kallakurichi,clay,dry,ponmani,100.0,5723.0,False
+2684,1,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+2685,1,Chinnasalem,alluvial,dry,CO_43,90.0,5916.0,False
+2686,1,Cuddalore,clay,dry,delux ponni,80.0,5873.0,False
+2687,1,Kurinjipadi,alluvial,dry,delux ponni,80.0,5723.0,False
+2688,1,Panruti,alluvial,dry,CO_43,90.0,5836.0,False
+2689,1,Kallakurichi,alluvial,dry,ponmani,100.0,5916.0,False
+2690,1,Sankarapuram,alluvial,dry,delux ponni,80.0,5723.0,False
+2691,1,Chinnasalem,clay,dry,CO_43,90.0,5908.0,False
+2692,1,Cuddalore,alluvial,dry,ponmani,100.0,5863.0,False
+2693,1,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+2694,1,Panruti,clay,dry,CO_43,90.0,5723.0,False
+2695,1,Kallakurichi,alluvial,dry,delux ponni,80.0,5836.0,False
+2696,1,Sankarapuram,clay,dry,ponmani,100.0,5873.0,False
+2697,1,Chinnasalem,clay,dry,CO_43,90.0,5463.0,False
+2698,1,Cuddalore,clay,dry,ponmani,100.0,5916.0,False
+2699,1,Kurinjipadi,alluvial,dry,delux ponni,80.0,5453.0,False
+2700,1,Panruti,alluvial,dry,CO_43,90.0,5883.0,False
+2701,1,Kallakurichi,alluvial,dry,ponmani,100.0,5723.0,False
+2702,1,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+2703,1,Chinnasalem,alluvial,dry,CO_43,90.0,5873.0,False
+2704,1,Cuddalore,clay,dry,delux ponni,80.0,5916.0,False
+2705,1,Kurinjipadi,alluvial,dry,ponmani,100.0,5883.0,False
+2706,1,Panruti,alluvial,dry,CO_43,90.0,5492.0,False
+2707,1,Kallakurichi,clay,dry,ponmani,100.0,5723.0,False
+2708,1,Sankarapuram,clay,dry,delux ponni,80.0,5836.0,False
+2709,1,Chinnasalem,alluvial,dry,CO_43,90.0,5855.0,False
+2710,1,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2711,1,Kurinjipadi,alluvial,wet,delux ponni,80.0,5723.0,False
+2712,1,Panruti,clay,wet,CO_43,90.0,5916.0,False
+2713,1,Kallakurichi,clay,wet,delux ponni,80.0,5873.0,False
+2714,1,Sankarapuram,alluvial,wet,ponmani,100.0,5836.0,False
+2715,1,Chinnasalem,clay,wet,ponmani,100.0,5908.0,False
+2716,1,Cuddalore,alluvial,wet,ponmani,100.0,5410.0,False
+2717,1,Kurinjipadi,clay,wet,ponmani,100.0,5863.0,False
+2718,1,Panruti,alluvial,wet,CO_43,90.0,5612.0,False
+2719,1,Kallakurichi,alluvial,wet,ponmani,100.0,5836.0,False
+2720,1,Sankarapuram,clay,wet,ponmani,100.0,5836.0,False
+2721,1,Chinnasalem,alluvial,wet,ponmani,100.0,5723.0,False
+2722,1,Cuddalore,clay,wet,delux ponni,80.0,5836.0,False
+2723,1,Kurinjipadi,alluvial,wet,delux ponni,80.0,5873.0,False
+2724,1,Panruti,clay,wet,delux ponni,80.0,5463.0,False
+2725,1,Kallakurichi,alluvial,wet,ponmani,100.0,5453.0,False
+2726,1,Sankarapuram,clay,wet,delux ponni,80.0,5836.0,False
+2727,1,Chinnasalem,clay,wet,CO_43,90.0,5873.0,False
+2728,1,Cuddalore,clay,wet,delux ponni,80.0,5873.0,False
+2729,1,Kurinjipadi,clay,wet,delux ponni,80.0,5420.0,False
+2730,1,Panruti,alluvial,wet,CO_43,90.0,5680.0,False
+2731,1,Kallakurichi,clay,wet,ponmani,100.0,5527.0,False
+2732,1,Sankarapuram,clay,wet,delux ponni,80.0,5873.0,False
+2733,1,Chinnasalem,alluvial,wet,CO_43,90.0,5492.0,False
+2734,1,Cuddalore,clay,wet,ponmani,100.0,5836.0,False
+2735,1,Kurinjipadi,clay,wet,delux ponni,80.0,5723.0,False
+2736,1,Panruti,alluvial,wet,CO_43,90.0,5723.0,False
+2737,1,Kallakurichi,clay,wet,delux ponni,80.0,5723.0,False
+2738,1,Sankarapuram,clay,dry,ponmani,100.0,5836.0,False
+2739,1,Chinnasalem,clay,dry,CO_43,90.0,5916.0,False
+2740,1,Cuddalore,alluvial,dry,ponmani,100.0,5723.0,False
+2741,1,Kurinjipadi,clay,dry,delux ponni,80.0,5908.0,False
+2742,1,Panruti,clay,dry,CO_43,90.0,5410.0,False
+2743,1,Kallakurichi,alluvial,dry,ponmani,100.0,5863.0,False
+2744,1,Sankarapuram,alluvial,dry,delux ponni,80.0,5612.0,False
+2745,1,Chinnasalem,alluvial,dry,CO_43,90.0,5836.0,False
+2746,1,Cuddalore,alluvial,dry,delux ponni,80.0,5836.0,False
+2747,1,Kurinjipadi,alluvial,dry,ponmani,100.0,5836.0,False
+2748,1,Panruti,alluvial,dry,CO_43,90.0,5916.0,False
+2749,1,Kallakurichi,alluvial,dry,ponmani,100.0,5453.0,False
+2750,1,Sankarapuram,clay,dry,delux ponni,80.0,5883.0,False
+2751,1,Chinnasalem,clay,dry,CO_43,90.0,5723.0,False
+2752,1,Cuddalore,clay,dry,ponmani,100.0,5836.0,False
+2753,1,Kurinjipadi,clay,dry,delux ponni,80.0,5873.0,False
+2754,1,Panruti,clay,dry,CO_43,90.0,5873.0,False
+2755,1,Kallakurichi,clay,dry,delux ponni,80.0,5527.0,False
+2756,1,Sankarapuram,clay,dry,ponmani,100.0,5463.0,False
+2757,1,Cuddalore,clay,dry,ponmani,100.0,5916.0,False
+2758,1,Kurinjipadi,alluvial,dry,ponmani,100.0,5492.0,False
+2759,1,Panruti,alluvial,dry,ponmani,100.0,5855.0,False
+2760,1,Kallakurichi,alluvial,dry,CO_43,90.0,5836.0,False
+2761,1,Sankarapuram,alluvial,dry,ponmani,100.0,5723.0,False
+2762,1,Chinnasalem,clay,dry,ponmani,100.0,5916.0,False
+2763,1,Cuddalore,alluvial,dry,ponmani,100.0,5873.0,False
+2764,1,Kurinjipadi,alluvial,dry,delux ponni,80.0,5723.0,False
+2765,1,Panruti,alluvial,dry,delux ponni,80.0,5836.0,False
+2766,1,Kallakurichi,clay,dry,delux ponni,80.0,5916.0,False
+2767,1,Sankarapuram,clay,dry,ponmani,100.0,5723.0,False
+2768,1,Chinnasalem,clay,dry,delux ponni,80.0,5908.0,False
+2769,1,Cuddalore,clay,dry,CO_43,90.0,5863.0,False
+2770,1,Kurinjipadi,clay,dry,delux ponni,80.0,5836.0,False
+2771,1,Panruti,clay,dry,delux ponni,80.0,5723.0,False
+2772,1,Kallakurichi,clay,dry,CO_43,90.0,5836.0,False
+2773,1,Sankarapuram,alluvial,dry,ponmani,100.0,5873.0,False
+2774,1,Chinnasalem,clay,dry,delux ponni,80.0,5463.0,False
+2775,1,Cuddalore,alluvial,wet,CO_43,90.0,5916.0,False
+2776,1,Kurinjipadi,clay,wet,ponmani,100.0,5453.0,False
+2777,1,Panruti,alluvial,wet,delux ponni,80.0,5883.0,False
+2778,1,Kallakurichi,alluvial,wet,CO_43,90.0,5723.0,False
+2779,1,Sankarapuram,clay,wet,delux ponni,80.0,5836.0,False
+2780,1,Chinnasalem,alluvial,wet,ponmani,100.0,5873.0,False
+2781,1,Cuddalore,clay,wet,CO_43,90.0,5527.0,False
+2782,1,Kurinjipadi,alluvial,wet,ponmani,100.0,5873.0,False
+2783,1,Panruti,clay,wet,delux ponni,80.0,5492.0,False
+2784,1,Kallakurichi,alluvial,wet,CO_43,90.0,5836.0,False
+2785,1,Sankarapuram,clay,wet,ponmani,100.0,5723.0,False
+2786,1,Chinnasalem,clay,wet,delux ponni,80.0,5723.0,False
+2787,1,Cuddalore,alluvial,wet,CO_43,90.0,5916.0,False
+2788,1,Kurinjipadi,clay,wet,delux ponni,80.0,5873.0,False

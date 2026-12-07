@@ -1,5 +1,8 @@
 # Paddy variety classifier — proof of concept (CRISP-DM Phase 6)
 
+**Live app:** https://paddy-variety-poc.streamlit.app/  
+**Repository:** https://github.com/Lyz7777/paddy-variety-poc
+
 Streamlit app that serves the Phase 4 champion (Random Forest) of the project *"Clasificación de datos de cultivo de arroz"*
 (Data Intelligence, Universidad del Cauca · Liz Yurany Castiblanco Sierra · Yeimy Damarys Joaqui Joaqui).
 
@@ -10,12 +13,13 @@ Streamlit app that serves the Phase 4 champion (Random Forest) of the project *"
 
 | Path | Purpose |
 |---|---|
-| `app.py` | Streamlit app: single prediction, batch scoring, model performance, monitoring, about |
+| `app.py` | Streamlit app: single prediction, prediction map (144 plots), data exploration, batch scoring, model performance, monitoring, about |
 | `paddy_utils.py` | `round_hectares`, input validation, prediction, SHA-256 check, drift (PSI) |
 | `model/paddy_rf_v1.joblib` | Champion pipeline re-exported in Phase 6 (same fitted trees, no notebook dependency) |
 | `model/model_card.json` | Version, SHA-256, metrics, intended use, monitoring references and thresholds |
 | `data/test_set.csv` | Test partition (420 plots) used to recompute metrics live |
 | `data/sample_batch.csv` | Example batch (18 valid + 2 invalid rows) |
+| `data/explore.csv` | Inputs, variety and the two post-harvest leakage columns per hectare, for the data-exploration tab |
 | `score_batch.py` | Command-line batch scoring: `python score_batch.py in.csv out.csv` |
 | `tests/test_smoke.py` | Integrity, clean-process loading, validation, reproduces the Phase 4 test score |
 
