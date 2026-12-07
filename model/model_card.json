@@ -1,0 +1,242 @@
+{
+  "model": {
+    "name": "Paddy variety classifier (proof of concept)",
+    "version": "1.0.0",
+    "algorithm": "Random Forest",
+    "file": "model/paddy_rf_v1.joblib",
+    "sha256": "74b50c91a8c065e69f25c3138ea0dfb31c36d97e73cc12b6057d5273cb97d91b",
+    "source_phase4_file": "models/fase4/Random_Forest.joblib",
+    "source_phase4_sha256": "546824534d590cf86077b968288bf12af0b2c3f71e4f98f658d4c4e0ad72c100",
+    "hyperparameters": {
+      "n_estimators": 350,
+      "max_depth": 4,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "balance": "smotenc"
+    },
+    "classes": [
+      "CO_43",
+      "delux ponni",
+      "ponmani"
+    ],
+    "inputs": [
+      "hectares",
+      "agriblock",
+      "soil_type",
+      "nursery"
+    ],
+    "domains": {
+      "agriblock": [
+        "Chinnasalem",
+        "Cuddalore",
+        "Kallakurichi",
+        "Kurinjipadi",
+        "Panruti",
+        "Sankarapuram"
+      ],
+      "soil_type": [
+        "alluvial",
+        "clay"
+      ],
+      "nursery": [
+        "dry",
+        "wet"
+      ],
+      "hectares": [
+        1,
+        6
+      ]
+    },
+    "created_utc": "2026-12-07T04:48:48+00:00",
+    "environment": {
+      "python": "3.13.18",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3"
+    }
+  },
+  "intended_use": "Teaching demo of an end-to-end CRISP-DM pipeline. Shows how uncertain the prediction is.",
+  "not_intended_use": "Recommending which rice variety to plant. The model does not beat chance consistently.",
+  "evaluation": {
+    "test": {
+      "balanced_accuracy": 0.3695,
+      "ci95": [
+        0.325,
+        0.4145
+      ],
+      "f1_macro": 0.3666,
+      "accuracy": 0.369,
+      "recall_CO_43": 0.3761,
+      "roc_auc_macro": 0.522,
+      "permutation_p_value": 0.0607,
+      "n": 420
+    },
+    "baselines_test": {
+      "Base: clase mayoritaria": {
+        "balanced_accuracy": 0.3333,
+        "accuracy": 0.3762
+      },
+      "Base: aleatoria estratificada": {
+        "balanced_accuracy": 0.2989,
+        "accuracy": 0.3048
+      }
+    },
+    "all_models_test": [
+      {
+        "modelo": "Random Forest",
+        "balanced_accuracy": 0.3695,
+        "f1_macro": 0.3666,
+        "accuracy": 0.369,
+        "bal_acc_IC95_inf": 0.325,
+        "bal_acc_IC95_sup": 0.4145
+      },
+      {
+        "modelo": "RNA_raw",
+        "balanced_accuracy": 0.3625,
+        "f1_macro": 0.3257,
+        "accuracy": 0.3952,
+        "bal_acc_IC95_inf": 0.3236,
+        "bal_acc_IC95_sup": 0.4011
+      },
+      {
+        "modelo": "Árbol de decisión",
+        "balanced_accuracy": 0.3602,
+        "f1_macro": 0.335,
+        "accuracy": 0.3381,
+        "bal_acc_IC95_inf": 0.3143,
+        "bal_acc_IC95_sup": 0.4041
+      },
+      {
+        "modelo": "RNA_smotenc",
+        "balanced_accuracy": 0.355,
+        "f1_macro": 0.3101,
+        "accuracy": 0.331,
+        "bal_acc_IC95_inf": 0.3125,
+        "bal_acc_IC95_sup": 0.3984
+      },
+      {
+        "modelo": "Regresión logística",
+        "balanced_accuracy": 0.3516,
+        "f1_macro": 0.3515,
+        "accuracy": 0.3643,
+        "bal_acc_IC95_inf": 0.3058,
+        "bal_acc_IC95_sup": 0.3988
+      },
+      {
+        "modelo": "Base: clase mayoritaria",
+        "balanced_accuracy": 0.3333,
+        "f1_macro": 0.1822,
+        "accuracy": 0.3762,
+        "bal_acc_IC95_inf": 0.3333,
+        "bal_acc_IC95_sup": 0.3333
+      },
+      {
+        "modelo": "RNA_rus",
+        "balanced_accuracy": 0.3328,
+        "f1_macro": 0.3095,
+        "accuracy": 0.3214,
+        "bal_acc_IC95_inf": 0.2884,
+        "bal_acc_IC95_sup": 0.376
+      },
+      {
+        "modelo": "Base: aleatoria estratificada",
+        "balanced_accuracy": 0.2989,
+        "f1_macro": 0.2989,
+        "accuracy": 0.3048,
+        "bal_acc_IC95_inf": 0.2551,
+        "bal_acc_IC95_sup": 0.3425
+      }
+    ],
+    "recommendation_simulation": [
+      {
+        "estrategia": "Modelo campeón (Random Forest)",
+        "acierto": 0.369,
+        "balanced_accuracy": 0.3695
+      },
+      {
+        "estrategia": "Siempre la variedad más sembrada (ponmani)",
+        "acierto": 0.3762,
+        "balanced_accuracy": 0.3333
+      },
+      {
+        "estrategia": "La más sembrada en el bloque (regla simple, sin modelo)",
+        "acierto": 0.3952,
+        "balanced_accuracy": 0.356
+      }
+    ],
+    "mutual_information_pct": 3.287,
+    "sensitivity_new_variable": [
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 0,
+        "balanced_accuracy_cv": 0.3542
+      },
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 10,
+        "balanced_accuracy_cv": 0.3667
+      },
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 20,
+        "balanced_accuracy_cv": 0.4486
+      },
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 30,
+        "balanced_accuracy_cv": 0.5373
+      },
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 50,
+        "balanced_accuracy_cv": 0.6728
+      },
+      {
+        "% de parcelas donde la variable nueva coincide con la variedad": 70,
+        "balanced_accuracy_cv": 0.8045
+      }
+    ]
+  },
+  "block_rule": {
+    "Chinnasalem": "ponmani",
+    "Cuddalore": "delux ponni",
+    "Kallakurichi": "ponmani",
+    "Kurinjipadi": "ponmani",
+    "Panruti": "delux ponni",
+    "Sankarapuram": "delux ponni"
+  },
+  "monitoring": {
+    "reference_distributions": {
+      "hectares": {
+        "5": 0.3027,
+        "4": 0.2145,
+        "3": 0.1796,
+        "2": 0.1442,
+        "1": 0.0883,
+        "6": 0.0708
+      },
+      "agriblock": {
+        "Sankarapuram": 0.215,
+        "Kurinjipadi": 0.1739,
+        "Cuddalore": 0.1632,
+        "Panruti": 0.1514,
+        "Kallakurichi": 0.1483,
+        "Chinnasalem": 0.1483
+      },
+      "soil_type": {
+        "clay": 0.549,
+        "alluvial": 0.451
+      },
+      "nursery": {
+        "dry": 0.5464,
+        "wet": 0.4536
+      }
+    },
+    "reference_max_probability": {
+      "mean": 0.3626,
+      "p10": 0.3433,
+      "p90": 0.3846
+    },
+    "thresholds": {
+      "psi_watch": 0.1,
+      "psi_alert": 0.2,
+      "rejected_share_alert": 0.05,
+      "mean_max_probability_shift_alert": 0.05
+    }
+  }
+}

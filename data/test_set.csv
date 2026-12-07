@@ -1,0 +1,421 @@
+hectares,agriblock,soil_type,nursery,variety
+6,Panruti,alluvial,dry,ponmani
+6,Kurinjipadi,alluvial,dry,ponmani
+6,Kallakurichi,alluvial,dry,ponmani
+6,Panruti,clay,dry,delux ponni
+6,Kallakurichi,clay,dry,CO_43
+6,Chinnasalem,clay,dry,delux ponni
+6,Kurinjipadi,clay,wet,ponmani
+6,Chinnasalem,clay,wet,delux ponni
+6,Cuddalore,clay,wet,CO_43
+6,Cuddalore,clay,dry,CO_43
+6,Kurinjipadi,clay,wet,ponmani
+6,Cuddalore,clay,dry,CO_43
+6,Panruti,alluvial,dry,ponmani
+6,Cuddalore,clay,wet,CO_43
+6,Kallakurichi,clay,wet,ponmani
+6,Chinnasalem,alluvial,dry,ponmani
+6,Kurinjipadi,alluvial,dry,ponmani
+6,Sankarapuram,alluvial,dry,delux ponni
+6,Kallakurichi,alluvial,wet,CO_43
+6,Sankarapuram,clay,wet,delux ponni
+6,Chinnasalem,clay,dry,delux ponni
+6,Sankarapuram,clay,dry,ponmani
+6,Kallakurichi,alluvial,wet,CO_43
+6,Sankarapuram,alluvial,wet,ponmani
+6,Cuddalore,alluvial,wet,delux ponni
+6,Sankarapuram,alluvial,dry,CO_43
+6,Sankarapuram,clay,dry,ponmani
+6,Sankarapuram,alluvial,wet,delux ponni
+6,Sankarapuram,clay,wet,CO_43
+5,Kurinjipadi,alluvial,wet,CO_43
+5,Cuddalore,clay,dry,delux ponni
+5,Sankarapuram,alluvial,dry,CO_43
+5,Chinnasalem,clay,dry,ponmani
+5,Panruti,clay,dry,ponmani
+5,Sankarapuram,clay,dry,CO_43
+5,Cuddalore,clay,dry,delux ponni
+5,Sankarapuram,alluvial,dry,CO_43
+5,Panruti,clay,dry,ponmani
+5,Sankarapuram,clay,dry,CO_43
+5,Sankarapuram,alluvial,dry,CO_43
+5,Cuddalore,clay,dry,delux ponni
+5,Kallakurichi,alluvial,dry,delux ponni
+5,Cuddalore,clay,dry,delux ponni
+5,Sankarapuram,alluvial,dry,CO_43
+5,Chinnasalem,clay,dry,ponmani
+5,Panruti,clay,dry,ponmani
+5,Sankarapuram,clay,dry,CO_43
+5,Panruti,alluvial,wet,delux ponni
+5,Cuddalore,clay,wet,delux ponni
+5,Kurinjipadi,alluvial,wet,CO_43
+5,Sankarapuram,clay,wet,CO_43
+5,Chinnasalem,alluvial,wet,delux ponni
+5,Chinnasalem,clay,dry,ponmani
+5,Panruti,alluvial,dry,delux ponni
+5,Panruti,clay,dry,CO_43
+5,Cuddalore,clay,wet,CO_43
+5,Kurinjipadi,clay,wet,delux ponni
+5,Sankarapuram,clay,dry,delux ponni
+5,Sankarapuram,alluvial,dry,CO_43
+5,Sankarapuram,alluvial,dry,ponmani
+5,Kallakurichi,clay,dry,ponmani
+5,Sankarapuram,clay,dry,ponmani
+5,Panruti,alluvial,wet,CO_43
+5,Kallakurichi,alluvial,wet,delux ponni
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Kallakurichi,clay,wet,ponmani
+5,Panruti,clay,wet,CO_43
+5,Chinnasalem,alluvial,wet,CO_43
+5,Kurinjipadi,alluvial,dry,delux ponni
+5,Sankarapuram,clay,dry,ponmani
+5,Kurinjipadi,clay,wet,delux ponni
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Sankarapuram,alluvial,wet,ponmani
+5,Chinnasalem,alluvial,wet,CO_43
+5,Kallakurichi,clay,dry,delux ponni
+5,Kallakurichi,alluvial,wet,ponmani
+5,Panruti,clay,dry,CO_43
+5,Panruti,alluvial,wet,delux ponni
+5,Chinnasalem,clay,wet,CO_43
+5,Kallakurichi,clay,wet,ponmani
+5,Cuddalore,alluvial,wet,ponmani
+5,Cuddalore,alluvial,wet,delux ponni
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Sankarapuram,alluvial,dry,delux ponni
+5,Kallakurichi,alluvial,wet,CO_43
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Panruti,clay,wet,delux ponni
+5,Kallakurichi,clay,wet,CO_43
+5,Cuddalore,alluvial,wet,CO_43
+5,Kallakurichi,alluvial,dry,CO_43
+5,Cuddalore,clay,dry,CO_43
+5,Kurinjipadi,clay,dry,ponmani
+5,Chinnasalem,clay,wet,ponmani
+5,Cuddalore,clay,wet,CO_43
+5,Panruti,clay,wet,delux ponni
+5,Chinnasalem,alluvial,wet,delux ponni
+5,Kurinjipadi,clay,dry,ponmani
+5,Kallakurichi,clay,wet,CO_43
+5,Sankarapuram,alluvial,wet,ponmani
+5,Chinnasalem,alluvial,wet,delux ponni
+5,Panruti,clay,wet,ponmani
+5,Panruti,clay,dry,delux ponni
+5,Kallakurichi,alluvial,dry,CO_43
+5,Sankarapuram,clay,dry,ponmani
+5,Chinnasalem,alluvial,dry,delux ponni
+5,Chinnasalem,clay,wet,ponmani
+5,Kurinjipadi,clay,dry,ponmani
+5,Sankarapuram,clay,dry,delux ponni
+5,Chinnasalem,clay,dry,ponmani
+5,Kallakurichi,alluvial,dry,delux ponni
+5,Kurinjipadi,clay,dry,delux ponni
+5,Sankarapuram,clay,wet,ponmani
+5,Sankarapuram,clay,wet,ponmani
+5,Sankarapuram,clay,dry,CO_43
+5,Sankarapuram,clay,dry,CO_43
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Panruti,clay,dry,delux ponni
+5,Chinnasalem,alluvial,dry,ponmani
+5,Sankarapuram,clay,wet,CO_43
+5,Panruti,clay,wet,ponmani
+5,Sankarapuram,alluvial,wet,CO_43
+5,Cuddalore,clay,wet,delux ponni
+5,Cuddalore,alluvial,dry,delux ponni
+5,Kurinjipadi,alluvial,dry,CO_43
+5,Kallakurichi,clay,dry,delux ponni
+5,Panruti,clay,dry,ponmani
+5,Cuddalore,alluvial,dry,ponmani
+5,Kurinjipadi,clay,dry,CO_43
+5,Chinnasalem,alluvial,dry,delux ponni
+5,Kurinjipadi,clay,dry,CO_43
+5,Kallakurichi,clay,dry,delux ponni
+5,Kurinjipadi,alluvial,dry,ponmani
+5,Kallakurichi,clay,dry,ponmani
+5,Sankarapuram,alluvial,dry,delux ponni
+5,Cuddalore,clay,wet,ponmani
+5,Kallakurichi,alluvial,dry,delux ponni
+5,Chinnasalem,clay,dry,ponmani
+5,Kallakurichi,clay,wet,delux ponni
+5,Chinnasalem,alluvial,dry,ponmani
+5,Kallakurichi,clay,dry,ponmani
+5,Panruti,clay,wet,delux ponni
+5,Cuddalore,alluvial,wet,CO_43
+5,Cuddalore,clay,wet,ponmani
+5,Cuddalore,clay,wet,delux ponni
+5,Sankarapuram,clay,dry,CO_43
+5,Sankarapuram,clay,dry,ponmani
+5,Sankarapuram,alluvial,wet,CO_43
+5,Sankarapuram,alluvial,wet,delux ponni
+5,Sankarapuram,clay,wet,ponmani
+5,Panruti,clay,wet,delux ponni
+5,Cuddalore,clay,wet,delux ponni
+5,Chinnasalem,alluvial,dry,CO_43
+5,Cuddalore,alluvial,wet,ponmani
+5,Sankarapuram,alluvial,dry,ponmani
+5,Kurinjipadi,alluvial,wet,delux ponni
+4,Sankarapuram,clay,wet,delux ponni
+4,Cuddalore,alluvial,dry,ponmani
+4,Kurinjipadi,clay,dry,delux ponni
+4,Kurinjipadi,clay,dry,delux ponni
+4,Kallakurichi,clay,dry,ponmani
+4,Kallakurichi,alluvial,wet,ponmani
+4,Kurinjipadi,alluvial,wet,delux ponni
+4,Kurinjipadi,clay,wet,delux ponni
+4,Chinnasalem,alluvial,dry,CO_43
+4,Panruti,clay,dry,CO_43
+4,Kurinjipadi,clay,dry,delux ponni
+4,Chinnasalem,clay,dry,CO_43
+4,Kurinjipadi,clay,dry,delux ponni
+4,Chinnasalem,clay,dry,CO_43
+4,Panruti,clay,dry,CO_43
+4,Chinnasalem,clay,dry,CO_43
+4,Kallakurichi,alluvial,dry,delux ponni
+4,Panruti,alluvial,dry,CO_43
+4,Panruti,clay,dry,delux ponni
+4,Panruti,clay,dry,ponmani
+4,Cuddalore,clay,dry,CO_43
+4,Kurinjipadi,clay,dry,delux ponni
+4,Kurinjipadi,clay,dry,CO_43
+4,Sankarapuram,clay,dry,ponmani
+4,Sankarapuram,alluvial,dry,delux ponni
+4,Kurinjipadi,clay,wet,delux ponni
+4,Chinnasalem,clay,wet,ponmani
+4,Cuddalore,alluvial,wet,CO_43
+4,Sankarapuram,alluvial,wet,delux ponni
+4,Chinnasalem,clay,wet,delux ponni
+4,Panruti,alluvial,dry,ponmani
+4,Kallakurichi,clay,dry,CO_43
+4,Cuddalore,clay,dry,CO_43
+4,Kurinjipadi,alluvial,wet,delux ponni
+4,Sankarapuram,alluvial,wet,ponmani
+4,Kurinjipadi,clay,wet,ponmani
+4,Chinnasalem,clay,wet,delux ponni
+4,Kurinjipadi,alluvial,wet,ponmani
+4,Cuddalore,alluvial,dry,CO_43
+4,Panruti,clay,dry,ponmani
+4,Cuddalore,alluvial,dry,CO_43
+4,Kallakurichi,alluvial,dry,ponmani
+4,Sankarapuram,alluvial,wet,delux ponni
+4,Cuddalore,alluvial,dry,CO_43
+4,Chinnasalem,clay,wet,ponmani
+4,Kurinjipadi,clay,wet,ponmani
+4,Chinnasalem,alluvial,dry,delux ponni
+4,Chinnasalem,clay,wet,CO_43
+4,Kallakurichi,clay,wet,delux ponni
+4,Cuddalore,alluvial,dry,ponmani
+4,Sankarapuram,clay,dry,delux ponni
+4,Sankarapuram,alluvial,dry,ponmani
+4,Sankarapuram,clay,dry,delux ponni
+4,Sankarapuram,alluvial,dry,delux ponni
+4,Sankarapuram,clay,wet,CO_43
+4,Sankarapuram,clay,wet,ponmani
+4,Sankarapuram,clay,wet,CO_43
+4,Kurinjipadi,alluvial,dry,CO_43
+4,Panruti,alluvial,dry,ponmani
+4,Cuddalore,alluvial,wet,ponmani
+4,Kallakurichi,alluvial,wet,delux ponni
+4,Chinnasalem,alluvial,wet,ponmani
+4,Kurinjipadi,clay,wet,CO_43
+4,Sankarapuram,alluvial,wet,CO_43
+4,Kallakurichi,alluvial,wet,delux ponni
+4,Chinnasalem,clay,dry,delux ponni
+4,Kurinjipadi,clay,dry,ponmani
+4,Sankarapuram,clay,dry,CO_43
+4,Kallakurichi,alluvial,wet,delux ponni
+4,Kurinjipadi,clay,wet,CO_43
+4,Sankarapuram,clay,dry,CO_43
+4,Kurinjipadi,clay,dry,ponmani
+4,Panruti,alluvial,wet,delux ponni
+4,Kallakurichi,clay,wet,delux ponni
+4,Chinnasalem,clay,wet,ponmani
+4,Panruti,clay,wet,ponmani
+4,Kallakurichi,clay,wet,delux ponni
+4,Kurinjipadi,alluvial,dry,CO_43
+4,Kallakurichi,alluvial,dry,delux ponni
+4,Sankarapuram,alluvial,wet,CO_43
+4,Panruti,clay,wet,ponmani
+4,Cuddalore,clay,wet,ponmani
+4,Sankarapuram,clay,dry,delux ponni
+4,Chinnasalem,alluvial,dry,delux ponni
+4,Panruti,clay,wet,ponmani
+4,Cuddalore,alluvial,dry,ponmani
+4,Kurinjipadi,alluvial,wet,CO_43
+4,Sankarapuram,alluvial,wet,ponmani
+4,Sankarapuram,alluvial,wet,ponmani
+4,Sankarapuram,clay,wet,ponmani
+4,Sankarapuram,clay,dry,delux ponni
+4,Sankarapuram,clay,dry,ponmani
+4,Sankarapuram,alluvial,dry,delux ponni
+4,Kallakurichi,clay,wet,delux ponni
+4,Kurinjipadi,clay,wet,ponmani
+4,Cuddalore,clay,dry,ponmani
+4,Cuddalore,clay,dry,ponmani
+4,Cuddalore,alluvial,dry,delux ponni
+4,Kurinjipadi,alluvial,dry,delux ponni
+4,Kallakurichi,clay,dry,delux ponni
+3,Panruti,alluvial,dry,delux ponni
+3,Cuddalore,alluvial,dry,delux ponni
+3,Sankarapuram,clay,wet,ponmani
+3,Cuddalore,alluvial,dry,delux ponni
+3,Kallakurichi,clay,dry,delux ponni
+3,Sankarapuram,clay,dry,ponmani
+3,Chinnasalem,alluvial,dry,ponmani
+3,Panruti,alluvial,dry,delux ponni
+3,Sankarapuram,alluvial,dry,delux ponni
+3,Cuddalore,alluvial,dry,delux ponni
+3,Kallakurichi,clay,dry,ponmani
+3,Kurinjipadi,clay,dry,ponmani
+3,Kallakurichi,alluvial,dry,ponmani
+3,Kurinjipadi,alluvial,dry,delux ponni
+3,Kallakurichi,clay,dry,delux ponni
+3,Panruti,clay,dry,delux ponni
+3,Cuddalore,clay,dry,ponmani
+3,Kurinjipadi,clay,dry,CO_43
+3,Sankarapuram,alluvial,dry,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Sankarapuram,clay,dry,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Kurinjipadi,alluvial,dry,ponmani
+3,Chinnasalem,alluvial,wet,delux ponni
+3,Panruti,alluvial,wet,ponmani
+3,Kallakurichi,alluvial,dry,CO_43
+3,Kallakurichi,alluvial,dry,CO_43
+3,Cuddalore,clay,dry,CO_43
+3,Chinnasalem,clay,wet,delux ponni
+3,Panruti,clay,wet,delux ponni
+3,Kallakurichi,alluvial,dry,CO_43
+3,Kurinjipadi,alluvial,dry,ponmani
+3,Sankarapuram,alluvial,dry,delux ponni
+3,Kallakurichi,alluvial,dry,CO_43
+3,Panruti,alluvial,wet,delux ponni
+3,Chinnasalem,clay,dry,delux ponni
+3,Panruti,clay,dry,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Kallakurichi,alluvial,wet,ponmani
+3,Sankarapuram,clay,wet,delux ponni
+3,Chinnasalem,clay,wet,delux ponni
+3,Kurinjipadi,clay,wet,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Kurinjipadi,alluvial,dry,delux ponni
+3,Kurinjipadi,clay,dry,ponmani
+3,Panruti,clay,dry,delux ponni
+3,Kallakurichi,alluvial,dry,CO_43
+3,Chinnasalem,alluvial,wet,ponmani
+3,Panruti,alluvial,wet,ponmani
+3,Kurinjipadi,clay,dry,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Sankarapuram,alluvial,dry,ponmani
+3,Sankarapuram,clay,dry,ponmani
+3,Sankarapuram,alluvial,dry,delux ponni
+3,Cuddalore,clay,dry,delux ponni
+3,Kallakurichi,clay,dry,ponmani
+3,Chinnasalem,alluvial,dry,ponmani
+3,Panruti,alluvial,dry,delux ponni
+3,Chinnasalem,alluvial,dry,ponmani
+3,Panruti,alluvial,dry,delux ponni
+3,Chinnasalem,alluvial,dry,delux ponni
+3,Panruti,clay,dry,ponmani
+3,Cuddalore,alluvial,dry,delux ponni
+3,Sankarapuram,alluvial,wet,delux ponni
+3,Cuddalore,alluvial,wet,delux ponni
+3,Kallakurichi,alluvial,dry,delux ponni
+3,Chinnasalem,clay,dry,delux ponni
+3,Panruti,alluvial,dry,delux ponni
+3,Panruti,alluvial,wet,ponmani
+3,Kurinjipadi,alluvial,wet,ponmani
+3,Cuddalore,clay,wet,delux ponni
+2,Kurinjipadi,clay,wet,CO_43
+2,Chinnasalem,alluvial,wet,ponmani
+2,Kallakurichi,alluvial,dry,CO_43
+2,Cuddalore,clay,dry,ponmani
+2,Kurinjipadi,clay,wet,delux ponni
+2,Sankarapuram,clay,wet,delux ponni
+2,Sankarapuram,clay,wet,delux ponni
+2,Sankarapuram,alluvial,wet,CO_43
+2,Sankarapuram,clay,wet,delux ponni
+2,Sankarapuram,clay,wet,CO_43
+2,Cuddalore,clay,wet,ponmani
+2,Cuddalore,alluvial,wet,ponmani
+2,Panruti,clay,wet,CO_43
+2,Kallakurichi,clay,dry,ponmani
+2,Panruti,clay,dry,CO_43
+2,Panruti,clay,wet,CO_43
+2,Sankarapuram,clay,wet,delux ponni
+2,Kallakurichi,clay,wet,ponmani
+2,Cuddalore,clay,dry,delux ponni
+2,Panruti,alluvial,dry,CO_43
+2,Panruti,alluvial,dry,CO_43
+2,Chinnasalem,alluvial,dry,CO_43
+2,Kurinjipadi,alluvial,wet,delux ponni
+2,Panruti,clay,wet,delux ponni
+2,Sankarapuram,alluvial,wet,delux ponni
+2,Panruti,alluvial,wet,CO_43
+2,Kallakurichi,alluvial,wet,ponmani
+2,Sankarapuram,clay,wet,delux ponni
+2,Panruti,alluvial,wet,CO_43
+2,Chinnasalem,clay,dry,ponmani
+2,Panruti,clay,dry,CO_43
+2,Kallakurichi,alluvial,dry,ponmani
+2,Kallakurichi,alluvial,wet,ponmani
+2,Chinnasalem,alluvial,wet,CO_43
+2,Chinnasalem,clay,wet,ponmani
+2,Kallakurichi,clay,wet,ponmani
+2,Panruti,clay,wet,delux ponni
+2,Kurinjipadi,clay,dry,ponmani
+2,Chinnasalem,alluvial,wet,ponmani
+2,Cuddalore,clay,wet,CO_43
+2,Sankarapuram,clay,wet,ponmani
+2,Cuddalore,clay,wet,CO_43
+2,Kurinjipadi,clay,wet,ponmani
+2,Kallakurichi,clay,wet,CO_43
+2,Chinnasalem,alluvial,dry,ponmani
+2,Kallakurichi,clay,wet,CO_43
+2,Chinnasalem,alluvial,wet,delux ponni
+2,Kallakurichi,alluvial,dry,ponmani
+2,Sankarapuram,clay,dry,delux ponni
+2,Chinnasalem,alluvial,wet,delux ponni
+2,Kallakurichi,clay,dry,CO_43
+2,Kurinjipadi,clay,dry,CO_43
+2,Chinnasalem,alluvial,dry,ponmani
+1,Kurinjipadi,alluvial,wet,CO_43
+1,Kurinjipadi,clay,dry,CO_43
+1,Kallakurichi,alluvial,wet,ponmani
+1,Cuddalore,clay,dry,ponmani
+1,Panruti,alluvial,dry,delux ponni
+1,Kallakurichi,alluvial,dry,ponmani
+1,Panruti,alluvial,dry,ponmani
+1,Chinnasalem,alluvial,dry,delux ponni
+1,Cuddalore,clay,dry,delux ponni
+1,Kurinjipadi,alluvial,dry,delux ponni
+1,Panruti,alluvial,wet,ponmani
+1,Cuddalore,clay,wet,delux ponni
+1,Chinnasalem,clay,dry,delux ponni
+1,Sankarapuram,alluvial,dry,CO_43
+1,Chinnasalem,clay,wet,CO_43
+1,Panruti,clay,wet,CO_43
+1,Cuddalore,clay,dry,ponmani
+1,Kallakurichi,alluvial,dry,ponmani
+1,Panruti,alluvial,dry,CO_43
+1,Kurinjipadi,alluvial,wet,delux ponni
+1,Cuddalore,clay,wet,ponmani
+1,Kurinjipadi,clay,wet,ponmani
+1,Kallakurichi,alluvial,dry,ponmani
+1,Kurinjipadi,clay,dry,delux ponni
+1,Panruti,alluvial,dry,delux ponni
+1,Kallakurichi,alluvial,dry,ponmani
+1,Kurinjipadi,alluvial,dry,delux ponni
+1,Sankarapuram,clay,dry,delux ponni
+1,Cuddalore,clay,dry,delux ponni
+1,Sankarapuram,clay,dry,delux ponni
+1,Cuddalore,clay,wet,delux ponni
+1,Cuddalore,clay,wet,delux ponni
+1,Kurinjipadi,clay,wet,delux ponni
+1,Kallakurichi,clay,wet,ponmani
+1,Chinnasalem,clay,dry,CO_43
+1,Cuddalore,alluvial,dry,ponmani
+1,Panruti,alluvial,dry,CO_43
+1,Panruti,alluvial,dry,delux ponni
+1,Panruti,alluvial,wet,delux ponni
+1,Kurinjipadi,alluvial,wet,ponmani
+1,Chinnasalem,clay,wet,delux ponni

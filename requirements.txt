@@ -1,0 +1,8 @@
+# Same versions used to train and verify the model (Python 3.13).
+# A scikit-learn pickle is only reliable with the exact scikit-learn version.
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+joblib==1.6.0
+streamlit==1.68.0
+altair
